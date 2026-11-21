@@ -8,6 +8,7 @@ import { TOPICS, TOOL_CATEGORIES } from '../lib/topics.js';
 import { mcpPage } from '../lib/render.js';
 import { assetHashes } from '../lib/assets.js';
 import { searchExperiments, getBuilder, listTopics, listTools } from '../lib/search.js';
+import { auditPrompt } from '../lib/audit.js';
 import { readBody, sendJson } from '../lib/http.js';
 
 let cache;
@@ -15,6 +16,7 @@ const db = () => (cache ||= loadDb());
 
 const INSTRUCTIONS = `consumer.labs is a database of experiments shared in public by mobile app builders: what they changed, what happened and the post that proves it.
 Use search_experiments for "what works" questions, get_builder for one person, list_topics to see coverage and list_tools for the tools builders use.
+When someone asks you to audit their app, follow the audit_my_app prompt: check each topic against the experiments, then give 3 next steps ordered by expected impact.
 Always cite the builder (name and @handle) and the source post URL for every experiment or number you use. Totals marked "estimated" were added up by consumer.labs, so say so. Never invent numbers that are not in the results.`;
 
 const ro = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
@@ -54,6 +56,18 @@ function buildServer() {
     inputSchema: { category: z.enum(TOOL_CATEGORIES).optional().describe('Limit to one category.') },
     annotations: { title: 'List tools', ...ro }
   }, async ({ category }) => reply(listTools(db(), category)));
+
+  // The audit agent: the user's AI audits their app with the tools above.
+  server.registerPrompt('audit_my_app', {
+    title: 'Audit my app',
+    description: 'Audit a mobile app against what other builders tested, then get 3 next steps with cited experiments.',
+    argsSchema: {
+      app: z.string().describe('What the app does, its price and its numbers now, like "Habit tracker, $6.99/week, 2K downloads and $800/mo, users from TikTok".'),
+      goal: z.string().optional().describe('Optional goal, like "reach $5K/mo" or "fix onboarding".')
+    }
+  }, ({ app, goal }) => ({
+    messages: [{ role: 'user', content: { type: 'text', text: auditPrompt({ app, goal }) } }]
+  }));
 
   return server;
 }

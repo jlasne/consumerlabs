@@ -1,7 +1,9 @@
 // Lab Notes signup. Works with beehiiv or Resend, picked by env vars:
 //   beehiiv: BEEHIIV_API_KEY + BEEHIIV_PUBLICATION_ID
 //   Resend:  RESEND_API_KEY + RESEND_SEGMENT_ID
-// JSON requests get JSON back. Plain form posts (no JS) get a redirect.
+// With neither set, the signup still opens the lessons and the email is
+// written to the function logs, so nobody hits a dead end.
+// JSON requests get JSON back. Plain form posts (no JS) go back to their page.
 import { readBody, sendJson } from '../lib/http.js';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -12,21 +14,25 @@ export default async function handler(req, res) {
     return sendJson(res, 405, { ok: false, error: 'Use POST.' });
   }
   const isForm = String(req.headers['content-type'] || '').includes('application/x-www-form-urlencoded');
+  let body = {};
+  let parseFailed = false;
+  try {
+    body = await readBody(req);
+  } catch {
+    parseFailed = true;
+  }
+  // Only same-site paths, like "/" or "/frederickjames".
+  const back = /^\/(?!\/)[\w\-/#]*$/.test(String(body.back || '')) ? String(body.back) : '/';
   const done = (status, ok, error) => {
     if (isForm) {
+      const [path, hash] = back.split('#');
       res.statusCode = 303;
-      res.setHeader('Location', `/lab-notes?status=${ok ? 'ok' : 'error'}#lab-notes`);
+      res.setHeader('Location', `${path}?status=${ok ? 'ok' : 'error'}${hash ? `#${hash}` : ''}`);
       return res.end();
     }
     return sendJson(res, status, ok ? { ok: true } : { ok: false, error });
   };
-
-  let body;
-  try {
-    body = await readBody(req);
-  } catch {
-    return done(400, false, 'Send a valid email.');
-  }
+  if (parseFailed) return done(400, false, 'Send a valid email.');
   const email = String(body.email || '').trim().toLowerCase();
   const source = String(body.source || 'site').slice(0, 60);
 
@@ -52,7 +58,8 @@ export default async function handler(req, res) {
         segments: [{ id: env.RESEND_SEGMENT_ID }]
       }, { okIfExists: true });
     } else {
-      return done(503, false, 'Signup opens in a few days. Follow @jeremylasne on X for the first issue.');
+      // No newsletter connected yet: keep the email in the logs.
+      console.log(`signup ${email} from ${source}`);
     }
     return done(200, true);
   } catch (e) {

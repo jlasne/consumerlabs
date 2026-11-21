@@ -6,26 +6,24 @@ Live at **consumerlabs.app**.
 - Static HTML built from JSON by one Node script, zero runtime framework.
 - 2 Vercel functions: the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.
 
-## One page, one goal
+## 3 pages, 1 goal: the email
 
-| Page | The one thing a visitor does |
-|---|---|
-| `/` | Search the experiments. The home page is the database |
-| `/experiments/<topic>` | Search one topic |
-| `/builders` | Pick a builder |
-| `/<handle>` | Read one builder |
-| `/bench` | Find a tool |
-| `/mcp` | Copy the server link |
-| `/lab-notes` | Subscribe |
+| Page | Open to all | Opens with an email |
+|---|---|---|
+| `/` | The headline, 3 lessons, the builders | Every lesson |
+| `/<handle>` | Revenue, apps, the climb, how they grow | Their lessons |
+| `/mcp` | What the MCP does, the 3 steps | The link, the setup lines and the audit prompt |
 
-Each page carries one handwritten note that points at its action. Keep new pages to that rule: one goal, one note.
+One signup opens every page on that browser (saved in localStorage). The lock is soft: lessons stay in the HTML, so search engines read them, and the page marks them as gated content.
+
+Hidden for now, back from git history when needed: the Bench page, topic pages, search and filters. The Bench data still powers the MCP `list_tools` tool.
 
 ## The look
 
 - **Paper, ink and one green apple marker** (`#8ee04a`, `#86d94a` in dark mode). Text on the marker is always dark, so it reads the same in both modes.
 - **The marker lands on numbers.** Each result gets its key number marked ("30%", "$2,700", "2x"). The build picks the first number. Set `"key"` on an experiment to pick another one.
-- **One motion: the marker swipe.** It runs on headlines at load, on key numbers as rows scroll in and on search hits.
-- **The reel** on the home page shows one real result in giant type and rotates through 8 of them. The first slide is the experiment with `"featured": true`.
+- **One motion: the marker swipe.** It runs on headlines at load and on key numbers as rows scroll in.
+- **This week's pick** is the experiment with `"featured": true`. It sits first in the list on the home page.
 
 ## Run it
 
@@ -45,6 +43,7 @@ npm run check      # build and fail on any warning (run before publishing)
 | `lib/data.js` | Loads and checks the data, computes counts and rankings |
 | `lib/render.js` | Every page template |
 | `lib/search.js` | Answers for the 4 MCP tools |
+| `lib/audit.js` | The audit prompt, for the MCP and the `/mcp` page |
 | `api/mcp.js` | MCP server (stateless streamable HTTP). Browsers on `/mcp` get the setup page |
 | `api/subscribe.js` | Lab Notes signup (beehiiv or Resend) |
 | `static/` | CSS, JS, favicon, share image. Copied as is |
@@ -71,7 +70,7 @@ Set one pair of environment variables in Vercel. beehiiv wins if both are set.
 | beehiiv | `BEEHIIV_API_KEY`, `BEEHIIV_PUBLICATION_ID` |
 | Resend | `RESEND_API_KEY`, `RESEND_SEGMENT_ID` |
 
-With neither set, the form answers "Signup opens in a few days".
+With neither set, the signup still opens the lessons and writes the email to the function logs. Connect one provider before you share the site.
 
 ## Redirect the prototype
 
@@ -89,6 +88,8 @@ Add to `vercel.json` in `jlasne/jeremyportfolio` (Vercel sends `permanent` redir
 ## MCP
 
 Endpoint: `https://consumerlabs.app/mcp`. Tools: `search_experiments(query, topic?, with_number?)`, `get_builder(handle)`, `list_topics()`, `list_tools(category?)`. Every answer cites the builder and the source post.
+
+Prompt: `audit_my_app(app, goal?)`. The user's AI audits their app topic by topic against the experiments and returns 3 next steps, each cited. The same text, with blanks to fill, sits on the `/mcp` page (`lib/audit.js`).
 
 ```bash
 claude mcp add --transport http consumerlabs https://consumerlabs.app/mcp
