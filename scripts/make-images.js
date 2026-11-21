@@ -22,14 +22,14 @@ mark { background:${marker} center / 100% 100% no-repeat; color:#111; padding:.0
 .note { position:absolute; left:590px; top:392px; font-family:Caveat,cursive; font-weight:600; font-size:52px; line-height:1; transform:rotate(-4deg); }
 .note svg { position:absolute; left:-112px; top:-34px; width:100px; transform:scaleY(-1); fill:none; stroke:#161616; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; overflow:visible; }
 .foot { margin-top:auto; display:flex; justify-content:space-between; align-items:center; font-size:28px; }
-.brand { font-weight:800; letter-spacing:-.02em; display:flex; align-items:center; gap:16px; } .brand i { font-style:normal; color:#8b8b87; font-weight:500; }
+.brand { display:flex; align-items:center; gap:16px; } .hw { font:700 46px/1 Caveat,cursive; transform:rotate(-2deg); } .hw b { color:#5aa82a; }
 .brand svg { width:52px; height:52px; }
 .n { font-family:"Geist Mono",monospace; font-size:22px; color:#8b8b87; background:#f7f7f5; padding-left:10px; }
 </style></head><body>
 <div class="lab">the database of what works in mobile apps</div>
 <h1>What works in mobile apps.<br><mark>Tested by the builders.</mark></h1>
-<div class="note">every result links to its post<svg viewBox="0 0 64 46"><path d="M59 3 C 58 19, 45 32, 9 35"/><path d="M9 35 l 12 -9"/><path d="M9 35 l 13 6"/></svg></div>
-<div class="foot"><span class="brand">${svg}<span>consumer<i>.</i>labs</span></span><span class="n">consumerlabs.app</span></div>
+<div class="note" style="display:none">every result links to its post<svg viewBox="0 0 64 46"><path d="M59 3 C 58 19, 45 32, 9 35"/><path d="M9 35 l 12 -9"/><path d="M9 35 l 13 6"/></svg></div>
+<div class="foot"><span class="brand">${svg}<span class="hw">consumerlabs<b>.</b>app</span></span><span class="n">every result links to its post</span></div>
 </body></html>`;
 
 const browser = await chromium.launch();
@@ -37,7 +37,7 @@ const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
 await page.setContent(og, { waitUntil: 'networkidle' });
 await page.screenshot({ path: new URL('../static/og.png', import.meta.url).pathname });
 await page.setViewportSize({ width: 180, height: 180 });
-await page.setContent(`<html><body style="margin:0;background:#161616">${svg.replace('<svg ', '<svg width="180" height="180" ')}</body></html>`);
+await page.setContent(`<html><body style="margin:0;background:#8ee04a">${svg.replace('<svg ', '<svg width="180" height="180" ').replace('rx="14"', 'rx="0"')}</body></html>`);
 await page.screenshot({ path: new URL('../static/apple-touch-icon.png', import.meta.url).pathname });
 await browser.close();
 console.log(`✓ og.png and apple-touch-icon.png (${db.experiments.length} experiments in data)`);

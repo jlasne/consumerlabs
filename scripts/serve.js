@@ -49,4 +49,4 @@ createServer(async (req, res) => {
     res.writeHead(500);
     res.end('error');
   }
-}).listen(PORT, () => console.log(`consumer.labs on http://localhost:${PORT}`));
+}).listen(PORT, () => console.log(`consumerlabs.app on http://localhost:${PORT}`));

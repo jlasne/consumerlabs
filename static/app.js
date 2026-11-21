@@ -1,4 +1,4 @@
-// consumer.labs: the email lock, the marker and copy buttons. No framework.
+// consumerlabs.app: the email lock, the marker and copy buttons. No framework.
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];

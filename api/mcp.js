@@ -1,4 +1,4 @@
-// consumer.labs MCP server: read-only, stateless, streamable HTTP.
+// consumerlabs.app MCP server: read-only, stateless, streamable HTTP.
 // The same URL (/mcp) shows the setup page to browsers.
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/streamableHttp.js';
@@ -12,16 +12,16 @@ import { readBody, sendJson } from '../lib/http.js';
 let cache;
 const db = () => (cache ||= loadDb());
 
-const INSTRUCTIONS = `consumer.labs is a database of experiments shared in public by mobile app builders: what they changed, what happened and the post that proves it.
+const INSTRUCTIONS = `consumerlabs.app is a database of experiments shared in public by mobile app builders: what they changed, what happened and the post that proves it.
 Use search_experiments for "what works" questions, get_builder for one person, list_topics to see coverage and list_tools for the tools builders use.
 When someone asks you to audit their app, follow the audit_my_app prompt: check each topic against the experiments, then give 3 next steps ordered by expected impact.
-Always cite the builder (name and @handle) and the source post URL for every experiment or number you use. Totals marked "estimated" were added up by consumer.labs, so say so. Never invent numbers that are not in the results.`;
+Always cite the builder (name and @handle) and the source post URL for every experiment or number you use. Totals marked "estimated" were added up by consumerlabs.app, so say so. Never invent numbers that are not in the results.`;
 
 const ro = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const reply = (r) => ({ content: [{ type: 'text', text: r.text }], ...(r.error ? { isError: true } : {}) });
 
 function buildServer() {
-  const server = new McpServer({ name: 'consumerlabs', title: 'consumer.labs', version: '1.0.0' }, { instructions: INSTRUCTIONS });
+  const server = new McpServer({ name: 'consumerlabs', title: 'consumerlabs.app', version: '1.0.0' }, { instructions: INSTRUCTIONS });
 
   server.registerTool('search_experiments', {
     title: 'Search experiments',

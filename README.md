@@ -1,7 +1,7 @@
-# consumer.labs
+# consumerlabs.app
 
 The database of what works in mobile apps, built from what app builders share in public.
-Live at **consumerlabs.app**.
+Live at **consumerlabs.app**. Logo: a handwritten c with a green bar, the money stroke and the "l" of labs.
 
 - Static HTML built from JSON by one Node script, zero runtime framework.
 - 2 Vercel functions: the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.

@@ -1,4 +1,4 @@
-/* consumer.labs. Paper, ink, one green apple marker and a few handwritten notes. */
+/* consumerlabs.app. Paper, ink, one green apple marker and a few handwritten notes. */
 :root {
   --bg:#f7f7f5; --ink:#161616; --ink2:#454543; --muted:#8b8b87; --faint:#b4b4af;
   --line:#e6e6e1; --dot:#cbcbc5; --card:#fff; --good:#1f8f4e; --bad:#b4472f; --pen:#1b1b19;
@@ -73,9 +73,6 @@ mark.key { padding:.04em .28em .06em; margin:0 -.05em; transition:background-siz
 .brand { display:inline-flex; align-items:center; gap:9px; color:var(--ink); font-weight:800; letter-spacing:-.02em; font-size:16px; text-decoration:none; }
 .brand i { font-style:normal; color:var(--muted); font-weight:500; }
 .logo { width:24px; height:24px; flex:none; }
-.logo rect { fill:var(--ink); }
-.logo path { fill:none; stroke:var(--bg); stroke-width:6; stroke-linecap:round; }
-.logo circle { fill:var(--mark); }
 .nav { display:flex; gap:16px; align-items:center; }
 .nav > a:not(.btn) { text-decoration:none; color:var(--muted); }
 .nav > a:not(.btn):hover, .nav > a[aria-current] { color:var(--ink); }
@@ -503,3 +500,8 @@ a.tile:hover .tile-total span::after, a.tile:focus-visible .tile-total span::aft
 @media (max-width:700px) {
   .foot-row { flex-direction:column; align-items:flex-start; gap:4px; }
 }
+
+/* the name, handwritten next to the green C */
+.logo { width:28px; height:28px; border-radius:7px; }
+.brand .word { font-family:var(--hand); font-weight:700; font-size:26px; line-height:1; letter-spacing:0; transform:rotate(-2deg); display:inline-block; color:var(--ink); }
+.brand .word b { color:var(--mark); font-weight:700; }
