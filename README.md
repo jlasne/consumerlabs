@@ -8,7 +8,7 @@ Live at **consumerlabs.app**.
 
 ## One promise, one job per page
 
-Every email box says "Get Lab Notes": 1 email every Monday with 3 experiments, plus the AI agent setup. One signup on a browser is remembered (localStorage) and opens the setup on `/agents`.
+Every email box says "Get Lab Notes": an email every Wednesday and Sunday, plus the AI agent setup. One signup on a browser is remembered (localStorage) and opens the setup on `/agents`.
 
 | Page | Job |
 |---|---|
