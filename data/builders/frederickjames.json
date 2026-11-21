@@ -1,0 +1,196 @@
+{
+  "name": "Frederick James",
+  "handle": "frederickjames",
+  "asof": "2026-11-21",
+  "one": "Indie iOS maker. Ships consumer apps alone and co-builds Reception.sh, a SaaS for other app makers.",
+  "teaser": "14 ideas in 3 years. Now a stealth app past $10K MRR and a SaaS for app makers.",
+  "total": "$11K+",
+  "total_note": "a month, estimated, apps and SaaS together",
+  "stats": [
+    ["14", "app ideas in 3 years"],
+    ["$10K", "MRR on a stealth app"],
+    ["34", "days to $1.5K MRR, habit tracker"]
+  ],
+  "apps": [
+    { "name": "Stealth app", "category": "Name kept private", "status": "live", "revenue": "Crossed $10K MRR", "date": "2026-11-06", "url": "https://x.com/frederickjames/status/2118656154133803200" },
+    { "name": "Habit tracker", "category": "Productivity", "status": "live", "revenue": "$1.5K MRR in 34 days", "date": "2026-07-02", "url": "https://x.com/frederickjames/status/2072627105460875496" },
+    { "name": "His 75.", "category": "Social challenge", "status": "live", "revenue": "", "date": "", "url": "" },
+    { "name": "Looksmaxxing app", "category": "Lifestyle", "status": "closed", "revenue": "Flopped", "date": "", "url": "https://x.com/frederickjames/status/2068589917878304920" }
+  ],
+  "products": [
+    { "name": "Reception.sh", "kind": "SaaS", "note": "co-built", "status": "live", "revenue": "$900 MRR", "date": "2026-11-20", "url": "https://x.com/frederickjames/status/2123804760121979268" }
+  ],
+  "climb_title": "the climb, habit tracker",
+  "climb": [
+    { "when": "day 1", "value": "launch", "url": "" },
+    { "when": "12 days", "value": "$406/mo", "url": "" },
+    { "when": "21 days", "value": "$769/mo", "url": "" },
+    { "when": "34 days", "value": "$1.5K MRR", "url": "https://x.com/frederickjames/status/2072627105460875496" }
+  ],
+  "start": {
+    "summary": "Native Swift, RevenueCat and a hard paywall. Apple Search Ads from day one on competitor keywords, $20 to $50 a day after $100 of free credits.",
+    "urls": [
+      "https://x.com/frederickjames/status/2065002508825550860",
+      "https://x.com/frederickjames/status/2068346460563743050",
+      "https://x.com/frederickjames/status/2072627105460875496"
+    ]
+  },
+  "now": {
+    "summary": "TikTok ads first, then organic: X content, TikTok and Instagram videos, automated slideshows. Localized pricing and screenshots, plus a lifetime plan.",
+    "urls": [
+      "https://x.com/frederickjames/status/2091503229146194334",
+      "https://x.com/frederickjames/status/2121630458240962794",
+      "https://x.com/frederickjames/status/2123394913731833871"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Added a monthly plan next to weekly and yearly, behind a hard paywall",
+      "result": "Conversion went up",
+      "topic": "paywall",
+      "quote": "Pricing: 7.99/w & 49.99/y. Adding 14.99/m boosted conversion. Hard paywall in RevenueCat.",
+      "date": "2026-06-20",
+      "url": "https://x.com/frederickjames/status/2068346460563743050"
+    },
+    {
+      "change": "Showed an exit offer, like a lifetime plan, when people left checkout",
+      "result": "$2,700 from abandoned checkouts",
+      "topic": "paywall",
+      "quote": "I've made $2,700 from transaction abandon.",
+      "date": "2026-09-28",
+      "url": "https://x.com/frederickjames/status/2104522475761455536"
+    },
+    {
+      "change": "Localized pricing, screenshots and store info, then added a lifetime plan",
+      "result": "Revenue up about 30%",
+      "topic": "paywall",
+      "quote": "After I swapped to organic, this combo increased my revenue by about 30%.",
+      "date": "2026-11-14",
+      "url": "https://x.com/frederickjames/status/2121630458240962794",
+      "featured": true
+    },
+    {
+      "change": "Set US prices at 6.99/w, 14.99/m and 49.99/yr, then scaled them by each country's spending power",
+      "result": "",
+      "topic": "paywall",
+      "quote": "6.99/w 14.99/m 49.99/yr 49.99/lifetime 29.99/yr exit offer",
+      "date": "2026-11-14",
+      "url": "https://x.com/frederickjames/status/2121640550311022929"
+    },
+    {
+      "change": "Built a 13-step onboarding, measured it in PostHog and iterated",
+      "result": "85%+ of users finish onboarding",
+      "topic": "onboarding",
+      "quote": "13 step onboarding. Measured onboarding with PostHog. Iterated till 85%+ onboarding.",
+      "date": "2026-06-20",
+      "url": "https://x.com/frederickjames/status/2068346460563743050"
+    },
+    {
+      "change": "Asked for a rating during onboarding and tweaked a minimal paywall",
+      "result": "3-4% paywall conversion",
+      "topic": "onboarding",
+      "quote": "Ratings during onboarding (patched). Tweaked paywall till 3-4% conversion.",
+      "date": "2026-06-20",
+      "url": "https://x.com/frederickjames/status/2068346460563743050"
+    },
+    {
+      "change": "Shipped the app with no notifications",
+      "result": "Retention 2x",
+      "topic": "retention",
+      "quote": "No notifications: this 2x'd my retention.",
+      "date": "2026-06-20",
+      "url": "https://x.com/frederickjames/status/2068346460563743050"
+    },
+    {
+      "change": "Ranked store page work in order: screenshots, reviews, name and subtitle, icon",
+      "result": "",
+      "topic": "app-store",
+      "quote": "1. App Screenshots. 2. Reviews. 3. Name & Subtitle. 4. App Icon.",
+      "date": "2026-07-12",
+      "url": "https://x.com/_frederickjames/status/2076351086043033841"
+    },
+    {
+      "change": "Translated the store page into 40+ languages with Claude and the App Store Connect CLI",
+      "result": "",
+      "topic": "app-store",
+      "quote": "do it with claude & CLI very easy and quick",
+      "date": "2026-11-16",
+      "url": "https://x.com/frederickjames/status/2122145624439308762"
+    },
+    {
+      "change": "Ran Apple Search Ads from day one on competitor names",
+      "result": "Carries an app to at least $1K/mo, in his words",
+      "topic": "ads",
+      "quote": "Apple ads will carry you to at least 1k/mo",
+      "date": "2026-10-16",
+      "url": "https://x.com/frederickjames/status/2111137088871555182"
+    },
+    {
+      "change": "Gave each TikTok creative $50, then scaled only the ones with CPA under LTV",
+      "result": "",
+      "topic": "ads",
+      "quote": "Give each creative $50 of spend. After $50, if CPA < LTV then scale it.",
+      "date": "2026-07-24",
+      "url": "https://x.com/frederickjames/status/2080603050327097694"
+    },
+    {
+      "change": "Aimed for profit on the first transaction",
+      "result": "Worked better for him",
+      "topic": "ads",
+      "quote": "Better for me: Aimed for profit on first transaction.",
+      "date": "2026-07-14",
+      "url": "https://x.com/frederickjames/status/2076981359751352623"
+    },
+    {
+      "change": "Shared the build on X with videos",
+      "result": "400 to 5K+ followers in 2 months",
+      "topic": "content",
+      "quote": "Videos have been a big part of my growth. 400 to 5k+ followers in 2 months!",
+      "date": "2026-07-19",
+      "url": "https://x.com/_frederickjames/status/2078814528326803900"
+    },
+    {
+      "change": "Automated slideshows for TikTok and Instagram",
+      "result": "Passive income, amount not shared",
+      "topic": "content",
+      "quote": "Automate slideshows instead. Create passive income.",
+      "date": "2026-11-19",
+      "url": "https://x.com/frederickjames/status/2123394913731833871"
+    },
+    {
+      "change": "Sold to a deep human need, read competitor reviews and obsessed over design",
+      "result": "",
+      "topic": "building",
+      "quote": "Sell to a deep human need. Obsessed over design, feel & ui. Read reviews to see pain points.",
+      "date": "2026-06-20",
+      "url": "https://x.com/frederickjames/status/2068346460563743050"
+    },
+    {
+      "change": "Kept shipping new ideas after each one failed",
+      "result": "A winner after 13 ideas in 3 years",
+      "topic": "building",
+      "quote": "Failed for 3 years, and 13 different ideas. Winning is simply losing on a long enough timeline.",
+      "date": "2026-06-20",
+      "url": "https://x.com/frederickjames/status/2068346460563743050"
+    },
+    {
+      "change": "Ignored early churn and fixed the top of the funnel first",
+      "result": "",
+      "topic": "building",
+      "quote": "Ignored churn. Noisy signal in b2c. Top of funnel more important at first.",
+      "date": "2026-07-02",
+      "url": "https://x.com/frederickjames/status/2072627105460875496"
+    }
+  ],
+  "tools": [
+    { "name": "RevenueCat", "category": "payments", "quote": "Pricing: 7.99/w & 49.99/y. Adding 14.99/m boosted conversion. Hard paywall in RevenueCat.", "url": "https://x.com/frederickjames/status/2068346460563743050" },
+    { "name": "PostHog", "category": "analytics", "quote": "13 step onboarding. Measured onboarding with PostHog. Iterated till 85%+ onboarding.", "url": "https://x.com/frederickjames/status/2068346460563743050" },
+    { "name": "Claude", "category": "AI", "quote": "do it with claude & CLI very easy and quick", "url": "https://x.com/frederickjames/status/2122145624439308762" },
+    { "name": "App Store Connect CLI", "category": "dev", "quote": "do it with claude & CLI very easy and quick", "url": "https://x.com/frederickjames/status/2122145624439308762" },
+    { "name": "Apple Search Ads", "category": "ads", "quote": "Apple ads will carry you to at least 1k/mo", "url": "https://x.com/frederickjames/status/2111137088871555182" },
+    { "name": "TikTok Ads", "category": "ads", "quote": "Give each creative $50 of spend. After $50, if CPA < LTV then scale it.", "url": "https://x.com/frederickjames/status/2080603050327097694" },
+    { "name": "AppsFlyer", "category": "attribution", "quote": "", "url": "" },
+    { "name": "Cloudflare", "category": "backend", "quote": "", "url": "" },
+    { "name": "Swift", "category": "dev", "quote": "", "url": "" }
+  ]
+}

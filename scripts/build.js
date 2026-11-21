@@ -1,0 +1,84 @@
+// Builds the static site into public/ from data/.
+//   node scripts/build.js           build, print warnings
+//   node scripts/build.js --strict  also fail on warnings (use before publishing)
+import { mkdirSync, rmSync, writeFileSync, readFileSync, readdirSync, copyFileSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { loadDb, SITE } from '../lib/data.js';
+import { homePage, builderPage, experimentsPage, benchPage, labNotesPage, notFoundPage } from '../lib/render.js';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const OUT = join(ROOT, 'public');
+const STATIC = join(ROOT, 'static');
+const strict = process.argv.includes('--strict');
+
+const db = loadDb();
+
+// Group the "not confirmed" notes into one line so real problems stand out.
+const unconfirmed = db.warnings.filter((w) => w.endsWith('not confirmed by Jeremy yet'));
+const warnings = db.warnings.filter((w) => !w.endsWith('not confirmed by Jeremy yet'));
+if (unconfirmed.length) warnings.push(`tools.json: ${unconfirmed.length} tools in Jeremy's selection are not confirmed yet (set "confirmed": true)`);
+
+if (db.errors.length) {
+  console.error(`\n✗ ${db.errors.length} data error(s):\n  ${db.errors.join('\n  ')}\n`);
+  process.exit(1);
+}
+
+rmSync(OUT, { recursive: true, force: true });
+mkdirSync(OUT, { recursive: true });
+
+// Copy static assets.
+for (const f of readdirSync(STATIC)) {
+  if (statSync(join(STATIC, f)).isFile()) copyFileSync(join(STATIC, f), join(OUT, f));
+}
+const hash = (f) => createHash('sha1').update(readFileSync(join(STATIC, f))).digest('hex').slice(0, 8);
+const assets = { css: hash('styles.css'), js: hash('app.js') };
+
+const pages = [];
+const write = (path, html, { sitemap = true, lastmod = db.updated } = {}) => {
+  // cleanUrls: /bench -> bench.html, / -> index.html
+  const file = path === '/' ? 'index.html' : `${path.slice(1)}.html`;
+  const full = join(OUT, file);
+  mkdirSync(dirname(full), { recursive: true });
+  writeFileSync(full, html);
+  checkSeo(path, html);
+  if (sitemap) pages.push({ path, lastmod });
+};
+
+write('/', homePage(db, assets));
+write('/experiments', experimentsPage(db, null, assets));
+for (const t of db.topics) write(`/experiments/${t.slug}`, experimentsPage(db, t.slug, assets), { sitemap: t.count > 0 });
+write('/bench', benchPage(db, assets));
+write('/lab-notes', labNotesPage(db, assets));
+for (const b of db.builders) write(`/${b.handle}`, builderPage(db, b, assets), { lastmod: b.asof });
+write('/404', notFoundPage(db, assets), { sitemap: false });
+// /mcp is served by api/mcp.js (the same URL is the MCP endpoint), so it is
+// listed in the sitemap but not written here.
+pages.push({ path: '/mcp', lastmod: db.updated });
+
+writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${pages.map((p) => `  <url><loc>${SITE.url}${p.path === '/' ? '/' : p.path}</loc>${p.lastmod ? `<lastmod>${p.lastmod}</lastmod>` : ''}</url>`).join('\n')}
+</urlset>
+`);
+writeFileSync(join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE.url}/sitemap.xml\n`);
+
+function checkSeo(path, html) {
+  const title = (html.match(/<title>(.*?)<\/title>/) || [])[1] || '';
+  const desc = (html.match(/<meta name="description" content="(.*?)">/) || [])[1] || '';
+  const t = decode(title).length;
+  const d = decode(desc).length;
+  if (t > 60) warnings.push(`seo ${path}: title is ${t} characters (max 60)`);
+  if (d < 70 || d > 160) warnings.push(`seo ${path}: description is ${d} characters (70 to 160)`);
+  if (/—/.test(html)) warnings.push(`copy ${path}: contains an em dash`);
+}
+function decode(s) {
+  return s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+}
+
+console.log(`✓ built ${pages.length + 1} pages: ${db.builders.length} builder(s), ${db.experiments.length} experiments, ${db.toolCount} tools`);
+if (warnings.length) {
+  console.log(`\n! ${warnings.length} warning(s):\n  ${warnings.join('\n  ')}\n`);
+  if (strict) process.exit(1);
+}

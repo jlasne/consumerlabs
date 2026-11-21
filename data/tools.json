@@ -1,0 +1,21 @@
+{
+  "selection": [
+    { "name": "Claude", "aka": ["Claude Code"], "label": "Claude and Claude Code", "category": "AI", "url": "https://claude.com", "why": "Plans features, writes the code and fixes bugs from one chat or the terminal.", "affiliate_url": "", "confirmed": false },
+    { "name": "Vercel", "category": "backend", "url": "https://vercel.com", "why": "Hosts sites and APIs. Each git push ships a new version.", "affiliate_url": "", "confirmed": false },
+    { "name": "Supabase", "category": "backend", "url": "https://supabase.com", "why": "Postgres database, auth and file storage in one project.", "affiliate_url": "", "confirmed": false },
+    { "name": "Convex", "category": "backend", "url": "https://www.convex.dev", "why": "A realtime backend you write in TypeScript, next to the app code.", "affiliate_url": "", "confirmed": false },
+    { "name": "Resend", "category": "email", "url": "https://resend.com", "why": "Sends app emails and newsletters from one API.", "affiliate_url": "", "confirmed": false },
+    { "name": "PostHog", "category": "analytics", "url": "https://posthog.com", "why": "Funnels, session replays and feature flags in one tool.", "affiliate_url": "", "confirmed": false },
+    { "name": "CapCut", "category": "video", "url": "https://www.capcut.com", "why": "Edits short videos for TikTok, Reels and X.", "affiliate_url": "", "confirmed": false },
+    { "name": "Apify", "category": "data", "url": "https://apify.com", "why": "Scrapes public data, like app reviews and posts, on a schedule.", "affiliate_url": "", "confirmed": false }
+  ],
+  "catalog": [
+    { "name": "RevenueCat", "category": "payments", "url": "https://www.revenuecat.com" },
+    { "name": "AppsFlyer", "category": "attribution", "url": "https://www.appsflyer.com" },
+    { "name": "App Store Connect CLI", "category": "dev", "url": "" },
+    { "name": "Apple Search Ads", "aka": ["Apple Ads"], "category": "ads", "url": "https://ads.apple.com" },
+    { "name": "TikTok Ads", "category": "ads", "url": "https://ads.tiktok.com" },
+    { "name": "Cloudflare", "category": "backend", "url": "https://www.cloudflare.com" },
+    { "name": "Swift", "aka": ["native Swift", "SwiftUI"], "category": "dev", "url": "https://developer.apple.com/swift/" }
+  ]
+}
