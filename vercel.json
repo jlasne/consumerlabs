@@ -6,7 +6,8 @@
   "trailingSlash": false,
   "functions": {
     "api/mcp.js": { "includeFiles": "{data,static}/**", "maxDuration": 15 },
-    "api/subscribe.js": { "maxDuration": 10 }
+    "api/subscribe.js": { "maxDuration": 10 },
+    "api/ask.js": { "includeFiles": "data/**", "maxDuration": 60 }
   },
   "rewrites": [
     { "source": "/mcp", "destination": "/api/mcp" }

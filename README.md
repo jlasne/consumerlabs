@@ -4,19 +4,29 @@ The database of what works in mobile apps, built from what app builders share in
 Live at **consumerlabs.app**.
 
 - Static HTML built from JSON by one Node script, zero runtime framework.
-- 2 Vercel functions: the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.
+- 3 Vercel functions: the AI at `/api/ask`, the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.
 
-## 3 pages, 1 goal: the email
+## AI first
+
+The home page is an ask box. A founder asks a question or describes their app; Claude answers from the lessons only and cites each claim as [n]. The page turns each [n] into a source card with the builder and the post. The list of lessons and builders is the search under it.
 
 | Page | Open to all | Opens with an email |
 |---|---|---|
-| `/` | The headline, 3 lessons, the builders | Every lesson |
-| `/<handle>` | Revenue, apps, the climb, how they grow | Their lessons |
+| `/` | 1 answer, 3 lessons, the builders, search | Follow-up questions, every lesson |
+| `/<handle>` | Revenue, apps, the climb, how they grow, "Ask the AI about them" | Their lessons |
 | `/mcp` | What the MCP does, the 3 steps | The link, the setup lines and the audit prompt |
 
 One signup opens every page on that browser (saved in localStorage). The lock is soft: lessons stay in the HTML, so search engines read them, and the page marks them as gated content.
 
-Hidden for now, back from git history when needed: the Bench page, topic pages, search and filters. The Bench data still powers the MCP `list_tools` tool.
+### Turn the AI on
+
+Add `ANTHROPIC_API_KEY` in Vercel (Settings, Environment Variables), then redeploy. Without it, `/api/ask` answers with the closest lessons by keyword, in the same cited format, and the page says AI answers switch on soon. If Claude is down or rate limited, it falls back the same way.
+
+- Model: Claude Opus 5.5, `low` effort for quick questions, `medium` for app descriptions over 200 characters. The server-side refusal fallback is on (`fallbacks: "default"`).
+- The rules and every lesson sit in the system prompt, cached, so repeat questions pay the cached rate for them.
+- Guards: 1 free question per browser before the email, 12 questions per IP per 10 minutes per server instance, 1,500 characters per message, the last 6 turns only. For a hard cap, set a monthly spend limit on the Anthropic key and a rate limit rule on `/api/ask` in Vercel Firewall.
+
+Hidden for now, back from git history when needed: the Bench page, topic pages and the filters. The Bench data still powers the MCP `list_tools` tool.
 
 ## The look
 
@@ -44,6 +54,8 @@ npm run check      # build and fail on any warning (run before publishing)
 | `lib/render.js` | Every page template |
 | `lib/search.js` | Answers for the 4 MCP tools |
 | `lib/audit.js` | The audit prompt, for the MCP and the `/mcp` page |
+| `lib/ask.js` | The site AI's system prompt (rules plus every lesson) and its keyword fallback |
+| `api/ask.js` | `/api/ask`: streams Claude's cited answer |
 | `api/mcp.js` | MCP server (stateless streamable HTTP). Browsers on `/mcp` get the setup page |
 | `api/subscribe.js` | Lab Notes signup (beehiiv or Resend) |
 | `static/` | CSS, JS, favicon, share image. Copied as is |
