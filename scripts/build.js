@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadDb, SITE } from '../lib/data.js';
-import { homePage, experimentsPage, experimentPage, builderPage, agentsPage, notFoundPage, xpPath } from '../lib/render.js';
+import { homePage, experimentsPage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, xpPath } from '../lib/render.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public');
@@ -50,6 +50,7 @@ const write = (path, html, { sitemap = true, lastmod = db.updated } = {}) => {
 write('/', homePage(db, assets));
 write('/experiments', experimentsPage(db, assets));
 for (const x of db.experiments) write(xpPath(x), experimentPage(db, x, assets), { lastmod: x.date });
+write('/builders', buildersPage(db, assets));
 for (const b of db.builders) write(`/${b.handle}`, builderPage(db, b, assets), { lastmod: b.asof });
 write('/agents', agentsPage(db, assets));
 write('/404', notFoundPage(db, assets), { sitemap: false });

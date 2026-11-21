@@ -4,33 +4,22 @@ The database of what works in mobile apps, built from what app builders share in
 Live at **consumerlabs.app**.
 
 - Static HTML built from JSON by one Node script, zero runtime framework.
-- 3 Vercel functions: the AI at `/api/ask`, the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.
+- 2 Vercel functions: the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.
 
-## AI first
+## One promise, one job per page
 
-The home page is an ask box. A founder asks a question or describes their app; Claude answers from the lessons only and cites each claim as [n]. The page turns each [n] into a source card with the builder and the post. The list of lessons and builders is the search under it.
+Every email box says "Get Lab Notes": 1 email every Monday with 3 experiments, plus the AI agent setup. One signup on a browser is remembered (localStorage) and opens the setup on `/agents`.
 
-| Page | What it is | Opens with an email |
-|---|---|---|
-| `/` | Lab Notes signup, the AI ask box, the 4 latest experiments | AI follow-up questions |
-| `/experiments` | Every experiment, searchable by keyword | |
-| `/experiments/<slug>` | One page per experiment, for search engines. The slug comes from the change; set `"slug"` in the builder file to fix it | |
-| `/<handle>` | One builder: revenue, apps, their experiments | |
-| `/agents` | AI agents: MCP setup and 3 ready prompts | The MCP link and the prompts |
+| Page | Job |
+|---|---|
+| `/` | Get the email. Then the builder cards |
+| `/experiments` | Find what works: search, topic chips with live counts, builder, "with a number", sort. Filters live in the URL, so a filtered list is a link |
+| `/experiments/<slug>` | One experiment for search engines: change, result, quote, builder, source, related. Set `"slug"` in the builder file to fix a URL |
+| `/builders` | Every builder |
+| `/<handle>` | One builder: total once, apps, how they started and grow now, their experiments |
+| `/agents` | Use it in your own AI: MCP link, setup, 3 prompts (open after the email) |
 
-Browsers that open `/mcp` go to `/agents`; AI clients keep using `/mcp`.
-
-One signup opens every page on that browser (saved in localStorage). The lock is soft: lessons stay in the HTML, so search engines read them, and the page marks them as gated content.
-
-### Turn the AI on
-
-Add `ANTHROPIC_API_KEY` in Vercel (Settings, Environment Variables), then redeploy. Without it, `/api/ask` answers with the closest lessons by keyword, in the same cited format, and the page says AI answers switch on soon. If Claude is down or rate limited, it falls back the same way.
-
-- Model: Claude Opus 5.5, `low` effort for quick questions, `medium` for app descriptions over 200 characters. The server-side refusal fallback is on (`fallbacks: "default"`).
-- The rules and every lesson sit in the system prompt, cached, so repeat questions pay the cached rate for them.
-- Guards: 1 free question per browser before the email, 12 questions per IP per 10 minutes per server instance, 1,500 characters per message, the last 6 turns only. For a hard cap, set a monthly spend limit on the Anthropic key and a rate limit rule on `/api/ask` in Vercel Firewall.
-
-Hidden for now, back from git history when needed: the Bench page, topic pages and the filters. The Bench data still powers the MCP `list_tools` tool.
+Browsers that open `/mcp` go to `/agents`; AI clients keep using `/mcp`. Builder files can still hold `stats` and `climb`, but pages no longer show them, so no number appears twice.
 
 ## The look
 
@@ -58,8 +47,6 @@ npm run check      # build and fail on any warning (run before publishing)
 | `lib/render.js` | Every page template |
 | `lib/search.js` | Answers for the 4 MCP tools |
 | `lib/audit.js` | The audit prompt and the ready prompts on `/agents` |
-| `lib/ask.js` | The site AI's system prompt (rules plus every lesson) and its keyword fallback |
-| `api/ask.js` | `/api/ask`: streams Claude's cited answer |
 | `api/mcp.js` | MCP server (stateless streamable HTTP). Browsers on `/mcp` go to `/agents` |
 | `api/subscribe.js` | Lab Notes signup (beehiiv or Resend) |
 | `static/` | CSS, JS, favicon, share image. Copied as is |

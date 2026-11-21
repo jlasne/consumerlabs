@@ -6,14 +6,12 @@
   "trailingSlash": false,
   "functions": {
     "api/mcp.js": { "includeFiles": "data/**", "maxDuration": 15 },
-    "api/subscribe.js": { "maxDuration": 10 },
-    "api/ask.js": { "includeFiles": "data/**", "maxDuration": 60 }
+    "api/subscribe.js": { "maxDuration": 10 }
   },
   "rewrites": [
     { "source": "/mcp", "destination": "/api/mcp" }
   ],
   "redirects": [
-    { "source": "/builders", "destination": "/experiments", "permanent": false },
     { "source": "/bench", "destination": "/", "permanent": false },
     { "source": "/lab-notes", "destination": "/#join", "permanent": false },
     { "source": "/@:handle", "destination": "/:handle", "permanent": true }
