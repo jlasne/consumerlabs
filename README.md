@@ -21,12 +21,19 @@ Every email box says "Get Lab Notes": 1 email every Monday with 3 experiments, p
 
 Browsers that open `/mcp` go to `/agents`; AI clients keep using `/mcp`. Builder files can still hold `stats` and `climb`, but pages no longer show them, so no number appears twice.
 
-## The look
+## The look: hand-drawn
 
-- **Paper, ink and one green apple marker** (`#8ee04a`, `#86d94a` in dark mode). Text on the marker is always dark, so it reads the same in both modes.
-- **The marker lands on numbers.** Each result gets its key number marked ("30%", "$2,700", "2x"). The build picks the first number. Set `"key"` on an experiment to pick another one.
-- **One motion: the marker swipe.** It runs on headlines at load and on key numbers as rows scroll in.
-- **This week's pick** is the experiment with `"featured": true`. It sits first in the list on the home page.
+Paper, ink, one green apple marker, one pen. Every hand-drawn part comes from one small kit in `static/styles.css` (search "the hand-drawn kit"), drawn as masks so it follows light and dark mode:
+
+| Part | Where |
+|---|---|
+| Marker swipe (`mark`) | Headline, key numbers in results |
+| Green squiggle | Under every section and page title |
+| Pen circle | AI agents step numbers; a builder's total on hover |
+| Wavy pen line | Above the footer |
+| Handwriting (Caveat) | 1 note with a drawn arrow per page, "Who is next?" |
+
+Rule: one handwritten note per page, pointing at the thing that matters there. Add a note with `note(text, { cls, arrowKind })` in `lib/render.js` (arrows: `swoop`, `down`, `left`).
 
 ## Run it
 

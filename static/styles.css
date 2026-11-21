@@ -421,3 +421,69 @@ ol.climb .v { font-size:20px; font-weight:700; letter-spacing:-.02em; }
   .top { flex-wrap:wrap; row-gap:0; padding-bottom:6px; }
   .nav { width:100%; gap:20px; }
 }
+
+/* ---------- the hand-drawn kit ----------
+   One pen, one marker. Shapes are masks, so they take the theme color
+   and work in dark mode:
+   squiggle  under section titles (marker green)
+   circle    around numbers (pen)
+   wave      the line above the footer (pen, light)
+   notes     one handwritten note with an arrow per page */
+:root {
+  --squiggle:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 7 C 12 2, 22 11, 32 6 S 52 2, 62 7 S 82 11, 92 6 S 110 3, 118 7' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+  --circle:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M56 7 C 82 8, 95 28, 93 53 C 91 80, 68 95, 45 93 C 19 91, 5 71, 7 46 C 9 21, 29 6, 62 10' fill='none' stroke='black' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E");
+  --wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 10'%3E%3Cpath d='M0 5 C 10 1, 20 9, 30 5 S 50 1, 60 5' fill='none' stroke='black' stroke-width='1.6'/%3E%3C/svg%3E");
+}
+
+/* squiggle under section and page titles */
+.block-h, .page-h h1 { position:relative; display:inline-block; padding-bottom:12px; }
+.block-h::after, .page-h h1::after { content:""; position:absolute; left:-2px; right:-4px; bottom:0; height:10px; background:var(--mark);
+  -webkit-mask:var(--squiggle) center / 100% 100% no-repeat; mask:var(--squiggle) center / 100% 100% no-repeat; transform:rotate(-.6deg); }
+.page-h h1 mark { padding:0 .12em; }
+
+/* hand circle around numbers: AI agents steps */
+.step-n { position:relative; background:transparent; color:var(--ink); font-family:var(--hand); font-size:26px; font-weight:700; }
+.step-n::after { content:""; position:absolute; inset:-5px -7px -4px -5px; background:var(--pen); transform:rotate(-8deg);
+  -webkit-mask:var(--circle) center / 100% 100% no-repeat; mask:var(--circle) center / 100% 100% no-repeat; }
+
+/* the builder total gets circled on hover, the experiment result is marked */
+.tile-total span { position:relative; }
+.tile-total span::after { content:""; position:absolute; inset:-12px -16px -10px -20px; background:var(--pen); opacity:0; transform:rotate(-4deg) scale(.92);
+  transition:opacity .25s, transform .35s cubic-bezier(.2,.7,.2,1); -webkit-mask:var(--circle) center / 100% 100% no-repeat; mask:var(--circle) center / 100% 100% no-repeat; }
+a.tile:hover .tile-total span, a.tile:focus-visible .tile-total span { background-size:0% 100%; color:inherit; }
+a.tile:hover .tile-total span::after, a.tile:focus-visible .tile-total span::after { opacity:1; transform:rotate(-4deg) scale(1); }
+
+/* wavy pen line above the footer */
+.foot { border-top:0; position:relative; }
+.foot::before { content:""; position:absolute; left:0; right:0; top:-5px; height:10px; background:var(--dot);
+  -webkit-mask:var(--wave) left center / 60px 10px repeat-x; mask:var(--wave) left center / 60px 10px repeat-x; }
+
+/* handwriting for the request card */
+.hand { font-family:var(--hand); font-weight:700; font-size:30px !important; line-height:1; transform:rotate(-3deg); display:inline-block; }
+
+/* notes: one per page */
+.n-side { margin-left:auto; display:inline-flex; align-items:flex-end; gap:4px; font-size:23px; }
+.n-side > span { transform:rotate(-4deg); }
+.n-side .arrow { width:17px; margin-bottom:-14px; }
+.block-row:has(.n-side) .more { margin-left:16px; }
+.n-above { display:flex; flex-direction:column; align-items:flex-start; gap:2px; margin:-6px 0 6px 40px; font-size:23px; }
+.n-above > span { transform:rotate(-3deg); }
+.n-above .arrow { width:17px; margin-left:60px; }
+.n-inline { display:inline-flex; align-items:center; gap:6px; font-size:23px; }
+.n-inline .arrow { width:44px; order:-1; }
+.n-inline > span { transform:rotate(-4deg); }
+.xp-actions { align-items:center; }
+.n-h { font-size:21px; margin-left:10px; vertical-align:middle; }
+.n-h .arrow { order:1; width:15px; }
+@media (max-width:700px) {
+  .n-side { font-size:20px; }
+  .n-side .arrow { display:none; }
+  .n-above { margin-left:16px; font-size:21px; }
+  .n-inline { font-size:21px; }
+  .xp-actions .n-inline { flex:1 1 100%; justify-content:center; }
+  .filter-row .n-inline { flex:1 1 100%; justify-content:center; }
+  .n-h { display:flex; margin:6px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tile-total span::after { transition:none; }
+}
