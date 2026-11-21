@@ -53,7 +53,9 @@
           const next = $('#q2');
           if (next) next.focus();
         } else {
-          const target = document.getElementById(location.pathname === '/mcp' ? 'steps' : (form.closest('.locked') ? '' : 'lessons'));
+          // Hero signup leads to the AI. A lock-card signup stays where it is.
+          const where = location.pathname === '/mcp' ? 'steps' : form.closest('.locked') ? '' : location.pathname === '/' ? 'ask' : '';
+          const target = where && document.getElementById(where);
           if (target) target.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
         }
       } catch (err) {
@@ -170,7 +172,7 @@
       answer.hidden = false;
       const turn = document.createElement('div');
       turn.className = 'turn';
-      turn.innerHTML = `<p class="q">${escHtml(question)}</p><div class="a"><div class="a-body"><p class="thinking">Reading the lessons<span>.</span><span>.</span><span>.</span></p></div></div>`;
+      turn.innerHTML = `<p class="q">${escHtml(question)}</p><div class="a"><div class="a-body"><p class="thinking">Reading the experiments<span>.</span><span>.</span><span>.</span></p></div></div>`;
       thread.append(turn);
       turn.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
       const body = $('.a-body', turn);
@@ -200,7 +202,7 @@
         text += dec.decode();
         if (frame) cancelAnimationFrame(frame);
         const out = render(text);
-        body.innerHTML = out.html + (mode === 'search' ? '<p class="mode">AI answers switch on soon. These are the closest lessons.</p>' : '');
+        body.innerHTML = out.html + (mode === 'search' ? '<p class="mode">AI answers switch on soon. These are the closest experiments.</p>' : '');
         $('.a', turn).insertAdjacentHTML('beforeend', sources(out.cited));
         history.push({ role: 'assistant', content: text });
         countAsk();

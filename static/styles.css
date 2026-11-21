@@ -116,7 +116,28 @@ h1 { font-size:clamp(38px,7.2vw,72px); line-height:1.04; letter-spacing:-.045em;
 .fine.center { margin-left:auto; margin-right:auto; text-align:center; }
 .fine a { color:var(--muted); }
 
-/* ---------- the ask box: the front door ---------- */
+/* ---------- where the experiments come from ---------- */
+.stats-strip { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); width:100%; max-width:820px; margin:40px auto 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.stat-cell { padding:20px 16px; text-align:center; }
+.stat-cell + .stat-cell { border-left:1px solid var(--line); }
+.stat-cell b { display:block; font-size:clamp(34px,5vw,52px); font-weight:800; letter-spacing:-.05em; line-height:1; }
+.stat-cell span { display:block; margin-top:6px; font-size:13px; color:var(--muted); line-height:1.35; }
+
+/* ---------- features: 01 ask, 02 search, 03 MCP ---------- */
+.feat { margin:0 0 64px; scroll-margin-top:16px; }
+.feat-h { display:flex; gap:16px; align-items:flex-start; padding-top:22px; margin-bottom:22px; border-top:2px dotted var(--dot); }
+.feat-n { flex:none; font:500 13px/1 var(--mono); color:#111; background:var(--mark); border-radius:8px; padding:7px 8px; margin-top:4px; }
+.feat-h h2 { margin:0 0 6px; font-size:clamp(24px,3.4vw,32px); font-weight:800; letter-spacing:-.035em; line-height:1.1; }
+.feat-h p { margin:0; font-size:16px; line-height:1.5; color:var(--ink2); max-width:600px; }
+.feat .ask-wrap { margin:0 auto; }
+.mcp-card { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; background:var(--card); border:1px solid var(--line); border-radius:22px; padding:20px 22px; box-shadow:var(--shadow); text-decoration:none; color:inherit; transition:transform .15s, border-color .15s; }
+.mcp-card:hover { transform:translateY(-2px); border-color:var(--dot); }
+.mcp-card ol { list-style:none; margin:0; padding:0; display:flex; gap:10px 26px; flex-wrap:wrap; counter-reset:m; }
+.mcp-card li { counter-increment:m; font-size:15px; color:var(--ink2); display:flex; align-items:center; gap:8px; }
+.mcp-card li::before { content:counter(m); width:24px; height:24px; border-radius:50%; border:1px solid var(--line); display:grid; place-items:center; font:500 12px/1 var(--mono); color:var(--muted); }
+.mcp-card li b { color:var(--ink); }
+
+/* ---------- the ask box ---------- */
 .ask-wrap { position:relative; width:100%; max-width:680px; margin-top:30px; }
 .ask { display:block; background:var(--card); border:1px solid var(--line); border-radius:22px; padding:14px 14px 12px 18px; box-shadow:0 1px 2px rgba(0,0,0,.03), 0 22px 60px -30px rgba(0,0,0,.3); text-align:left; transition:border-color .15s, box-shadow .15s; }
 .ask:focus-within { border-color:var(--ink); box-shadow:0 0 0 4px color-mix(in srgb, var(--mark) 55%, transparent), 0 22px 60px -30px rgba(0,0,0,.3); }
@@ -364,6 +385,12 @@ ol.climb .v { font-size:20px; font-weight:700; letter-spacing:-.02em; }
   .join input[type=email] { flex-basis:100%; }
   .join .btn { flex:1; }
   .step { grid-template-columns:1fr; gap:10px; padding:18px; }
+  .stats-strip { grid-template-columns:repeat(2,1fr); margin-top:30px; }
+  .stat-cell:nth-child(odd) { border-left:0; }
+  .stat-cell:nth-child(n+3) { border-top:1px solid var(--line); }
+  .feat-h { gap:12px; }
+  .mcp-card ol { flex-direction:column; }
+  .mcp-card .btn { flex:1; }
   .ask { padding:12px 12px 10px 14px; border-radius:18px; }
   .ask textarea { font-size:16px; min-height:96px; }
   .ask-bar { flex-wrap:wrap; }
