@@ -8,18 +8,18 @@ Live at **consumerlabs.app**.
 
 ## One promise, one job per page
 
-Every email box says "Get Lab Notes": an email every Wednesday and Sunday, plus the AI agent setup. One signup on a browser is remembered (localStorage) and opens the setup on `/agents`.
+Every email box says "Get Lab Notes": free, every Wednesday and Sunday. One signup on a browser is remembered (localStorage) and hides the signup boxes.
 
 | Page | Job |
 |---|---|
 | `/` | Get the email. Then the builder cards |
-| `/experiments` | Find what works: search, topic chips with live counts, builder, "with a number", sort. Filters live in the URL, so a filtered list is a link |
+| `/experiments` | Find what works: search plus compact dropdowns (topic with live counts, builder, sort) and "with a number". Filters live in the URL, so a filtered list is a link |
 | `/experiments/<slug>` | One experiment for search engines: change, result, quote, builder, source, related. Set `"slug"` in the builder file to fix a URL |
 | `/builders` | Every builder |
 | `/<handle>` | One builder: total once, apps, how they started and grow now, their experiments |
-| `/agents` | Use it in your own AI: MCP link, setup, 3 prompts (open after the email) |
+| `/ai` | Use it in your own AI: MCP link, setup, 3 prompts. Free |
 
-Browsers that open `/mcp` go to `/agents`; AI clients keep using `/mcp`. Builder files can still hold `stats` and `climb`, but pages no longer show them, so no number appears twice.
+Browsers that open `/mcp` (or the old `/agents`) go to `/ai`; AI clients keep using `/mcp`. Builder files can still hold `stats` and `climb`, but pages no longer show them, so no number appears twice.
 
 ## The look: hand-drawn
 
@@ -29,7 +29,7 @@ Paper, ink, one green apple marker, one pen. Every hand-drawn part comes from on
 |---|---|
 | Marker swipe (`mark`) | Headline, key numbers in results |
 | Green squiggle | Under every section and page title |
-| Pen circle | AI agents step numbers; a builder's total on hover |
+| Pen circle | AI page step numbers; a builder's total on hover |
 | Wavy pen line | Above the footer |
 | Handwriting (Caveat) | 1 note with a drawn arrow per page, "Who is next?" |
 
@@ -53,8 +53,8 @@ npm run check      # build and fail on any warning (run before publishing)
 | `lib/data.js` | Loads and checks the data, computes counts and rankings |
 | `lib/render.js` | Every page template |
 | `lib/search.js` | Answers for the 4 MCP tools |
-| `lib/audit.js` | The audit prompt and the ready prompts on `/agents` |
-| `api/mcp.js` | MCP server (stateless streamable HTTP). Browsers on `/mcp` go to `/agents` |
+| `lib/audit.js` | The audit prompt and the ready prompts on `/ai` |
+| `api/mcp.js` | MCP server (stateless streamable HTTP). Browsers on `/mcp` go to `/ai` |
 | `api/subscribe.js` | Lab Notes signup (beehiiv or Resend) |
 | `static/` | CSS, JS, favicon, share image. Copied as is |
 | `scripts/build.js` | Writes `public/`, `sitemap.xml`, `robots.txt` |

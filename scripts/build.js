@@ -52,7 +52,7 @@ write('/experiments', experimentsPage(db, assets));
 for (const x of db.experiments) write(xpPath(x), experimentPage(db, x, assets), { lastmod: x.date });
 write('/builders', buildersPage(db, assets));
 for (const b of db.builders) write(`/${b.handle}`, builderPage(db, b, assets), { lastmod: b.asof });
-write('/agents', agentsPage(db, assets));
+write('/ai', agentsPage(db, assets));
 write('/404', notFoundPage(db, assets), { sitemap: false });
 
 writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>

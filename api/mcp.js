@@ -89,7 +89,7 @@ export default async function handler(req, res) {
   // Browsers go to the setup page.
   if ((req.method === 'GET' || req.method === 'HEAD') && accept.includes('text/html') && !accept.includes('text/event-stream')) {
     res.statusCode = 307;
-    res.setHeader('Location', '/agents');
+    res.setHeader('Location', '/ai');
     res.setHeader('Vary', 'Accept');
     return res.end();
   }

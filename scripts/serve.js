@@ -27,7 +27,7 @@ createServer(async (req, res) => {
     if (path === '/mcp' || path === '/api/mcp') return await mcp(req, res);
     if (path === '/api/subscribe') return await subscribe(req, res);
     // Same redirects as vercel.json
-    const moved = { '/bench': '/', '/lab-notes': '/#join' };
+    const moved = { '/agents': '/ai', '/bench': '/', '/lab-notes': '/#join' };
     if (moved[path]) {
       res.writeHead(307, { Location: moved[path] });
       return res.end();

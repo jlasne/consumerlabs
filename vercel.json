@@ -12,6 +12,7 @@
     { "source": "/mcp", "destination": "/api/mcp" }
   ],
   "redirects": [
+    { "source": "/agents", "destination": "/ai", "permanent": true },
     { "source": "/bench", "destination": "/", "permanent": false },
     { "source": "/lab-notes", "destination": "/#join", "permanent": false },
     { "source": "/@:handle", "destination": "/:handle", "permanent": true }

@@ -49,9 +49,6 @@
         say('');
         unlock();
         // Show what just opened.
-        // On AI agents, show the setup that just opened.
-        const target = location.pathname === '/agents' && document.getElementById('steps');
-        if (target) target.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
       } catch (err) {
         say(err.message, 'bad');
       } finally {
@@ -90,8 +87,9 @@
   window.addEventListener('hashchange', openHash);
 
   // ----- /experiments: smart filters -----
-  // Search words, a topic, a builder, "with a number" and a sort. Topic counts
-  // follow the other filters. The state lives in the URL, so a filter is a link.
+  // Search words, a topic, a builder, "with a number" and a sort, all compact.
+  // Each topic option shows its count under the other filters. The state lives
+  // in the URL, so a filtered list is a link.
   const bar = $('[data-filters]');
   if (bar) {
     const list = $('#xp-list .xlist');
@@ -100,22 +98,23 @@
     const builder = $('select[name=builder]', bar);
     const sort = $('select[name=sort]', bar);
     const num = $('input[name=num]', bar);
-    const chips = $$('[data-topic]', bar);
+    const topicSel = $('select[name=topic]', bar);
+    const topicLabels = [...topicSel.options].map((o) => o.textContent);
     const shown = $('[data-shown]');
     const empty = $('[data-empty]');
     const clears = $$('[data-clear]');
     const original = rows.slice();
-    let topic = '';
 
     const p0 = new URLSearchParams(location.search);
     q.value = p0.get('q') || '';
-    topic = p0.get('topic') || '';
+    topicSel.value = p0.get('topic') || '';
     builder.value = p0.get('builder') || '';
     sort.value = p0.get('sort') === 'new' ? 'new' : 'top';
     num.checked = p0.get('num') === '1';
 
     const matches = (r, ignoreTopic) => {
       const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const topic = topicSel.value;
       return (ignoreTopic || !topic || r.dataset.topic === topic)
         && (!builder.value || r.dataset.builder === builder.value)
         && (!num.checked || r.dataset.num === '1')
@@ -132,14 +131,13 @@
         r.hidden = !ok;
         if (ok) n++;
       }
-      // Each topic chip shows how many rows it would give with the other filters.
-      for (const c of chips) {
-        const t = c.dataset.topic;
-        const count = rows.filter((r) => matches(r, true) && (!t || r.dataset.topic === t)).length;
-        c.querySelector('span').textContent = count;
-        c.setAttribute('aria-pressed', String(t === topic));
-        c.disabled = count === 0 && t !== topic;
-      }
+      // Each topic option shows how many rows it would give with the other filters.
+      [...topicSel.options].forEach((o, i) => {
+        const count = rows.filter((r) => matches(r, true) && (!o.value || r.dataset.topic === o.value)).length;
+        o.textContent = `${topicLabels[i]} (${count})`;
+        o.disabled = count === 0 && o.value !== topicSel.value;
+      });
+      const topic = topicSel.value;
       const active = q.value.trim() || topic || builder.value || num.checked || sort.value === 'new';
       shown.textContent = `${n} of ${rows.length}`;
       empty.hidden = n > 0;
@@ -158,9 +156,9 @@
     builder.addEventListener('change', apply);
     sort.addEventListener('change', apply);
     num.addEventListener('change', apply);
-    chips.forEach((c) => c.addEventListener('click', () => { topic = c.dataset.topic === topic ? '' : c.dataset.topic; apply(); }));
+    topicSel.addEventListener('change', apply);
     clears.forEach((c) => c.addEventListener('click', () => {
-      q.value = ''; topic = ''; builder.value = ''; num.checked = false; sort.value = 'top';
+      q.value = ''; topicSel.value = ''; builder.value = ''; num.checked = false; sort.value = 'top';
       apply();
     }));
     apply();
