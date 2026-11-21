@@ -16,6 +16,8 @@
     { "name": "Apple Search Ads", "aka": ["Apple Ads"], "category": "ads", "url": "https://ads.apple.com" },
     { "name": "TikTok Ads", "category": "ads", "url": "https://ads.tiktok.com" },
     { "name": "Cloudflare", "category": "backend", "url": "https://www.cloudflare.com" },
-    { "name": "Swift", "aka": ["native Swift", "SwiftUI"], "category": "dev", "url": "https://developer.apple.com/swift/" }
+    { "name": "Swift", "aka": ["native Swift", "SwiftUI"], "category": "dev", "url": "https://developer.apple.com/swift/" },
+    { "name": "Postiz", "category": "content", "url": "https://postiz.com" },
+    { "name": "Reelful", "category": "video", "url": "" }
   ]
 }

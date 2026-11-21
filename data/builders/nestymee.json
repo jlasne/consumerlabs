@@ -1,0 +1,110 @@
+{
+  "name": "Nadia Zueva",
+  "handle": "nestymee",
+  "asof": "2026-11-21",
+  "one": "Deep learning engineer building Aesty, an AI iOS stylist that builds outfits and try-ons from your own closet.",
+  "teaser": "1 AI stylist app, Aesty, past $10K MRR. Grows on 20+ TikTok accounts and micro-influencers.",
+  "total": "$10K",
+  "total_note": "MRR on Aesty, from her post of 21 Sep 2026",
+  "stats": [
+    ["~2 min", "to build a closet from the camera roll"],
+    ["20+", "TikTok accounts, 3 bring most installs"],
+    ["30%", "reply rate on creator outreach"]
+  ],
+  "apps": [
+    { "name": "Aesty", "category": "AI stylist and virtual try-on", "status": "live", "revenue": "$10K MRR", "date": "2026-09-21", "url": "https://x.com/nestymee/status/2102043085685551474" }
+  ],
+  "products": [],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "Went viral in February 2026 before the app could retain users, and churn followed. Stayed near 500 paying users all summer, then crossed $10K MRR on 21 Sep 2026.",
+    "urls": [
+      "https://x.com/nestymee/status/2107855278326886670",
+      "https://x.com/nestymee/status/2102043085685551474"
+    ]
+  },
+  "now": {
+    "summary": "Organic first: 20+ TikTok accounts, micro-influencers, Instagram, SEO and ASO, with ChatGPT ads as a test. Works on the first session, emails drop-offs and long-time subscribers, and auto-posts while keeping some manual actions.",
+    "urls": [
+      "https://x.com/nestymee/status/2122272045958656275",
+      "https://x.com/nestymee/status/2123396786731761708",
+      "https://x.com/nestymee/status/2107855278326886670"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Replaced photographing clothes with an on-device scan of the camera roll",
+      "result": "Digital closet built in ~2 mins",
+      "key": "~2 mins",
+      "topic": "onboarding",
+      "quote": "nobody wants to photograph their clothes so we killed this step. https://www.aesty.ai/ builds your digital closet from your camera roll in ~2 mins all on-device, nothing leaves your phone",
+      "date": "2026-09-14",
+      "url": "https://x.com/nestymee/status/2099502353208791428"
+    },
+    {
+      "change": "Ran 20+ TikTok accounts for one app, warmed slowly like real users",
+      "result": "3 accounts bring most of the installs",
+      "key": "3 accounts",
+      "topic": "content",
+      "quote": "i run 20+ tiktok accounts for one app 3 of them bring most of the installs, about 8 i've written off as dead accounts or dead formats, and i still can't tell which is which on day one",
+      "date": "2026-11-16",
+      "url": "https://x.com/nestymee/status/2122272045958656275"
+    },
+    {
+      "change": "Found TikTok creators with Apify and had Claude draft each outreach email in the creator's language",
+      "result": "30% reply rate in 48h, for about $30",
+      "topic": "content",
+      "quote": "1) apify - scrape tiktok by niche hashtags 2) claude - drafts every email in the creator's language, i just hit send 3) gmail + app password - smtp/imap + warmup 4) sqlite + one python file - crm. so far 30% replies rate in 48h. total spend: ~$30",
+      "date": "2026-08-28",
+      "url": "https://x.com/nestymee/status/2093226760984998191"
+    },
+    {
+      "change": "Redid all 152 outfit photos in the app to remove AI-looking images",
+      "result": "",
+      "topic": "content",
+      "quote": "users close the app the moment they see ai slop. in-app content matters a lot. ai-slop design gets closed and so do ai-slop photos. we redid all 152 outfit photos in our app with one skill",
+      "date": "2026-11-20",
+      "url": "https://x.com/nestymee/status/2123618141666455675"
+    },
+    {
+      "change": "Made the first session the main focus, after onboarding was already working",
+      "result": "",
+      "topic": "retention",
+      "quote": "main focus: first session experience. people decide in the first session if they'll buy, renew or churn. our onboarding numbers are pretty good, but what happens right after is where we struggle",
+      "date": "2026-11-19",
+      "url": "https://x.com/nestymee/status/2123396786731761708"
+    },
+    {
+      "change": "Went viral before the app was ready to keep users",
+      "result": "Crazy churn, in her words",
+      "topic": "retention",
+      "quote": "then we went viral in feb and got crazy churn because the app wasn't ready to retain people.",
+      "date": "2026-10-07",
+      "url": "https://x.com/nestymee/status/2107855278326886670"
+    },
+    {
+      "change": "Tried a UGC agency and paid ads at the start",
+      "result": "Neither worked at her scale",
+      "topic": "ads",
+      "quote": "ugc agency in the beginning didn't work at all, paid ads didn't work either on our scale. So far what actually works for us now is organic content, micro influencers and fixing onboarding/first session",
+      "date": "2026-10-07",
+      "url": "https://x.com/nestymee/status/2107855278326886670"
+    },
+    {
+      "change": "Talked to users and watched TikTok instead of models, market reports and an early fundraise",
+      "result": "",
+      "topic": "building",
+      "quote": "how to make your life harder as a b2c founder - build a 3-year financial model - read app market reports instead of your tiktok feed - discuss the product with ai agents instead of users - hire a big team, better yet an agency - run an a/b test on 40 users and trust it - raise a round before anyone has paid you",
+      "date": "2026-10-15",
+      "url": "https://x.com/nestymee/status/2110717746241826904"
+    }
+  ],
+  "tools": [
+    { "name": "Apify", "category": "data", "quote": "apify - scrape tiktok by niche hashtags", "url": "https://x.com/nestymee/status/2093226760984998191" },
+    { "name": "Claude", "category": "AI", "quote": "claude - drafts every email in the creator's language, i just hit send", "url": "https://x.com/nestymee/status/2093226760984998191" },
+    { "name": "RevenueCat", "category": "payments", "quote": "", "url": "https://x.com/nestymee/status/2122958290246406371" },
+    { "name": "Postiz", "category": "content", "quote": "", "url": "https://x.com/nestymee/status/2114723318033223994" },
+    { "name": "Reelful", "category": "video", "quote": "", "url": "https://x.com/nestymee/status/2124086378787221736" }
+  ]
+}
