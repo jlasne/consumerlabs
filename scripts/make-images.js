@@ -10,7 +10,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const db = loadDb();
 const svg = readFileSync(new URL('../static/favicon.svg', import.meta.url), 'utf8');
 const font = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@500;800&family=Geist+Mono:wght@400&display=swap">';
-const marker = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 7C30 3 80 6 120 4S185 2 198 5C199 14 196 27 198 35C160 38 110 35 70 37S15 36 3 38C4 28 0 17 2 7Z' fill='%23ffe14d'/%3E%3C/svg%3E\")";
+const marker = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 7C30 3 80 6 120 4S185 2 198 5C199 14 196 27 198 35C160 38 110 35 70 37S15 36 3 38C4 28 0 17 2 7Z' fill='%238ee04a'/%3E%3C/svg%3E\")";
 
 const og = `<!doctype html><html><head>${font}<style>
 * { box-sizing:border-box; }

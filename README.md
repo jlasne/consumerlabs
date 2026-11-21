@@ -20,6 +20,13 @@ Live at **consumerlabs.app**.
 
 Each page carries one handwritten note that points at its action. Keep new pages to that rule: one goal, one note.
 
+## The look
+
+- **Paper, ink and one green apple marker** (`#8ee04a`, `#86d94a` in dark mode). Text on the marker is always dark, so it reads the same in both modes.
+- **The marker lands on numbers.** Each result gets its key number marked ("30%", "$2,700", "2x"). The build picks the first number. Set `"key"` on an experiment to pick another one.
+- **One motion: the marker swipe.** It runs on headlines at load, on key numbers as rows scroll in and on search hits.
+- **The reel** on the home page shows one real result in giant type and rotates through 8 of them. The first slide is the experiment with `"featured": true`.
+
 ## Run it
 
 ```bash
