@@ -10,11 +10,15 @@ Live at **consumerlabs.app**.
 
 The home page is an ask box. A founder asks a question or describes their app; Claude answers from the lessons only and cites each claim as [n]. The page turns each [n] into a source card with the builder and the post. The list of lessons and builders is the search under it.
 
-| Page | Open to all | Opens with an email |
+| Page | What it is | Opens with an email |
 |---|---|---|
-| `/` | 1 answer, 3 lessons, the builders, search | Follow-up questions, every lesson |
-| `/<handle>` | Revenue, apps, the climb, how they grow, "Ask the AI about them" | Their lessons |
-| `/mcp` | What the MCP does, the 3 steps | The link, the setup lines and the audit prompt |
+| `/` | Lab Notes signup, the AI ask box, the 4 latest experiments | AI follow-up questions |
+| `/experiments` | Every experiment, searchable by keyword | |
+| `/experiments/<slug>` | One page per experiment, for search engines. The slug comes from the change; set `"slug"` in the builder file to fix it | |
+| `/<handle>` | One builder: revenue, apps, their experiments | |
+| `/agents` | AI agents: MCP setup and 3 ready prompts | The MCP link and the prompts |
+
+Browsers that open `/mcp` go to `/agents`; AI clients keep using `/mcp`.
 
 One signup opens every page on that browser (saved in localStorage). The lock is soft: lessons stay in the HTML, so search engines read them, and the page marks them as gated content.
 
@@ -53,10 +57,10 @@ npm run check      # build and fail on any warning (run before publishing)
 | `lib/data.js` | Loads and checks the data, computes counts and rankings |
 | `lib/render.js` | Every page template |
 | `lib/search.js` | Answers for the 4 MCP tools |
-| `lib/audit.js` | The audit prompt, for the MCP and the `/mcp` page |
+| `lib/audit.js` | The audit prompt and the ready prompts on `/agents` |
 | `lib/ask.js` | The site AI's system prompt (rules plus every lesson) and its keyword fallback |
 | `api/ask.js` | `/api/ask`: streams Claude's cited answer |
-| `api/mcp.js` | MCP server (stateless streamable HTTP). Browsers on `/mcp` get the setup page |
+| `api/mcp.js` | MCP server (stateless streamable HTTP). Browsers on `/mcp` go to `/agents` |
 | `api/subscribe.js` | Lab Notes signup (beehiiv or Resend) |
 | `static/` | CSS, JS, favicon, share image. Copied as is |
 | `scripts/build.js` | Writes `public/`, `sitemap.xml`, `robots.txt` |

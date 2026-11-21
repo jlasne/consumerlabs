@@ -29,9 +29,9 @@ createServer(async (req, res) => {
     if (path === '/api/subscribe') return await subscribe(req, res);
     if (path === '/api/ask') return await ask(req, res);
     // Same redirects as vercel.json
-    const moved = { '/experiments': '/#lessons', '/builders': '/#builders', '/bench': '/', '/lab-notes': '/#join' };
-    if (moved[path] || path.startsWith('/experiments/')) {
-      res.writeHead(307, { Location: moved[path] || '/#lessons' });
+    const moved = { '/builders': '/experiments', '/bench': '/', '/lab-notes': '/#join' };
+    if (moved[path]) {
+      res.writeHead(307, { Location: moved[path] });
       return res.end();
     }
     if (path !== '/' && path.endsWith('/')) {

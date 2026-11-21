@@ -54,7 +54,7 @@
           if (next) next.focus();
         } else {
           // Hero signup leads to the AI. A lock-card signup stays where it is.
-          const where = location.pathname === '/mcp' ? 'steps' : form.closest('.locked') ? '' : location.pathname === '/' ? 'ask' : '';
+          const where = location.pathname === '/agents' ? 'steps' : form.closest('.locked') ? '' : location.pathname === '/' ? 'ask' : '';
           const target = where && document.getElementById(where);
           if (target) target.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
         }
@@ -153,7 +153,7 @@
         const r = x.r || 'Result not shared';
         const at = x.k ? r.indexOf(x.k) : -1;
         const res = at < 0 ? escHtml(r) : `${escHtml(r.slice(0, at))}<mark>${escHtml(x.k)}</mark>${escHtml(r.slice(at + x.k.length))}`;
-        return `<div class="srcard" id="src-${n}"><span class="srcard-n">${i + 1}</span><div><p class="srcard-c">${escHtml(x.c)}</p><p class="srcard-r">${res}</p><p class="srcard-m">${escHtml(x.t)} · <a href="/${escHtml(x.h)}">@${escHtml(x.h)}</a> · ${escHtml(x.d)} · <a href="${escHtml(x.u)}" target="_blank" rel="noopener">see the post ↗</a></p></div></div>`;
+        return `<div class="srcard" id="src-${n}"><span class="srcard-n">${i + 1}</span><div><p class="srcard-c"><a href="/experiments/${escHtml(x.s)}">${escHtml(x.c)}</a></p><p class="srcard-r">${res}</p><p class="srcard-m">${escHtml(x.t)} · <a href="/${escHtml(x.h)}">@${escHtml(x.h)}</a> · ${escHtml(x.d)} · <a href="${escHtml(x.u)}" target="_blank" rel="noopener">see the post ↗</a></p></div></div>`;
       }).join('');
       return `<div class="sources"><p class="sources-h">Sources</p>${cards}</div>`;
     };
@@ -248,21 +248,34 @@
     }
   }
 
-  // ----- search the lessons and builders -----
+  // ----- /experiments: search and keywords -----
   const search = $('[data-search]');
   if (search) {
-    const items = $$('#lessons .xp, #builders .tile[data-text]');
+    const items = $$('#xp-list .xrow');
     const empty = $('[data-empty]');
-    search.addEventListener('input', () => {
-      const words = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-      let lessonsShown = 0;
+    const shown = $('[data-shown]');
+    const keys = $$('[data-key]');
+    const apply = () => {
+      const q = search.value.trim().toLowerCase();
+      const words = q.split(/\s+/).filter(Boolean);
+      let n = 0;
       for (const el of items) {
         const ok = words.every((w) => el.dataset.text.includes(w));
         el.hidden = !ok;
-        if (ok && el.classList.contains('xp')) lessonsShown++;
+        if (ok) n++;
       }
-      if (empty) empty.hidden = lessonsShown > 0;
-    });
+      if (empty) empty.hidden = n > 0;
+      if (shown) shown.textContent = `${n} of ${items.length}`;
+      keys.forEach((k) => k.setAttribute('aria-pressed', String(q === k.dataset.key)));
+      history.replaceState(null, '', location.pathname + (q ? `?q=${encodeURIComponent(q)}` : ''));
+    };
+    search.addEventListener('input', apply);
+    keys.forEach((k) => k.addEventListener('click', () => {
+      search.value = search.value.trim().toLowerCase() === k.dataset.key ? '' : k.dataset.key;
+      apply();
+    }));
+    const q0 = new URLSearchParams(location.search).get('q');
+    if (q0) { search.value = q0; apply(); }
   }
 
   // ----- copy buttons -----

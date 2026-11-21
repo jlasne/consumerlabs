@@ -5,8 +5,6 @@ import { StreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/
 import { z } from 'zod';
 import { loadDb } from '../lib/data.js';
 import { TOPICS, TOOL_CATEGORIES } from '../lib/topics.js';
-import { mcpPage } from '../lib/render.js';
-import { assetHashes } from '../lib/assets.js';
 import { searchExperiments, getBuilder, listTopics, listTools } from '../lib/search.js';
 import { auditPrompt } from '../lib/audit.js';
 import { readBody, sendJson } from '../lib/http.js';
@@ -88,13 +86,12 @@ export default async function handler(req, res) {
     return res.end();
   }
 
-  // Browsers get the setup page.
+  // Browsers go to the setup page.
   if ((req.method === 'GET' || req.method === 'HEAD') && accept.includes('text/html') && !accept.includes('text/event-stream')) {
-    res.statusCode = 200;
-    res.setHeader('Content-Type', 'text/html; charset=utf-8');
-    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
+    res.statusCode = 307;
+    res.setHeader('Location', '/agents');
     res.setHeader('Vary', 'Accept');
-    return res.end(req.method === 'HEAD' ? '' : mcpPage(db(), assetHashes()));
+    return res.end();
   }
 
   // Stateless server: no standalone SSE stream and no sessions to close.
