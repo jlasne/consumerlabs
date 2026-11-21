@@ -9,21 +9,27 @@ import { loadDb } from '../lib/data.js';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const db = loadDb();
 const svg = readFileSync(new URL('../static/favicon.svg', import.meta.url), 'utf8');
-const font = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&family=Geist+Mono:wght@400&display=swap">';
+const font = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@500;800&family=Geist+Mono:wght@400&display=swap">';
+const marker = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 7C30 3 80 6 120 4S185 2 198 5C199 14 196 27 198 35C160 38 110 35 70 37S15 36 3 38C4 28 0 17 2 7Z' fill='%23ffe14d'/%3E%3C/svg%3E\")";
 
 const og = `<!doctype html><html><head>${font}<style>
-* { box-sizing:border-box; } body { margin:0; width:1200px; height:630px; background:#f7f7f5; color:#161616; font-family:Inter,sans-serif; padding:72px 80px; display:flex; flex-direction:column; }
-.lab { font-size:26px; color:#8b8b87; padding-bottom:14px; border-bottom:3px dotted #cbcbc5; align-self:flex-start; }
-h1 { font-size:84px; line-height:1.02; letter-spacing:-.045em; font-weight:800; margin:44px 0 0; }
-mark { background:#ffe14d; color:inherit; padding:0 .14em; border-radius:.12em; -webkit-box-decoration-break:clone; }
+* { box-sizing:border-box; }
+body { margin:0; width:1200px; height:630px; background:#f7f7f5; color:#161616; font-family:Inter,sans-serif; padding:64px 80px; display:flex; flex-direction:column; position:relative;
+  background-image:radial-gradient(circle at 1px 1px, #d6d6d0 1.2px, transparent 1.8px); background-size:26px 26px; }
+.lab { font-size:25px; color:#8b8b87; padding-bottom:13px; border-bottom:3px dotted #cbcbc5; align-self:flex-start; background:#f7f7f5; }
+h1 { font-size:78px; line-height:1.06; letter-spacing:-.045em; font-weight:800; margin:44px 0 0; white-space:nowrap; }
+mark { background:${marker} center / 100% 100% no-repeat; color:#111; padding:.02em .18em .05em; margin-left:-.18em; -webkit-box-decoration-break:clone; }
+.note { position:absolute; left:590px; top:392px; font-family:Caveat,cursive; font-weight:600; font-size:52px; line-height:1; transform:rotate(-4deg); }
+.note svg { position:absolute; left:-112px; top:-34px; width:100px; transform:scaleY(-1); fill:none; stroke:#161616; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; overflow:visible; }
 .foot { margin-top:auto; display:flex; justify-content:space-between; align-items:center; font-size:28px; }
 .brand { font-weight:800; letter-spacing:-.02em; display:flex; align-items:center; gap:16px; } .brand i { font-style:normal; color:#8b8b87; font-weight:500; }
 .brand svg { width:52px; height:52px; }
-.n { font-family:"Geist Mono",monospace; font-size:22px; color:#8b8b87; }
+.n { font-family:"Geist Mono",monospace; font-size:22px; color:#8b8b87; background:#f7f7f5; padding-left:10px; }
 </style></head><body>
 <div class="lab">the database of what works in mobile apps</div>
-<h1>What works in mobile apps. <mark>Tested by the builders.</mark></h1>
-<div class="foot"><span class="brand">${svg}<span>consumer<i>.</i>labs</span></span><span class="n">experiments with sources · consumerlabs.app</span></div>
+<h1>What works in mobile apps.<br><mark>Tested by the builders.</mark></h1>
+<div class="note">every result links to its post<svg viewBox="0 0 64 46"><path d="M59 3 C 58 19, 45 32, 9 35"/><path d="M9 35 l 12 -9"/><path d="M9 35 l 13 6"/></svg></div>
+<div class="foot"><span class="brand">${svg}<span>consumer<i>.</i>labs</span></span><span class="n">consumerlabs.app</span></div>
 </body></html>`;
 
 const browser = await chromium.launch();

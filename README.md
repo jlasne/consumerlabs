@@ -6,6 +6,20 @@ Live at **consumerlabs.app**.
 - Static HTML built from JSON by one Node script, zero runtime framework.
 - 2 Vercel functions: the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.
 
+## One page, one goal
+
+| Page | The one thing a visitor does |
+|---|---|
+| `/` | Search the experiments. The home page is the database |
+| `/experiments/<topic>` | Search one topic |
+| `/builders` | Pick a builder |
+| `/<handle>` | Read one builder |
+| `/bench` | Find a tool |
+| `/mcp` | Copy the server link |
+| `/lab-notes` | Subscribe |
+
+Each page carries one handwritten note that points at its action. Keep new pages to that rule: one goal, one note.
+
 ## Run it
 
 ```bash

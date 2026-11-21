@@ -26,6 +26,10 @@ createServer(async (req, res) => {
   try {
     if (path === '/mcp' || path === '/api/mcp') return await mcp(req, res);
     if (path === '/api/subscribe') return await subscribe(req, res);
+    if (path === '/experiments') {
+      res.writeHead(308, { Location: '/' + url.search });
+      return res.end();
+    }
     if (path !== '/' && path.endsWith('/')) {
       res.writeHead(308, { Location: path.slice(0, -1) + url.search });
       return res.end();

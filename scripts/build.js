@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadDb, SITE } from '../lib/data.js';
-import { homePage, builderPage, experimentsPage, benchPage, labNotesPage, notFoundPage } from '../lib/render.js';
+import { databasePage, buildersPage, builderPage, benchPage, labNotesPage, notFoundPage } from '../lib/render.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public');
@@ -46,12 +46,13 @@ const write = (path, html, { sitemap = true, lastmod = db.updated } = {}) => {
   if (sitemap) pages.push({ path, lastmod });
 };
 
-write('/', homePage(db, assets));
-write('/experiments', experimentsPage(db, null, assets));
-for (const t of db.topics) write(`/experiments/${t.slug}`, experimentsPage(db, t.slug, assets), { sitemap: t.count > 0 });
+// One page, one goal. The home page is the database itself.
+write('/', databasePage(db, null, assets));
+for (const t of db.topics) write(`/experiments/${t.slug}`, databasePage(db, t.slug, assets), { sitemap: t.count > 0 });
+write('/builders', buildersPage(db, assets));
+for (const b of db.builders) write(`/${b.handle}`, builderPage(db, b, assets), { lastmod: b.asof });
 write('/bench', benchPage(db, assets));
 write('/lab-notes', labNotesPage(db, assets));
-for (const b of db.builders) write(`/${b.handle}`, builderPage(db, b, assets), { lastmod: b.asof });
 write('/404', notFoundPage(db, assets), { sitemap: false });
 // /mcp is served by api/mcp.js (the same URL is the MCP endpoint), so it is
 // listed in the sitemap but not written here.
