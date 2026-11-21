@@ -1,0 +1,171 @@
+{
+  "name": "Adam Lyttle",
+  "handle": "adamlyttleapps",
+  "asof": "2026-11-21",
+  "one": "Melbourne indie iOS developer and YouTuber with 30+ consumer apps, plus free tools for other app makers.",
+  "teaser": "30+ small apps, from fish scanners to kids' learning games. Shares every number, flops included.",
+  "total": "$1.7K+",
+  "total_note": "a month, estimated, from the 2 of his 30+ apps with a recent revenue post",
+  "stats": [],
+  "apps": [
+    { "name": "Fish Identifier: AI Scanner", "category": "Reference", "status": "live", "revenue": "$902 in the past 30 days, $34.5k all time", "date": "2026-08-01", "url": "https://x.com/adamlyttleapps/status/2083437767422603647" },
+    { "name": "Mathalley: Times Table Game", "category": "Education", "status": "live", "revenue": "$800 MRR", "date": "2026-11-11", "url": "https://x.com/adamlyttleapps/status/2120492410199519530" },
+    { "name": "Piano Pals: Learn Music Notes", "category": "Education", "status": "live", "revenue": "$734.80 in about 2 weeks", "date": "2026-06-15", "url": "https://x.com/adamlyttleapps/status/2066394987387052266" },
+    { "name": "Simple app built in public in 2023", "category": "Name not shared", "status": "live", "revenue": "Over $60k all time", "date": "2026-02-20", "url": "https://x.com/adamlyttleapps/status/2024818505363947997" },
+    { "name": "AI Scanner apps", "category": "Reference, open-sourced", "status": "live", "revenue": "Nearly $10k all time", "date": "2024-11-02", "url": "https://x.com/adamlyttleapps/status/1852729982059225350" },
+    { "name": "El Taxico: Learn Spanish Game", "category": "Education", "status": "live", "revenue": "$0, a flop in his words", "date": "2026-07-22", "url": "https://x.com/adamlyttleapps/status/2080067253845082312" }
+  ],
+  "products": [
+    { "name": "App Gallery", "kind": "SaaS", "note": "free", "status": "live", "revenue": "Nearly 600 indie devs using it", "date": "2026-07-08", "url": "https://x.com/adamlyttleapps/status/2074782607817248902" },
+    { "name": "Prelauncher", "kind": "SaaS", "status": "live", "revenue": "Day 1: 64 accounts, 22 trials", "date": "2026-06-13", "url": "https://x.com/adamlyttleapps/status/2066117463423811640" },
+    { "name": "Everank", "kind": "SaaS", "note": "free", "status": "live", "revenue": "", "date": "", "url": "" },
+    { "name": "Make App Ads", "kind": "SaaS", "status": "live", "revenue": "", "date": "", "url": "" }
+  ],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "Started shipping simple utility and AI scanner apps after his web design business failed. Built in public, did keyword research and ASO, released free, then added weekly and annual paywalls. A simple 2023 app paid his rent from the first month.",
+    "urls": [
+      "https://x.com/adamlyttleapps/status/2024818505363947997",
+      "https://x.com/adamlyttleapps/status/1852729982059225350"
+    ]
+  },
+  "now": {
+    "summary": "Solo. Grows with ASO plus outside traffic from SEO, referrals and his App Gallery, free browser games, and content on X and YouTube. Builds learning games for kids, runs some Apple Search Ads and ships fewer apps than before to avoid spam rejections.",
+    "urls": [
+      "https://x.com/adamlyttleapps/status/2122904507067851114",
+      "https://x.com/adamlyttleapps/status/2083437767422603647",
+      "https://x.com/adamlyttleapps/status/2113136410094108826"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Sent steady outside traffic (SEO and referrals) to his apps",
+      "result": "App Store rankings went up, in his words",
+      "topic": "app-store",
+      "quote": "driving traffic to my app from external sources (SEO + referrals) is driving up my rankings organically on the App Store ... it can't just be short bursts. It seems to need to be long ongoing sustained and consistent traffic.",
+      "date": "2026-11-18",
+      "url": "https://x.com/adamlyttleapps/status/2122904507067851114"
+    },
+    {
+      "change": "Relied on ASO alone for utility apps",
+      "result": "Not as viable anymore, in his words",
+      "topic": "app-store",
+      "quote": "Utility apps are a hard market now The utility apps I built relies on ASO. But that's not as viable anymore.",
+      "date": "2026-11-11",
+      "url": "https://x.com/adamlyttleapps/status/2120513522912424098"
+    },
+    {
+      "change": "Wrote benefit-first screenshots: big title, small subtitle, 3 screenshots that tell a story",
+      "result": "",
+      "topic": "app-store",
+      "quote": "Benefit driven onboarding flow ... Benefit driven screenshots Big title on screenshot, small subtitle 3 screenshots tell a story through big title",
+      "date": "2025-08-23",
+      "url": "https://x.com/adamlyttleapps/status/1959186860326216018"
+    },
+    {
+      "change": "Priced the annual plan at 3x the weekly price",
+      "result": "Fits users staying about 3 weeks before churning",
+      "key": "3 weeks",
+      "topic": "paywall",
+      "quote": "I usually price annual plan at 3x weekly price Because I noticed people stay for 3 weeks before churning The consistency of the revenue seems to support that theory",
+      "date": "2026-02-20",
+      "url": "https://x.com/adamlyttleapps/status/2024827979541708939"
+    },
+    {
+      "change": "Added a weekly plan to an annual-only paywall",
+      "result": "Proceeds per user dropped",
+      "topic": "paywall",
+      "quote": "Originally it was just an annual plan Added my weekly paywall and proceeds per user dropped",
+      "date": "2026-02-20",
+      "url": "https://x.com/adamlyttleapps/status/2024827979541708939"
+    },
+    {
+      "change": "Recommends dropping remote paywall flags and abandon offers",
+      "result": "Not worth the Apple review risk, in his words",
+      "topic": "paywall",
+      "quote": "And of course. Just stop doing paywall remote flags, abandon offers, etc etc etc. it's just not worth it",
+      "date": "2026-10-10",
+      "url": "https://x.com/adamlyttleapps/status/2108741876123848822"
+    },
+    {
+      "change": "Built a piano game for kids, so parents are the ones who pay",
+      "result": "Works with parents; teens and adults won't pay",
+      "topic": "paywall",
+      "quote": "Piano Pals works because parents want a game for their kids. But teenagers + young adults don't want to pay",
+      "date": "2026-07-22",
+      "url": "https://x.com/adamlyttleapps/status/2080068771352551451"
+    },
+    {
+      "change": "Moved users from watching to doing with a questionnaire or interactive demo in onboarding",
+      "result": "",
+      "topic": "onboarding",
+      "quote": "The key is experimenting ... having an interactive demo or questionnaire. ... your goal is to get them to transition from consuming mode to participation mode.",
+      "date": "2026-09-03",
+      "url": "https://x.com/adamlyttleapps/status/2095303777125601448"
+    },
+    {
+      "change": "Built a Spanish learning game on ASO and Apple Search Ads without checking keyword costs first",
+      "result": "$0 revenue, a flop",
+      "topic": "ads",
+      "quote": "In terms of revenue it has been a total flop $0 revenue. The strategy was ASO + ASA but ads are expensive in this category. Which I should have known before I built but didn't check",
+      "date": "2026-07-22",
+      "url": "https://x.com/adamlyttleapps/status/2080067253845082312"
+    },
+    {
+      "change": "Ran a video ad creative for an app",
+      "result": "$11.03 per install",
+      "topic": "ads",
+      "quote": "This creative is doing usd$11.03 per install",
+      "date": "2026-04-18",
+      "url": "https://x.com/adamlyttleapps/status/2045308641381945724"
+    },
+    {
+      "change": "Validated an idea with a fake funnel on Prelauncher before building the app",
+      "result": "Sales from day 1",
+      "key": "day 1",
+      "topic": "building",
+      "quote": "I validated the idea using Prelauncher It found: The highest converting region, The best ad creatives, The pricing structure that converts best. Then: I applied those learnings to the App Store listing and the app onboarding process. Result: An app that generates sales from day 1",
+      "date": "2026-06-22",
+      "url": "https://x.com/adamlyttleapps/status/2069069177134936457"
+    },
+    {
+      "change": "Open-sourced the code of his AI scanner apps",
+      "result": "Nearly $10k in revenue, and sales didn't drop",
+      "key": "$10k",
+      "topic": "building",
+      "quote": "My AI Scanner apps have nearly generated $10k in revenue. This blows my mind… I open sourced the code and thought it would hurt revenue (it didnt)",
+      "date": "2024-11-02",
+      "url": "https://x.com/adamlyttleapps/status/1852729982059225350"
+    },
+    {
+      "change": "Kept shipping small bets, including apps built on a whim",
+      "result": "Whim apps earn most; the rest make under $100 MRR",
+      "key": "$100 MRR",
+      "topic": "building",
+      "quote": "The ones I think will do well, rarely do The ones built on a whim seem to be my best earners ... Rest are getting < $100 MRR. It's not a science, it's about perseverance and continuously evolving.",
+      "date": "2026-11-13",
+      "url": "https://x.com/adamlyttleapps/status/2121349096716079452"
+    },
+    {
+      "change": "Did keyword research first, released free and dropped apps with no traction",
+      "result": "",
+      "topic": "building",
+      "quote": "Keyword research first Released for free Waited for traction No traction = abandon ... Reduce the scope to core basic feature",
+      "date": "2025-08-23",
+      "url": "https://x.com/adamlyttleapps/status/1959186860326216018"
+    },
+    {
+      "change": "Recommends slowing from an app a week to fewer releases, after Apple spam rejections",
+      "result": "",
+      "topic": "building",
+      "quote": "Slow down app release cycle. Stop doing an app a week or an app a month. Small bets is not where it is anymore. Get a spam rejection for a new app? Consider if it's worth building.",
+      "date": "2026-10-10",
+      "url": "https://x.com/adamlyttleapps/status/2108741876123848822"
+    }
+  ],
+  "tools": [
+    { "name": "Cloudflare", "category": "backend", "quote": "", "url": "https://x.com/adamlyttleapps/status/1909333429919138034" },
+    { "name": "DataForSEO", "category": "data", "quote": "", "url": "https://everank.com" }
+  ]
+}

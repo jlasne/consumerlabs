@@ -18,6 +18,7 @@
     { "name": "Cloudflare", "category": "backend", "url": "https://www.cloudflare.com" },
     { "name": "Swift", "aka": ["native Swift", "SwiftUI"], "category": "dev", "url": "https://developer.apple.com/swift/" },
     { "name": "Postiz", "category": "content", "url": "https://postiz.com" },
-    { "name": "Reelful", "category": "video", "url": "" }
+    { "name": "Reelful", "category": "video", "url": "" },
+    { "name": "DataForSEO", "category": "data", "url": "https://dataforseo.com" }
   ]
 }
