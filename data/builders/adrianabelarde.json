@@ -4,8 +4,7 @@
   "asof": "2026-11-22",
   "one": "Manila solo developer making polished, motion-heavy apps: Keeby, Clucky, Anim8 and Bendy.",
   "teaser": "Design-first apps with viral launch videos. Anim8 hit $1,300 MRR with no marketing.",
-  "total": "$1.7K+",
-  "total_note": "a month, estimated: Anim8 and Clucky MRR; Keeby's period is not stated",
+  "best": { "value": "$1.3K", "what": "MRR on Anim8", "date": "2026-09-16", "url": "https://x.com/adrianabelarde/status/2100169765163851805" },
   "stats": [],
   "apps": [
     { "name": "Anim8", "category": "Animation", "status": "live", "revenue": "$1300 MRR", "date": "2026-09-16", "url": "https://x.com/adrianabelarde/status/2100169765163851805" },

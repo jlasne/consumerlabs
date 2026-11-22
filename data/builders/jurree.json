@@ -4,8 +4,7 @@
   "asof": "2026-11-22",
   "one": "Ex-Amazon indie maker of Gotcha, a real-life animal collecting app, the first of a family of collector apps at catchy.fan.",
   "teaser": "Pitched his app in one sentence and got 32k users in a week with $0 spent. Then $20K+ in 30 days.",
-  "total": "$20K+",
-  "total_note": "in 30 days: Gotcha alone, from his post of 11 Aug 2026",
+  "best": { "value": "$20K+", "what": "in 30 days on Gotcha", "date": "2026-08-11", "url": "https://x.com/jurree/status/2087137877670916386" },
   "stats": [],
   "apps": [
     { "name": "Gotcha", "category": "Animal collecting, iOS", "status": "live", "revenue": "$20K+ in 30 days, MRR quadrupled", "date": "2026-08-11", "url": "https://x.com/jurree/status/2087137877670916386" }

@@ -4,8 +4,7 @@
   "asof": "2026-11-21",
   "one": "Melbourne indie iOS developer and YouTuber with 30+ consumer apps, plus free tools for other app makers.",
   "teaser": "30+ small apps, from fish scanners to kids' learning games. Shares every number, flops included.",
-  "total": "$1.7K+",
-  "total_note": "a month, estimated, from the 2 of his 30+ apps with a recent revenue post",
+  "best": { "value": "$60K+", "what": "all time on one simple app", "date": "2026-02-20", "url": "https://x.com/adamlyttleapps/status/2024818505363947997" },
   "stats": [],
   "apps": [
     { "name": "Fish Identifier: AI Scanner", "category": "Reference", "status": "live", "revenue": "$902 in the past 30 days, $34.5k all time", "date": "2026-08-01", "url": "https://x.com/adamlyttleapps/status/2083437767422603647" },

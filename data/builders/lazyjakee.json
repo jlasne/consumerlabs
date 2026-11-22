@@ -4,8 +4,7 @@
   "asof": "2026-11-22",
   "one": "Tokyo-based solo founder and iOS developer for 10 years, whose app grew on organic short videos and SEO.",
   "teaser": "Tried for 6+ years, then did $400K+ in his app's first year. One short video drove close to $100K.",
-  "total": "~$60K",
-  "total_note": "MRR on his main app, up from $28K in 2 months, from his post of 16 Nov 2026",
+  "best": { "value": "~$60K", "what": "MRR on his main app", "date": "2026-11-16", "url": "https://x.com/lazyjakee/status/2122137109557555408" },
   "stats": [],
   "apps": [
     { "name": "Main app", "category": "Name not shared, iOS", "status": "live", "revenue": "$28K to nearly $60K MRR in 2 months", "date": "2026-11-16", "url": "https://x.com/lazyjakee/status/2122137109557555408" }

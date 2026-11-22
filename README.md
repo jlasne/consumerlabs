@@ -16,7 +16,7 @@ Every email box says "Get Lab Notes": free, every Wednesday and Sunday. One sign
 | `/experiments` | Find what works: search plus compact dropdowns (topic with live counts, builder, sort) and "with a number". Filters live in the URL, so a filtered list is a link |
 | `/experiments/<slug>` | One experiment for search engines: change, result, quote, builder, source, related. Set `"slug"` in the builder file to fix a URL |
 | `/builders` | Every builder |
-| `/<handle>` | One builder: total once, apps, how they started and grow now, their experiments |
+| `/<handle>` | One builder: best shared number once, apps, how they started and grow now, their experiments |
 | `/ai` | Use it in your own AI: MCP link, setup, 3 prompts. Free |
 
 Browsers that open `/mcp` (or the old `/agents`) go to `/ai`; AI clients keep using `/mcp`. Builder files can still hold `stats` and `climb`, but pages no longer show them, so no number appears twice.
@@ -29,7 +29,7 @@ Paper, ink, one green apple marker, one pen. Every hand-drawn part comes from on
 |---|---|
 | Marker swipe (`mark`) | Headline, key numbers in results |
 | Green squiggle | Under every section and page title |
-| Pen circle | AI page step numbers; a builder's total on hover |
+| Pen circle | AI page step numbers; a builder's best number on hover |
 | Wavy pen line | Above the footer |
 | Handwriting (Caveat) | 1 note with a drawn arrow per page, "Who is next?" |
 

@@ -4,8 +4,7 @@
   "asof": "2026-11-21",
   "one": "Indie iOS maker. Ships consumer apps alone and co-builds Reception.sh, a SaaS for other app makers.",
   "teaser": "14 ideas in 3 years. Now a stealth app past $10K MRR and a SaaS for app makers.",
-  "total": "$11K+",
-  "total_note": "a month, estimated, apps and SaaS together",
+  "best": { "value": "$10K", "what": "MRR on his stealth app", "date": "2026-11-06", "url": "https://x.com/frederickjames/status/2118656154133803200" },
   "stats": [
     ["14", "app ideas in 3 years"],
     ["$10K", "MRR on a stealth app"],

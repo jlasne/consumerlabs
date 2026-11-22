@@ -4,8 +4,7 @@
   "asof": "2026-11-22",
   "one": "Dallas indie developer and YouTuber building polished productivity apps: Ellie, Amy, Luna, Mogul and Moonjar.",
   "teaser": "Apps in the most crowded markets, sold on strong opinions. 30 onboarding calls in 2 weeks, revenue up 41%.",
-  "total": "$2K+",
-  "total_note": "a month, estimated, from Amy's $2K MRR post; his other apps share no monthly number",
+  "best": { "value": "$2K", "what": "MRR on Amy", "date": "2026-03-15", "url": "https://x.com/raroque/status/2033074312068874721" },
   "stats": [],
   "apps": [
     { "name": "Ellie", "category": "Daily planner", "status": "live", "revenue": "Revenue up 41% after 6 weeks of fixes", "date": "2026-11-17", "url": "https://x.com/raroque/status/2122746378560454988" },

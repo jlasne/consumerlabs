@@ -4,8 +4,7 @@
   "asof": "2026-11-21",
   "one": "Deep learning engineer building Aesty, an AI iOS stylist that builds outfits and try-ons from your own closet.",
   "teaser": "1 AI stylist app, Aesty, past $10K MRR. Grows on 20+ TikTok accounts and micro-influencers.",
-  "total": "$10K",
-  "total_note": "MRR on Aesty, from her post of 21 Sep 2026",
+  "best": { "value": "$10K", "what": "MRR on Aesty", "date": "2026-09-21", "url": "https://x.com/nestymee/status/2102043085685551474" },
   "stats": [
     ["~2 min", "to build a closet from the camera roll"],
     ["20+", "TikTok accounts, 3 bring most installs"],

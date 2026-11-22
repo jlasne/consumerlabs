@@ -4,8 +4,7 @@
   "asof": "2026-11-22",
   "one": "German solo iOS developer with 6 apps shipped in about a year, now scaling one of them in public toward $10K MRR.",
   "teaser": "Wasted months on ads in Germany. Switched to the US with the same creatives, and the app started making money.",
-  "total": "6 apps",
-  "total_note": "shipped solo in about a year; no monthly revenue posted yet",
+  "best": { "value": "$889", "what": "in one week from paid ads", "date": "2026-11-20", "url": "https://x.com/maxzrco/status/2123817394950782987" },
   "stats": [],
   "apps": [
     { "name": "Main app", "category": "Name not shared", "status": "live", "revenue": "$889 in one week from paid ad users", "date": "2026-11-20", "url": "https://x.com/maxzrco/status/2123817394950782987" }

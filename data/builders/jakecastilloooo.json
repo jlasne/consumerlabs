@@ -4,8 +4,7 @@
   "asof": "2026-11-22",
   "one": "Co-founder and COO of Cal AI, sold to MyFitnessPal. Now writes the Operator's Notebook newsletter on consumer app growth.",
   "teaser": "Grew Cal AI with hundreds of creators posting 2 to 3x more than rivals, then sold it to MyFitnessPal.",
-  "total": "Exit",
-  "total_note": "sold Cal AI to MyFitnessPal about 18 months after joining; no revenue number in his posts",
+  "best": { "value": "Exit", "what": "sold Cal AI to MyFitnessPal", "date": "", "url": "https://x.com/jakecastilloooo/status/2090417313728389389" },
   "stats": [],
   "apps": [
     { "name": "Cal AI", "category": "Calorie tracking", "status": "sold", "revenue": "Sold to MyFitnessPal", "date": "", "url": "https://x.com/jakecastilloooo/status/2090417313728389389" }

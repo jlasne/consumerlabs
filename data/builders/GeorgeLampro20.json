@@ -4,8 +4,7 @@
   "asof": "2026-11-22",
   "one": "Young founder scaling consumer apps with paid ads and creators, built with Rork.",
   "teaser": "AbMaxx to $50K a month in under 4 months on scripted paid ads. Also burned $2,500 for $40 in sales.",
-  "total": "$50K+",
-  "total_note": "a month: AbMaxx alone, from his post of 19 Nov 2026",
+  "best": { "value": "$50K", "what": "a month on AbMaxx", "date": "2026-11-19", "url": "https://x.com/GeorgeLampro20/status/2123361319407550536" },
   "stats": [],
   "apps": [
     { "name": "AbMaxx", "category": "", "status": "live", "revenue": "$50k/month, in under 4 months", "date": "2026-11-19", "url": "https://x.com/GeorgeLampro20/status/2123361319407550536" }

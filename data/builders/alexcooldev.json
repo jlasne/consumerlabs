@@ -4,8 +4,7 @@
   "asof": "2026-11-22",
   "one": "Solo indie maker from Vietnam with 5 AI consumer apps, including NoteWave and MedDeep, grown with his own TikTok and Instagram accounts.",
   "teaser": "5 apps made $42K in October 2026, with no paid ads. His own 40+ TikTok and Instagram accounts do the marketing.",
-  "total": "$42K",
-  "total_note": "a month: his 5 consumer apps combined in October 2026, plus $11K from marketing services",
+  "best": { "value": "$42K", "what": "a month, 5 apps combined", "date": "2026-10-31", "url": "https://x.com/alexcooldev/status/2116524411268554897" },
   "stats": [],
   "apps": [
     { "name": "5 consumer apps, combined", "category": "AI apps, including NoteWave and MedDeep", "status": "live", "revenue": "$42K in October 2026", "date": "2026-10-31", "url": "https://x.com/alexcooldev/status/2116524411268554897" }

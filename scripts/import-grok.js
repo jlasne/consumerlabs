@@ -85,8 +85,7 @@ const builder = {
   asof: today,
   one: clean(g.one_line),
   teaser: clean(g.one_line),
-  total: totalMatch ? totalMatch[0].replace(/\s+/g, '') : '',
-  total_note: 'a month, estimated',
+  best: { value: totalMatch ? totalMatch[0].replace(/\s+/g, '') : '', what: '', date: '', url: '' },
   stats: [],
   apps: (g.apps || []).map((x) => row(x, 'category')),
   products: (g.products_for_app_makers || []).map((x) => row(x, 'kind')),
@@ -104,11 +103,11 @@ console.log(`✓ wrote ${out}: ${builder.apps.length} apps, ${builder.products.l
 console.log('Before publishing:');
 console.log('  1. Open every url. Drop anything without a working source.');
 console.log('  2. Rewrite each experiment: "change" = what they did (past tense), "result" = their number or stated outcome from the quote, or leave it empty.');
-console.log('  3. Write "teaser" (card line), "total" with "estimated" if you added it up, and 3 "stats".');
+console.log('  3. Write "teaser" (card line), "best" (their biggest posted number, with what, date and url), and 3 "stats".');
 console.log('  4. Add "climb" milestones with a url each, if they shared any.');
 console.log('  5. For each tool: set "category" and paste their own words as "quote". Add new tools to data/tools.json "catalog".');
 console.log('  6. Pick the best experiment and set "featured": true to put it on the home page.');
 console.log('  7. Run: npm run check');
-if (!builder.total) todo.push('No total found in "total_revenue_estimate". Set "total" by hand.');
+if (!builder.best.value) todo.push('No number found in "total_revenue_estimate". Set "best" by hand.');
 if (todo.length) console.log(`\nAlso:\n  - ${todo.join('\n  - ')}`);
 if ((g.unknowns || []).length) console.log(`\nGrok could not confirm:\n  - ${g.unknowns.join('\n  - ')}`);
