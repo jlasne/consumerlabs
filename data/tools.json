@@ -19,6 +19,8 @@
     { "name": "Swift", "aka": ["native Swift", "SwiftUI"], "category": "dev", "url": "https://developer.apple.com/swift/" },
     { "name": "Postiz", "category": "content", "url": "https://postiz.com" },
     { "name": "Reelful", "category": "video", "url": "" },
-    { "name": "DataForSEO", "category": "data", "url": "https://dataforseo.com" }
+    { "name": "DataForSEO", "category": "data", "url": "https://dataforseo.com" },
+    { "name": "Codex", "category": "AI", "url": "https://openai.com/codex/" },
+    { "name": "ScreenshotFirst", "category": "design", "url": "" }
   ]
 }

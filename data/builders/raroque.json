@@ -1,0 +1,121 @@
+{
+  "name": "Chris Raroque",
+  "handle": "raroque",
+  "asof": "2026-11-22",
+  "one": "Dallas indie developer and YouTuber building polished productivity apps: Ellie, Amy, Luna, Mogul and Moonjar.",
+  "teaser": "Apps in the most crowded markets, sold on strong opinions. 30 onboarding calls in 2 weeks, revenue up 41%.",
+  "total": "$2K+",
+  "total_note": "a month, estimated, from Amy's $2K MRR post; his other apps share no monthly number",
+  "stats": [],
+  "apps": [
+    { "name": "Ellie", "category": "Daily planner", "status": "live", "revenue": "Revenue up 41% after 6 weeks of fixes", "date": "2026-11-17", "url": "https://x.com/raroque/status/2122746378560454988" },
+    { "name": "Amy", "category": "Food journal", "status": "live", "revenue": "$2K MRR, ~75% profit margin", "date": "2026-03-15", "url": "https://x.com/raroque/status/2033074312068874721" },
+    { "name": "Luna", "category": "Budgeting", "status": "live", "revenue": "Tiny, in his words", "date": "2024-10-24", "url": "https://x.com/raroque/status/1849529218125922674" },
+    { "name": "Mogul", "category": "Personal CRM", "status": "live", "revenue": "", "date": "", "url": "" },
+    { "name": "Moonjar", "category": "", "status": "live", "revenue": "", "date": "", "url": "" }
+  ],
+  "products": [
+    { "name": "Aloa", "kind": "agency", "note": "software studio", "status": "live", "revenue": "", "date": "", "url": "" }
+  ],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "Built Ellie in 2021 and 2022 while he had other income, and documented the builds on YouTube and X. Early apps like Luna made little money and had retention problems.",
+    "urls": [
+      "https://x.com/raroque/status/2072928193648996637",
+      "https://x.com/raroque/status/1849529218125922674"
+    ]
+  },
+  "now": {
+    "summary": "Solo. Grows through YouTube and X, yet only 5% of paid users come from his socials. Wins on design and strong opinions, runs onboarding calls with users, keeps fixing onboarding, pricing and screenshots, and builds with Claude and Codex.",
+    "urls": [
+      "https://x.com/raroque/status/2123422730590581085",
+      "https://x.com/raroque/status/2120267991514337332",
+      "https://x.com/raroque/status/2122746378560454988"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Spent 6 weeks fixing the onboarding and pricing mistakes in his older app",
+      "result": "Revenue up 41%",
+      "key": "41%",
+      "topic": "onboarding",
+      "quote": "so i spent the last 6 weeks going back to fix every mistake past me made (onboarding, pricing, etc...) ....41% jump in revenue",
+      "date": "2026-11-17",
+      "url": "https://x.com/raroque/status/2122746378560454988"
+    },
+    {
+      "change": "Did 30 onboarding calls with users in 2 weeks",
+      "result": "933 updates shipped from what he saw",
+      "key": "933",
+      "topic": "onboarding",
+      "quote": "You will learn more from 2 onboarding calls and watching people fumble around your product than 1 month of watching analytics. I did 30 calls in 2 weeks and shipped 933 updates for my latest app",
+      "date": "2026-11-10",
+      "url": "https://x.com/raroque/status/2120267991514337332"
+    },
+    {
+      "change": "Redid his App Store screenshots",
+      "result": "+7% download conversion, at least",
+      "key": "+7%",
+      "topic": "app-store",
+      "quote": "I can safely say this change alone caused a +7% in download conversion rate minimum btw",
+      "date": "2026-11-19",
+      "url": "https://x.com/raroque/status/2123301848798961837"
+    },
+    {
+      "change": "Brought Amy's running costs down",
+      "result": "Profit margin from 25% in month 1 to ~75%",
+      "key": "~75%",
+      "topic": "building",
+      "quote": "finally broke $2K MRR BUT the biggest win tbh has been getting the costs down ... we are at about ~75% profit margin now. for context month 1: we were at 25% profit margin",
+      "date": "2026-03-15",
+      "url": "https://x.com/raroque/status/2033074312068874721"
+    },
+    {
+      "change": "Grew Amy to 100 paying users ($1K MRR) before checking retention closely",
+      "result": "Found a serious retention problem",
+      "topic": "retention",
+      "quote": "Amy just hit 100 paying users ($1K MRR) BUT we have a serious problem (retention). So here are all the things I'm working on to improve it",
+      "date": "2025-12-22",
+      "url": "https://x.com/raroque/status/2003160533860778360"
+    },
+    {
+      "change": "Posted his builds and numbers on YouTube and X",
+      "result": "Only 5% of paid users come from his socials",
+      "key": "5%",
+      "topic": "content",
+      "quote": "Only 5% of paid users come from my socials. Majority of my users dont know I make content ... audience helps but not much for consumer apps like this (my audience is primarily devs)",
+      "date": "2026-11-19",
+      "url": "https://x.com/raroque/status/2123422730590581085"
+    },
+    {
+      "change": "Built apps for crowded markets around strong opinions",
+      "result": "People still pay for his take, in his words",
+      "topic": "building",
+      "quote": "My apps are in quite possibly the most crowded and played out markets (calorie tracking, todo, budgeting, personal crm). People aren't paying me for a calorie tracking app, they are paying for my (sometimes strong) opinions on what a calorie tracking app should be",
+      "date": "2026-11-19",
+      "url": "https://x.com/raroque/status/2123421177360032066"
+    },
+    {
+      "change": "Runs several apps instead of one, for the fun of it",
+      "result": "One app compounds more if money is the goal, in his words",
+      "topic": "building",
+      "quote": "if the goal is absolutely financial, 100% focus on one app. If the goal is enjoyment and you're like me, do multiple apps ... focus over a long period of time will compound much more than spreading it across multiple apps. And it's mainly because of marketing.",
+      "date": "2026-07-03",
+      "url": "https://x.com/raroque/status/2072928193648996637"
+    },
+    {
+      "change": "Treated hard technical roadblocks as good news",
+      "result": "A barrier against copycats, in his words",
+      "topic": "building",
+      "quote": "If you can get it in 1 prompt, everyone else can too ... when I hit a real technical roadblock I'm SO HAPPY because it means there is a slight barrier for copycats",
+      "date": "2026-09-26",
+      "url": "https://x.com/raroque/status/2103939277503767039"
+    }
+  ],
+  "tools": [
+    { "name": "Claude", "category": "AI", "quote": "", "url": "https://x.com/raroque/status/2122091002953388310" },
+    { "name": "Codex", "category": "AI", "quote": "", "url": "https://x.com/raroque/status/2080102447448506769" },
+    { "name": "ScreenshotFirst", "category": "design", "quote": "", "url": "https://x.com/raroque/status/2107273104879919388" }
+  ]
+}
