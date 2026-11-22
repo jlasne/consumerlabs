@@ -1,0 +1,90 @@
+{
+  "name": "George Lampropoulos",
+  "handle": "GeorgeLampro20",
+  "asof": "2026-11-22",
+  "one": "Young founder scaling consumer apps with paid ads and creators, built with Rork.",
+  "teaser": "AbMaxx to $50K a month in under 4 months on scripted paid ads. Also burned $2,500 for $40 in sales.",
+  "total": "$50K+",
+  "total_note": "a month: AbMaxx alone, from his post of 19 Nov 2026",
+  "stats": [],
+  "apps": [
+    { "name": "AbMaxx", "category": "", "status": "live", "revenue": "$50k/month, in under 4 months", "date": "2026-11-19", "url": "https://x.com/GeorgeLampro20/status/2123361319407550536" }
+  ],
+  "products": [
+    { "name": "Ad creative packages", "kind": "agency", "status": "live", "revenue": "", "date": "", "url": "" },
+    { "name": "1-1 calls", "kind": "course", "note": "for app makers", "status": "live", "revenue": "", "date": "", "url": "" }
+  ],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "Launched his first app with $500 on meme pages, then one influencer. Later scaled AbMaxx to $50k a month in under 4 months on paid ads his cofounder scripts and films.",
+    "urls": [
+      "https://x.com/GeorgeLampro20/status/2024326845844640017",
+      "https://x.com/GeorgeLampro20/status/2123361319407550536"
+    ]
+  },
+  "now": {
+    "summary": "Paid ads and creators, with his cofounder making the ads. Focuses on retention and scale over profit. Sells ad creative packages and 1-1 calls to other app makers.",
+    "urls": [
+      "https://x.com/GeorgeLampro20/status/2124376202089472183",
+      "https://x.com/GeorgeLampro20/status/2123361319407550536",
+      "https://x.com/GeorgeLampro20/status/2123522102724788311"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Had his cofounder script and film every paid ad for AbMaxx",
+      "result": "$50k/month in under 4 months",
+      "key": "$50k/month",
+      "topic": "ads",
+      "quote": "We scaled AbMaxx to $50k/month in under 4 months with @calvindergaraa scripting and filming all our ads.",
+      "date": "2026-11-19",
+      "url": "https://x.com/GeorgeLampro20/status/2123361319407550536"
+    },
+    {
+      "change": "Spent $2500 on paid ads for a new app",
+      "result": "$40 in sales (2 subs)",
+      "key": "$40",
+      "topic": "ads",
+      "quote": "Burned $2500 on paid ads that got me $40 in sales (2 subs)",
+      "date": "2026-11-13",
+      "url": "https://x.com/GeorgeLampro20/status/2121033609389756670"
+    },
+    {
+      "change": "Got 200k views from influencers for a new app",
+      "result": "Not a single sale",
+      "topic": "content",
+      "quote": "Generated 200k views through influencers that didn't get a single sale.",
+      "date": "2026-11-13",
+      "url": "https://x.com/GeorgeLampro20/status/2121033609389756670"
+    },
+    {
+      "change": "Started before knowing everything, and fixed bugs as they showed up",
+      "result": "3 apps in the top charts, 6 figures a month",
+      "key": "6 figures a month",
+      "topic": "building",
+      "quote": "This should be your inspiration that you do not need to know everything before you start your business, just start!!!",
+      "date": "2026-11-22",
+      "url": "https://x.com/GeorgeLampro20/status/2124376202089472183"
+    },
+    {
+      "change": "Aims for scale and a great product over profit in year 1",
+      "result": "",
+      "topic": "building",
+      "quote": "In the first year tho profit should NOT be the goal, scale and making a great product should be.",
+      "date": "2026-11-19",
+      "url": "https://x.com/GeorgeLampro20/status/2123522102724788311"
+    },
+    {
+      "change": "Treats refund and cancel requests as the best feedback for churn",
+      "result": "",
+      "topic": "retention",
+      "quote": "DUDE THAT GUY LITERALLY HAS THE MOST VALUABLE FEEDBACK!!! You're not going to pay $30 in exchange for potentially lowering your churn by 10%?!?!",
+      "date": "2026-11-20",
+      "url": "https://x.com/GeorgeLampro20/status/2123728017084371126"
+    }
+  ],
+  "tools": [
+    { "name": "RevenueCat", "category": "payments", "quote": "", "url": "https://x.com/GeorgeLampro20/status/2121400649824792890" }
+  ]
+}

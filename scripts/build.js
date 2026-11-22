@@ -51,7 +51,15 @@ write('/', homePage(db, assets));
 write('/experiments', experimentsPage(db, assets));
 for (const x of db.experiments) write(xpPath(x), experimentPage(db, x, assets), { lastmod: x.date });
 write('/builders', buildersPage(db, assets));
-for (const b of db.builders) write(`/${b.handle}`, builderPage(db, b, assets), { lastmod: b.asof });
+for (const b of db.builders) {
+  write(`/${b.handle}`, builderPage(db, b, assets), { lastmod: b.asof });
+  // X handles ignore case, so /georgelampro20 forwards to /GeorgeLampro20.
+  const lower = b.handle.toLowerCase();
+  if (lower !== b.handle) {
+    const to = `/${b.handle}`;
+    writeFileSync(join(OUT, `${lower}.html`), `<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${SITE.url}${to}"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace(${JSON.stringify(to)}+location.search+location.hash)</script><a href="${to}">${b.name}</a>\n`);
+  }
+}
 write('/ai', agentsPage(db, assets));
 write('/404', notFoundPage(db, assets), { sitemap: false });
 
