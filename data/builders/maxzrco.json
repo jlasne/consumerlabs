@@ -1,0 +1,83 @@
+{
+  "name": "Marco",
+  "handle": "maxzrco",
+  "asof": "2026-11-22",
+  "one": "German solo iOS developer with 6 apps shipped in about a year, now scaling one of them in public toward $10K MRR.",
+  "teaser": "Wasted months on ads in Germany. Switched to the US with the same creatives, and the app started making money.",
+  "total": "6 apps",
+  "total_note": "shipped solo in about a year; no monthly revenue posted yet",
+  "stats": [],
+  "apps": [
+    { "name": "Main app", "category": "Name not shared", "status": "live", "revenue": "$889 in one week from paid ad users", "date": "2026-11-20", "url": "https://x.com/maxzrco/status/2123817394950782987" }
+  ],
+  "products": [
+    { "name": "Trendstalkr", "kind": "SaaS", "note": "finds and scores UGC creators", "status": "live", "revenue": "", "date": "", "url": "" },
+    { "name": "Shipgrit", "kind": "SaaS", "status": "live", "revenue": "", "date": "", "url": "" }
+  ],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "Knew nothing about apps a year ago. Shipped 6 apps, then put almost all his energy into the one that grew. Ran ads in Germany for months before switching to the US.",
+    "urls": [
+      "https://x.com/maxzrco/status/2109726523351576920",
+      "https://x.com/maxzrco/status/2124181795948331503",
+      "https://x.com/maxzrco/status/2120270523540426810"
+    ]
+  },
+  "now": {
+    "summary": "Solo. Posts daily updates on the way to $10K MRR. Runs paid ads aimed at the US, tests creatives and UGC, and tracks revenue with RevenueCat and AppsFlyer.",
+    "urls": [
+      "https://x.com/maxzrco/status/2123817394950782987",
+      "https://x.com/maxzrco/status/2124181795948331503",
+      "https://x.com/maxzrco/status/2124264088989503630"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Spent €897 on ads in one week",
+      "result": "397 installs, 26 new subs and $889 in revenue: not worth it yet",
+      "key": "$889",
+      "topic": "ads",
+      "quote": "I spent €897 on ads last week. ... Revenue from them: $889. That’s revenue, not profit. Not worth it yet",
+      "date": "2026-11-20",
+      "url": "https://x.com/maxzrco/status/2123817394950782987"
+    },
+    {
+      "change": "Moved his ads from Germany to the US, with the same creatives",
+      "result": "The app started making money that day, in his words",
+      "topic": "ads",
+      "quote": "I wasted months running ads in Germany first. The day I switched to the US, the same app and the same creatives started making money.",
+      "date": "2026-11-21",
+      "url": "https://x.com/maxzrco/status/2124181795948331503"
+    },
+    {
+      "change": "Shipped 6 iOS apps, then put almost all his energy into 1",
+      "result": "Only 1 of the 6 really grew",
+      "key": "1 of the 6",
+      "topic": "building",
+      "quote": "I have shipped [6] iOS apps. Almost all of my energy goes into one of them. It's the only one that really grew. Fewer apps, more focus.",
+      "date": "2026-11-10",
+      "url": "https://x.com/maxzrco/status/2120270523540426810"
+    },
+    {
+      "change": "Checks a UGC creator's median views and niche share before paying, not their best video",
+      "result": "",
+      "topic": "content",
+      "quote": "Before I pay a UGC creator for an app ad, I ignore their best video. I check 2 things: 1. Median views per video 2. How much of their feed is my niche",
+      "date": "2026-11-17",
+      "url": "https://x.com/maxzrco/status/2122791384294006985"
+    },
+    {
+      "change": "Recommends 2 plans: yearly at about $30 to $40, weekly at about $10 to $15",
+      "result": "Most makers underprice out of fear, in his words",
+      "topic": "paywall",
+      "quote": "\"$34.99/year for a simple app? I can't ask for that.\" Yes, you can.",
+      "date": "2026-11-09",
+      "url": "https://x.com/maxzrco/status/2119823075826942388"
+    }
+  ],
+  "tools": [
+    { "name": "RevenueCat", "category": "payments", "quote": "", "url": "https://x.com/maxzrco/status/2124178380748718129" },
+    { "name": "AppsFlyer", "category": "attribution", "quote": "", "url": "https://x.com/maxzrco/status/2123511811412840735" }
+  ]
+}
