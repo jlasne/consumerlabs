@@ -7,7 +7,7 @@ import { loadDb } from '../lib/data.js';
 import { TOPICS, TOOL_CATEGORIES } from '../lib/topics.js';
 import { searchExperiments, getBuilder, listTopics, listTools } from '../lib/search.js';
 import { auditPrompt } from '../lib/audit.js';
-import { askResearch } from '../lib/knowledge.js';
+import { askResearch, listResearchSources } from '../lib/knowledge.js';
 import { readBody, sendJson } from '../lib/http.js';
 
 let cache;
@@ -15,7 +15,7 @@ const db = () => (cache ||= loadDb());
 
 const INSTRUCTIONS = `consumerlabs.app is a database of experiments shared in public by mobile app builders: what they changed, what happened and the post that proves it.
 Use search_experiments for "what works" questions, get_builder for one person, list_topics to see coverage and list_tools for the tools builders use.
-Use ask_research for "why" and "how" questions, or when search_experiments finds little: it reads Jeremy Lasne's MobileApps research notes, built from talks, videos and posts, and returns positions with dated evidence.
+Use ask_research for "why" and "how" questions, or when search_experiments finds little: it reads Jeremy Lasne's MobileApps research notes, built from YouTube talks and posts by known app builders, and returns positions with dated evidence and source links. list_research_sources lists those talks.
 When someone asks you to audit their app, follow the audit_my_app prompt: check each topic against the experiments, then give 3 next steps ordered by expected impact.
 Always cite the builder (name and @handle) or the source author, and the source URL, for every experiment or number you use. Each builder's headline number is the best one they shared themselves, not their full revenue, so say so. Never invent numbers that are not in the results.`;
 
@@ -45,13 +45,20 @@ function buildServer() {
 
   server.registerTool('ask_research', {
     title: 'Ask the research notes',
-    description: 'Ask Jeremy Lasne\'s MobileApps research notes: what talks, videos and posts by app builders say on a question (installs, paywalls, onboarding, creators, retention, design). Returns positions, the dated evidence behind them with authors, data points and open conflicts.',
+    description: 'Ask Jeremy Lasne\'s MobileApps research notes: what talks, videos and posts by app builders say on a question (installs, paywalls, onboarding, creators, retention, design). Returns positions, the dated evidence behind them with the person and the YouTube or post link, data points and open conflicts.',
     inputSchema: {
       question: z.string().describe('The question in full, like "How should a paywall be structured?".'),
       terms: z.array(z.string()).max(12).optional().describe('The key English words of the question, like ["paywall", "structure"]. Add no related topics.')
     },
-    annotations: { title: 'Ask the research notes', ...ro, openWorldHint: true }
-  }, async (args) => reply(await askResearch(args)));
+    annotations: { title: 'Ask the research notes', ...ro }
+  }, async (args) => reply(askResearch(args)));
+
+  server.registerTool('list_research_sources', {
+    title: 'List research sources',
+    description: 'List the YouTube talks and posts behind the research notes: who, title, date and link.',
+    inputSchema: {},
+    annotations: { title: 'List research sources', ...ro }
+  }, async () => reply(listResearchSources()));
 
   server.registerTool('list_topics', {
     title: 'List topics',
