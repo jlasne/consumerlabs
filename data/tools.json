@@ -21,6 +21,8 @@
     { "name": "Reelful", "category": "video", "url": "" },
     { "name": "DataForSEO", "category": "data", "url": "https://dataforseo.com" },
     { "name": "Codex", "category": "AI", "url": "https://openai.com/codex/" },
-    { "name": "ScreenshotFirst", "category": "design", "url": "" }
+    { "name": "ScreenshotFirst", "category": "design", "url": "" },
+    { "name": "Higgsfield", "category": "video", "url": "https://higgsfield.ai" },
+    { "name": "Seedance", "category": "video", "url": "" }
   ]
 }

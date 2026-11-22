@@ -1,0 +1,74 @@
+{
+  "name": "Adrian (adi)",
+  "handle": "adrianabelarde",
+  "asof": "2026-11-22",
+  "one": "Manila solo developer making polished, motion-heavy apps: Keeby, Clucky, Anim8 and Bendy.",
+  "teaser": "Design-first apps with viral launch videos. Anim8 hit $1,300 MRR with no marketing.",
+  "total": "$1.7K+",
+  "total_note": "a month, estimated: Anim8 and Clucky MRR; Keeby's period is not stated",
+  "stats": [],
+  "apps": [
+    { "name": "Anim8", "category": "Animation", "status": "live", "revenue": "$1300 MRR", "date": "2026-09-16", "url": "https://x.com/adrianabelarde/status/2100169765163851805" },
+    { "name": "Keeby", "category": "Keyboard sounds, macOS", "status": "live", "revenue": "$8.03K+, period not stated", "date": "2026-11-12", "url": "https://x.com/adrianabelarde" },
+    { "name": "Clucky", "category": "Alarm clock", "status": "live", "revenue": "$371 MRR", "date": "2026-11-12", "url": "https://x.com/adrianabelarde" },
+    { "name": "Bendy", "category": "", "status": "live", "revenue": "", "date": "", "url": "" }
+  ],
+  "products": [],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "Launched apps with demo videos and joined RevenueCat's Shipaton. Keeby reached #1 top paid on the Philippine Mac App Store, and Clucky won a RevenueCat design award with a Times Square billboard.",
+    "urls": [
+      "https://x.com/adrianabelarde/status/2113189999751397408",
+      "https://x.com/adrianabelarde/status/2099557641458770081"
+    ]
+  },
+  "now": {
+    "summary": "Solo. Grows with launch videos on X, App Store features and design polish, with little paid marketing. Tests onboarding formats and builds more motion-first apps.",
+    "urls": [
+      "https://x.com/adrianabelarde/status/2098109927122518126",
+      "https://x.com/adrianabelarde/status/2120386211454066791"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Did no marketing for Anim8",
+      "result": "$1300 MRR anyway",
+      "key": "$1300 MRR",
+      "topic": "building",
+      "quote": "haven't done any marketing for anim8 but we're now at $1300 mrr! otw to $2k",
+      "date": "2026-09-16",
+      "url": "https://x.com/adrianabelarde/status/2100169765163851805"
+    },
+    {
+      "change": "Launched with a cute demo video despite a small following",
+      "result": "1.2m views in 8 hours",
+      "key": "1.2m views",
+      "topic": "content",
+      "quote": "me with low following made 1.2m views within 8 hrs with this cute launch haha",
+      "date": "2026-09-10",
+      "url": "https://x.com/adrianabelarde/status/2098109927122518126"
+    },
+    {
+      "change": "Copied the onboarding formats of winning apps and mixed them into his own",
+      "result": "",
+      "topic": "onboarding",
+      "quote": "we're following the same winning format from other winning apps and just frankenstein it for us to convert more users",
+      "date": "2026-08-09",
+      "url": "https://x.com/adrianabelarde/status/2086532036513439932"
+    },
+    {
+      "change": "Replied to the users behind bad ratings",
+      "result": "Bad ratings stay short term, in his words",
+      "topic": "app-store",
+      "quote": "bad ratings is short term if u actually listen and respond to ur users hehe",
+      "date": "2026-11-05",
+      "url": "https://x.com/adrianabelarde/status/2118372331500474571"
+    }
+  ],
+  "tools": [
+    { "name": "RevenueCat", "category": "payments", "quote": "", "url": "https://x.com/adrianabelarde/status/2113189999751397408" },
+    { "name": "Higgsfield", "category": "video", "quote": "", "url": "https://x.com/adrianabelarde/status/2085386521440600392" },
+    { "name": "Seedance", "category": "video", "quote": "", "url": "https://x.com/adrianabelarde/status/2085386521440600392" }
+  ]
+}
