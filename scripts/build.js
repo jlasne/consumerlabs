@@ -6,7 +6,9 @@ import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadDb, SITE } from '../lib/data.js';
-import { homePage, experimentsPage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, xpPath } from '../lib/render.js';
+import { homePage, experimentsPage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, mapPage, xpPath } from '../lib/render.js';
+import { mapData } from '../lib/map.js';
+import { loadKnowledge } from '../lib/knowledge.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public');
@@ -62,6 +64,8 @@ for (const b of db.builders) {
 }
 write('/ai', agentsPage(db, assets));
 write('/404', notFoundPage(db, assets), { sitemap: false });
+// Hidden: no link, no sitemap, noindex.
+write('/map', mapPage(db, mapData(db, loadKnowledge()), assets), { sitemap: false });
 
 writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
