@@ -1,0 +1,76 @@
+{
+  "name": "Jake Castillo",
+  "handle": "jakecastilloooo",
+  "asof": "2026-11-22",
+  "one": "Co-founder and COO of Cal AI, sold to MyFitnessPal. Now writes the Operator's Notebook newsletter on consumer app growth.",
+  "teaser": "Grew Cal AI with hundreds of creators posting 2 to 3x more than rivals, then sold it to MyFitnessPal.",
+  "total": "Exit",
+  "total_note": "sold Cal AI to MyFitnessPal about 18 months after joining; no revenue number in his posts",
+  "stats": [],
+  "apps": [
+    { "name": "Cal AI", "category": "Calorie tracking", "status": "sold", "revenue": "Sold to MyFitnessPal", "date": "", "url": "https://x.com/jakecastilloooo/status/2090417313728389389" }
+  ],
+  "products": [
+    { "name": "Operator's Notebook", "kind": "newsletter", "note": "free", "status": "live", "revenue": "2,600+ weekly readers", "date": "2026-11-18", "url": "https://x.com/jakecastilloooo/status/2123083785457578327" }
+  ],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "Joined Cal AI in 2024 and took no salary for almost a year. Signed hundreds of creators, tested formats and posted at high volume until the MyFitnessPal sale about 18 months later.",
+    "urls": [
+      "https://x.com/jakecastilloooo/status/2090417313728389389",
+      "https://x.com/jakecastilloooo/status/2123774614098653522"
+    ]
+  },
+  "now": {
+    "summary": "Advises other founders on creator marketing and AI animation ads, and writes a free weekly newsletter.",
+    "urls": [
+      "https://x.com/jakecastilloooo/status/2123203097002704985",
+      "https://x.com/jakecastilloooo/status/2123058150358036864",
+      "https://x.com/jakecastilloooo/status/2123083785457578327"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Signed creators faster than rivals and had them post 2 to 3x more",
+      "result": "Cal AI won its market, in his words",
+      "topic": "content",
+      "quote": "Cal AI won because we signed creators faster than anyone and got them posting 2–3x more than competitors",
+      "date": "2026-11-20",
+      "url": "https://x.com/jakecastilloooo/status/2123774614098653522"
+    },
+    {
+      "change": "Judged every creator deal on revenue per 1,000 views",
+      "result": "Deals he could not measure were not renewed",
+      "topic": "content",
+      "quote": "with Cal AI every deal got judged on one number: revenue per 1,000 views. couldn't measure it? we didn't renew",
+      "date": "2026-11-18",
+      "url": "https://x.com/jakecastilloooo/status/2123203097002704985"
+    },
+    {
+      "change": "Sold Cal AI on the outcome, not on the AI",
+      "result": "Users cared how they would look in summer, in his words",
+      "topic": "building",
+      "quote": "Cal AI users didn't care it was AI powered They cared about how they'd look in the summer",
+      "date": "2026-11-17",
+      "url": "https://x.com/jakecastilloooo/status/2122790377614705099"
+    },
+    {
+      "change": "Recommends a core feature you can film in 3 seconds",
+      "result": "Otherwise no creator budget will save it, in his words",
+      "topic": "content",
+      "quote": "If your core feature can't be filmed in 3 seconds, no amount of creator budget will save you",
+      "date": "2026-11-21",
+      "url": "https://x.com/jakecastilloooo/status/2124228856064385222"
+    },
+    {
+      "change": "Recommends signing the first 50 creators yourself before hiring a head of growth",
+      "result": "Do the growth work yourself first, in his words",
+      "topic": "building",
+      "quote": "NEVER hire a \"head of growth\" before $50k/mo ... sign the first 50 creators yourself",
+      "date": "2026-11-18",
+      "url": "https://x.com/jakecastilloooo/status/2123157636698853868"
+    }
+  ],
+  "tools": []
+}
