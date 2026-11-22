@@ -1,0 +1,77 @@
+{
+  "name": "Alex Nguyen",
+  "handle": "alexcooldev",
+  "asof": "2026-11-22",
+  "one": "Solo indie maker from Vietnam with 5 AI consumer apps, including NoteWave and MedDeep, grown with his own TikTok and Instagram accounts.",
+  "teaser": "5 apps made $42K in October 2026, with no paid ads. His own 40+ TikTok and Instagram accounts do the marketing.",
+  "total": "$42K",
+  "total_note": "a month: his 5 consumer apps combined in October 2026, plus $11K from marketing services",
+  "stats": [],
+  "apps": [
+    { "name": "5 consumer apps, combined", "category": "AI apps, including NoteWave and MedDeep", "status": "live", "revenue": "$42K in October 2026", "date": "2026-10-31", "url": "https://x.com/alexcooldev/status/2116524411268554897" }
+  ],
+  "products": [
+    { "name": "Marketing services", "kind": "agency", "status": "live", "revenue": "$11K in October 2026, X payout included", "date": "2026-10-31", "url": "https://x.com/alexcooldev/status/2116524411268554897" }
+  ],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "His first app took 2 months to reach $100 MRR. He quit his 9-to-5, went full time, and coded and marketed every day, all organic from the start.",
+    "urls": [
+      "https://x.com/alexcooldev/status/2123344169876013089"
+    ]
+  },
+  "now": {
+    "summary": "Solo, with no paid ads. Runs 40+ TikTok and Instagram accounts himself, the largest at 80K followers, aimed at the US. Builds several small niche apps that share the same accounts. Partners with Rork.",
+    "urls": [
+      "https://x.com/alexcooldev/status/2116524411268554897",
+      "https://x.com/alexcooldev/status/2120363076352647575",
+      "https://x.com/alexcooldev/status/2120584707461238959"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Built his own network of 40+ TikTok and Instagram accounts instead of paying creators $25 to $1,000 a post",
+      "result": "Saves $30K+ a month, in his words",
+      "key": "$30K+",
+      "topic": "content",
+      "quote": "instead of paying creators $25–$1,000/post ... I built my own network of 40+ accounts ... This saves me around $1K+/day ($30K+/month)",
+      "date": "2026-11-11",
+      "url": "https://x.com/alexcooldev/status/2120564252679524687"
+    },
+    {
+      "change": "Launched his first app",
+      "result": "2 months to reach $100 MRR",
+      "key": "$100 MRR",
+      "topic": "building",
+      "quote": "it took my first app 2 months just to reach $100 MRR. Not $10K. Not $1K. Just $100.",
+      "date": "2026-11-19",
+      "url": "https://x.com/alexcooldev/status/2123344169876013089"
+    },
+    {
+      "change": "Builds many apps aiming at $10K MRR each, not one aiming at $100K",
+      "result": "Every app reuses the same accounts and users",
+      "topic": "building",
+      "quote": "I decided to build 10 apps at $10K MRR each instead of one app at $100K MRR.",
+      "date": "2026-11-11",
+      "url": "https://x.com/alexcooldev/status/2120584707461238959"
+    },
+    {
+      "change": "Grows with organic posts only, no paid ads",
+      "result": "Organic is still the best for profit, in his words",
+      "topic": "ads",
+      "quote": "Organic marketing is still king when it comes to profit.",
+      "date": "2026-11-11",
+      "url": "https://x.com/alexcooldev/status/2120363076352647575"
+    },
+    {
+      "change": "Recommends building for one niche audience, not for everyone",
+      "result": "",
+      "topic": "building",
+      "quote": "Pick a niche. Build for a specific audience. Stop trying to build another app for everyone.",
+      "date": "2026-11-19",
+      "url": "https://x.com/alexcooldev/status/2123468247966306385"
+    }
+  ],
+  "tools": []
+}
