@@ -36,6 +36,9 @@ async function call(name, args) {
   }
 }
 
+// Public links the folder does not store yet.
+const LINKS = { 'State of Subscription Apps 2026': 'https://www.revenuecat.com/state-of-subscription-apps/' };
+
 const norm = (s) => String(s || '').toLowerCase().replace(/^@/, '').replace(/[^a-z0-9]+/g, '');
 const words = (s) => new Set(String(s || '').toLowerCase().match(/[a-z0-9$%]{3,}/g) || []);
 
@@ -46,9 +49,11 @@ function parseSources(text) {
     const m = lines[i].match(/^- (.+?) \| (.+?) \| (.*)$/);
     if (!m) continue;
     const link = (lines[i + 1] || '').trim();
-    const url = /^https?:\/\//.test(link) ? link : '';
     const title = /^https?:\/\//.test(m[3]) ? '' : m[3].trim();
-    out.push({ date: m[1].trim(), author: m[2].trim(), title, url, kind: /x\.com|twitter\.com/.test(url) ? 'post' : url ? 'video' : '' });
+    const url = /^https?:\/\//.test(link) ? link : LINKS[title] || '';
+    const kind = LINKS[title] ? 'report' : /x\.com|twitter\.com/.test(url) ? 'post' : url ? 'video' : '';
+    const author = m[2].trim() === 'unknown' ? 'Unnamed speaker' : m[2].trim();
+    out.push({ date: m[1].trim(), author, title, url, kind });
   }
   return out;
 }
@@ -82,6 +87,7 @@ function parseConcept(text) {
 // when one author fed several sources the same day: then the best title match wins.
 // When the title cannot decide, every candidate is kept: "one of these".
 function sourceFor(ev, conceptText, sources) {
+  if (ev.author === 'unknown') ev.author = 'Unnamed speaker';
   const exact = sources.filter((s) => s.author === ev.author && s.date.slice(0, 10) === ev.date.slice(0, 10));
   if (exact.length === 1) return [sources.indexOf(exact[0])];
   const same = exact.length ? exact : sources.filter((s) => norm(s.author) === norm(ev.author) && s.date.slice(0, 10) === ev.date.slice(0, 10));
@@ -134,9 +140,7 @@ for (const c of concepts) {
 }
 
 writeFileSync(OUT, JSON.stringify({
-  name: 'MobileApps research notes',
-  owner: 'Jeremy Lasne',
-  url: 'https://www.jeremylasne.com/knowledge',
+  name: 'consumerlabs.app knowledge',
   scope: 'How mobile apps get installs and turn them into revenue',
   pulled: new Date().toISOString().slice(0, 10),
   sources,
