@@ -7,6 +7,7 @@ import { loadDb } from '../lib/data.js';
 import { TOPICS, TOOL_CATEGORIES } from '../lib/topics.js';
 import { searchExperiments, getBuilder, listTopics, listTools } from '../lib/search.js';
 import { auditPrompt } from '../lib/audit.js';
+import { askResearch } from '../lib/knowledge.js';
 import { readBody, sendJson } from '../lib/http.js';
 
 let cache;
@@ -14,8 +15,9 @@ const db = () => (cache ||= loadDb());
 
 const INSTRUCTIONS = `consumerlabs.app is a database of experiments shared in public by mobile app builders: what they changed, what happened and the post that proves it.
 Use search_experiments for "what works" questions, get_builder for one person, list_topics to see coverage and list_tools for the tools builders use.
+Use ask_research for "why" and "how" questions, or when search_experiments finds little: it reads Jeremy Lasne's MobileApps research notes, built from talks, videos and posts, and returns positions with dated evidence.
 When someone asks you to audit their app, follow the audit_my_app prompt: check each topic against the experiments, then give 3 next steps ordered by expected impact.
-Always cite the builder (name and @handle) and the source post URL for every experiment or number you use. Each builder's headline number is the best one they shared themselves, not their full revenue, so say so. Never invent numbers that are not in the results.`;
+Always cite the builder (name and @handle) or the source author, and the source URL, for every experiment or number you use. Each builder's headline number is the best one they shared themselves, not their full revenue, so say so. Never invent numbers that are not in the results.`;
 
 const ro = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const reply = (r) => ({ content: [{ type: 'text', text: r.text }], ...(r.error ? { isError: true } : {}) });
@@ -40,6 +42,16 @@ function buildServer() {
     inputSchema: { handle: z.string().describe('X handle, with or without @, like "frederickjames".') },
     annotations: { title: 'Get a builder', ...ro }
   }, async ({ handle }) => reply(getBuilder(db(), handle)));
+
+  server.registerTool('ask_research', {
+    title: 'Ask the research notes',
+    description: 'Ask Jeremy Lasne\'s MobileApps research notes: what talks, videos and posts by app builders say on a question (installs, paywalls, onboarding, creators, retention, design). Returns positions, the dated evidence behind them with authors, data points and open conflicts.',
+    inputSchema: {
+      question: z.string().describe('The question in full, like "How should a paywall be structured?".'),
+      terms: z.array(z.string()).max(12).optional().describe('The key English words of the question, like ["paywall", "structure"]. Add no related topics.')
+    },
+    annotations: { title: 'Ask the research notes', ...ro, openWorldHint: true }
+  }, async (args) => reply(await askResearch(args)));
 
   server.registerTool('list_topics', {
     title: 'List topics',

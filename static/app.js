@@ -116,7 +116,7 @@
       const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
       const topic = topicSel.value;
       return (ignoreTopic || !topic || r.dataset.topic === topic)
-        && (!builder.value || r.dataset.builder === builder.value)
+        && (!builder.value || (builder.value === '@talks' ? r.dataset.src === 'talk' : r.dataset.builder === builder.value))
         && (!num.checked || r.dataset.num === '1')
         && words.every((w) => r.dataset.text.includes(w));
     };

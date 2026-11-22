@@ -50,12 +50,11 @@ code { font-family:var(--mono); }
 .lock-card .form-msg { margin:8px 0 0; }
 
 /* ---------- the marker ----------
-   It swipes in from the left: on load for headlines, on scroll for key numbers.
+   It swipes in from the left on headlines. Key numbers are always marked.
    Text on the marker is always dark, so it reads the same in dark mode. */
 mark { background:var(--marker) left center / 100% 100% no-repeat; color:#111; padding:.02em .2em .05em; margin:0 -.03em; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
 h1 mark { animation:swipe .7s .3s cubic-bezier(.2,.7,.2,1) both; }
 mark.key { padding:.04em .28em .06em; margin:0 -.05em; transition:background-size .55s cubic-bezier(.2,.7,.2,1), color .4s; }
-.js .xp:not(.in) mark.key { background-size:0% 100%; color:inherit; }
 @keyframes swipe { from { background-size:0% 100%; color:var(--ink); } 45% { color:var(--ink); } to { background-size:100% 100%; color:#111; } }
 
 /* ---------- handwritten notes ---------- */
@@ -441,12 +440,12 @@ ol.climb .v { font-size:20px; font-weight:700; letter-spacing:-.02em; }
 .step-n::after { content:""; position:absolute; inset:-5px -7px -4px -5px; background:var(--pen); transform:rotate(-8deg);
   -webkit-mask:var(--circle) center / 100% 100% no-repeat; mask:var(--circle) center / 100% 100% no-repeat; }
 
-/* the builder total gets circled on hover, the experiment result is marked */
+/* the builder number is always circled, the experiment result always marked */
 .tile-total span { position:relative; }
-.tile-total span::after { content:""; position:absolute; inset:-12px -16px -10px -20px; background:var(--pen); opacity:0; transform:rotate(-4deg) scale(.92);
+.tile-total span::after { content:""; position:absolute; inset:-12px -16px -10px -20px; background:var(--pen); opacity:1; transform:rotate(-4deg) scale(1);
   transition:opacity .25s, transform .35s cubic-bezier(.2,.7,.2,1); -webkit-mask:var(--circle) center / 100% 100% no-repeat; mask:var(--circle) center / 100% 100% no-repeat; }
 a.tile:hover .tile-total span, a.tile:focus-visible .tile-total span { background-size:0% 100%; color:inherit; }
-a.tile:hover .tile-total span::after, a.tile:focus-visible .tile-total span::after { opacity:1; transform:rotate(-4deg) scale(1); }
+a.tile:hover .tile-total span::after, a.tile:focus-visible .tile-total span::after { transform:rotate(-6deg) scale(1.04); }
 
 /* wavy pen line above the footer */
 .foot { border-top:0; position:relative; }
