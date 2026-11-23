@@ -180,7 +180,8 @@
     btn.addEventListener('click', async () => {
       const el = $(btn.dataset.copy);
       try {
-        await navigator.clipboard.writeText(el.textContent.trim());
+        // data-copy-text copies a fuller value than the one shown, like the https:// link.
+        await navigator.clipboard.writeText(btn.dataset.copyText || el.textContent.trim());
         btn.textContent = 'Copied';
       } catch {
         getSelection().selectAllChildren(el);
