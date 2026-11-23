@@ -1,0 +1,116 @@
+{
+  "name": "Arthur",
+  "handle": "arthuryuzbashev",
+  "asof": "2026-11-23",
+  "one": "Indie maker of consumer iOS apps grown on Reddit and SEO, and founder of MediaFast, a Reddit marketing tool for app makers.",
+  "teaser": "His consumer app sat at $0 for 8 months, then hit $9K a month. Reddit stories with 50-150K views do the marketing.",
+  "best": { "value": "$17K", "what": "a month, 2 startups and 1 iOS app", "date": "2026-08-17", "url": "https://x.com/arthuryuzbashev/status/2089353309098479708" },
+  "stats": [],
+  "apps": [
+    { "name": "Consumer app", "category": "Name not shared, iOS", "status": "live", "revenue": "$9K a month after 8 months at $0", "date": "2026-09-06", "url": "https://x.com/arthuryuzbashev/status/2096523258631770268" },
+    { "name": "3rd app", "category": "Name not shared, iOS", "status": "live", "revenue": "$26K+ in sales, 240+ users", "date": "2026-01-15", "url": "https://x.com/arthuryuzbashev/status/2011881839838052852" },
+    { "name": "2nd app", "category": "Name not shared, iOS", "status": "live", "revenue": "$50 MRR, $550 all time, 1,200 users", "date": "2026-08-29", "url": "https://x.com/arthuryuzbashev/status/2093799665431150801" },
+    { "name": "1st app", "category": "Daily goals, iOS", "status": "", "revenue": "$56 in 2 months, 2 users", "date": "2026-01-15", "url": "https://x.com/arthuryuzbashev/status/2011881839838052852" }
+  ],
+  "products": [
+    { "name": "MediaFast", "kind": "SaaS", "note": "Reddit marketing for app makers", "status": "live", "revenue": "Almost $70K all time", "date": "2026-11-21", "url": "https://x.com/arthuryuzbashev/status/2124116489255227485" }
+  ],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "His first startups made their first dollars from Reddit and X. After 6+ Reddit bans, he built MediaFast around the post format that worked. His consumer app sat at $0 for 8 months after its August 2025 launch, then grew to $9K a month on the same Reddit and SEO playbook.",
+    "urls": [
+      "https://x.com/arthuryuzbashev/status/2117979856579203336",
+      "https://x.com/arthuryuzbashev/status/2096523258631770268"
+    ]
+  },
+  "now": {
+    "summary": "Still Reddit and SEO first, with several accounts and story posts. Runs 2 TikTok and 2 Instagram accounts per app, tests X ads, A/B tests screenshots in App Store Connect and nominates apps for featuring.",
+    "urls": [
+      "https://x.com/arthuryuzbashev/status/2122773035627245581",
+      "https://x.com/arthuryuzbashev/status/2123071516514332862",
+      "https://x.com/arthuryuzbashev/status/2124116489255227485"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Kept his consumer app running through 8 months at $0",
+      "result": "Reached $9K a month, in his words",
+      "key": "$9K a month",
+      "topic": "building",
+      "quote": "My B2C sat at $0 for 8 months. Killing it would've cost me $9k/month",
+      "date": "2026-09-06",
+      "url": "https://x.com/arthuryuzbashev/status/2096523258631770268"
+    },
+    {
+      "change": "Built the first version of his 3rd app in 3 weeks",
+      "result": "$26K+ in sales from 240+ users",
+      "key": "$26K+",
+      "topic": "building",
+      "quote": "My 3rd app: - 3 weeks to build first version - 240+ users - $26k+ in sales",
+      "date": "2026-01-15",
+      "url": "https://x.com/arthuryuzbashev/status/2011881839838052852"
+    },
+    {
+      "change": "Posted Reddit stories like \"I quit X for 90 days, here's what changed\"",
+      "result": "50-150K views, with comments asking for the app name",
+      "key": "50-150K views",
+      "topic": "content",
+      "quote": "These posts pull 50-150k views and the comments beg for the app name",
+      "date": "2026-10-28",
+      "url": "https://x.com/arthuryuzbashev/status/2115583962009481357"
+    },
+    {
+      "change": "Grew his 2nd app mainly with Reddit posts",
+      "result": "1,200 users, 80% from Reddit, $50 MRR",
+      "key": "80%",
+      "topic": "content",
+      "quote": "1,200 users. 80% from Redd1t. $50 MRR. $550 made.",
+      "date": "2026-08-29",
+      "url": "https://x.com/arthuryuzbashev/status/2093799665431150801"
+    },
+    {
+      "change": "Warms Reddit accounts for 2 weeks and 20-30 karma before posting any link",
+      "result": "Most bans come from fresh accounts posting links, in his words",
+      "topic": "content",
+      "quote": "Most bans come from a fresh account dropping a link right away",
+      "date": "2026-11-16",
+      "url": "https://x.com/arthuryuzbashev/status/2122300734121062483"
+    },
+    {
+      "change": "Lowered prices and gave discounts on MediaFast",
+      "result": "Louder complaints, quick quits and refund requests",
+      "topic": "paywall",
+      "quote": "The cheaper the plan, the louder the complaints and the lower the effort",
+      "date": "2026-11-22",
+      "url": "https://x.com/arthuryuzbashev/status/2124418354899460485"
+    },
+    {
+      "change": "Tested a new pricing on MediaFast",
+      "result": "It failed and brought more support tickets than ever",
+      "topic": "paywall",
+      "quote": "Yeah but that pricing actually didn’t work And even created me more support tickets than ever",
+      "date": "2026-11-22",
+      "url": "https://x.com/arthuryuzbashev/status/2124303372148986345"
+    },
+    {
+      "change": "Changed his screenshots 3 times by gut feeling, then switched to A/B tests",
+      "result": "Now tests with Apple's free Product Page Optimization",
+      "topic": "app-store",
+      "quote": "I changed my iOS app screenshots 3 times by gut feeling Never again",
+      "date": "2026-11-18",
+      "url": "https://x.com/arthuryuzbashev/status/2123071516514332862"
+    },
+    {
+      "change": "Recommends nominating your app for an App Store feature, for free",
+      "result": "One feature can beat months of ads, in his words",
+      "topic": "app-store",
+      "quote": "One feature can bring more downloads than months of ads",
+      "date": "2026-11-23",
+      "url": "https://x.com/arthuryuzbashev/status/2124784517760303249"
+    }
+  ],
+  "tools": [
+    { "name": "Claude", "category": "AI", "quote": "Claude Code killed building", "url": "https://x.com/arthuryuzbashev/status/2123936391323427097" }
+  ]
+}
