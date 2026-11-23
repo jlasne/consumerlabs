@@ -598,9 +598,9 @@ a.tile:hover .tile-total span::after, a.tile:focus-visible .tile-total span::aft
 .wchip-all { padding:5px 14px; border-style:dashed; }
 
 /* ---------- home headline: 2 lines, the second one bigger ---------- */
-.hero-h { display:grid; justify-items:center; gap:.08em; line-height:1.02; }
-.hero-h .l1 { font-size:clamp(20px, 5.6vw, 52px); letter-spacing:-.035em; white-space:nowrap; }
-.hero-h .l2 { font-size:clamp(26px, 7vw, 86px); letter-spacing:-.045em; white-space:nowrap; }
+.hero-h { --h:clamp(26px, 7vw, 86px); --k:.73; display:grid; justify-items:center; gap:.08em; line-height:1.02; }
+.hero-h .l1 { font-size:calc(var(--h) * var(--k)); letter-spacing:-.045em; white-space:nowrap; }
+.hero-h .l2 { font-size:var(--h); letter-spacing:-.045em; white-space:nowrap; }
 
 /* ---------- home: the AI card (ink background, paper text) ---------- */
 .ai-card { --ink:#f3f3f1; --ink2:#cfcfcb; --muted:#8c8c88; --line:#2e2e2b; --card:#1d1d1b; --pen:#f3f3f1;
@@ -613,10 +613,10 @@ a.tile:hover .tile-total span::after, a.tile:focus-visible .tile-total span::aft
 .ai-link { display:flex; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:8px 8px 8px 14px; }
 .ai-link code { flex:1; min-width:0; font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:var(--mark); }
 .ai-card .btn { background:var(--mark); color:#111; }
-.ai-clients { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.ai-clients { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
 .ai-client { min-width:0; }
 .ai-client[open] { grid-column:1 / -1; }
-.ai-client summary { list-style:none; display:flex; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:8px 10px; font-size:13.5px; font-weight:600; cursor:pointer; white-space:nowrap; }
+.ai-client summary { list-style:none; display:flex; align-items:center; gap:7px; overflow:hidden; text-overflow:ellipsis; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:8px 10px; font-size:13.5px; font-weight:600; cursor:pointer; white-space:nowrap; }
 .ai-client summary::-webkit-details-marker { display:none; }
 .ai-client summary img { width:22px; height:22px; border-radius:6px; background:#fff; padding:2px; }
 .ai-client[open] summary { border-color:var(--mark); }
