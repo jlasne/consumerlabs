@@ -7,15 +7,7 @@
   --hand:"Caveat", "Bradley Hand", "Segoe Print", cursive;
   --shadow:0 1px 2px rgba(0,0,0,.03), 0 12px 40px -24px rgba(0,0,0,.18);
   --marker:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 7C30 3 80 6 120 4S185 2 198 5C199 14 196 27 198 35C160 38 110 35 70 37S15 36 3 38C4 28 0 17 2 7Z' fill='%238ee04a'/%3E%3C/svg%3E");
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg:#0f0f0e; --ink:#f3f3f1; --ink2:#cfcfcb; --muted:#8c8c88; --faint:#5d5d5a; --line:#262624; --dot:#3d3d3a;
-    --card:#171716; --good:#57c07e; --bad:#e07a62; --pen:#f3f3f1; --mark:#86d94a;
-    --shadow:0 1px 2px rgba(0,0,0,.3), 0 12px 40px -24px rgba(0,0,0,.6);
-    --marker:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Cpath d='M2 7C30 3 80 6 120 4S185 2 198 5C199 14 196 27 198 35C160 38 110 35 70 37S15 36 3 38C4 28 0 17 2 7Z' fill='%2386d94a'/%3E%3C/svg%3E");
-  }
+  color-scheme: light;
 }
 * { box-sizing:border-box; }
 html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
@@ -51,7 +43,7 @@ code { font-family:var(--mono); }
 
 /* ---------- the marker ----------
    It swipes in from the left on headlines. Key numbers are always marked.
-   Text on the marker is always dark, so it reads the same in dark mode. */
+   Text on the marker is always dark. */
 mark { background:var(--marker) left center / 100% 100% no-repeat; color:#111; padding:.02em .2em .05em; margin:0 -.03em; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
 h1 mark { animation:swipe .7s .3s cubic-bezier(.2,.7,.2,1) both; }
 mark.key { padding:.04em .28em .06em; margin:0 -.05em; transition:background-size .55s cubic-bezier(.2,.7,.2,1), color .4s; }
@@ -417,8 +409,7 @@ ol.climb .v { font-size:20px; font-weight:700; letter-spacing:-.02em; }
 }
 
 /* ---------- the hand-drawn kit ----------
-   One pen, one marker. Shapes are masks, so they take the theme color
-   and work in dark mode:
+   One pen, one marker. Shapes are masks, so they take the theme color:
    squiggle  under section titles (marker green)
    circle    around numbers (pen)
    wave      the line above the footer (pen, light)
