@@ -431,12 +431,12 @@ ol.climb .v { font-size:20px; font-weight:700; letter-spacing:-.02em; }
 .step-n::after { content:""; position:absolute; inset:-5px -7px -4px -5px; background:var(--pen); transform:rotate(-8deg);
   -webkit-mask:var(--circle) center / 100% 100% no-repeat; mask:var(--circle) center / 100% 100% no-repeat; }
 
-/* the builder number is always circled, the experiment result always marked */
+/* the builder number gets circled on hover, the experiment result is always marked */
 .tile-total span { position:relative; }
-.tile-total span::after { content:""; position:absolute; inset:-12px -16px -10px -20px; background:var(--pen); opacity:1; transform:rotate(-4deg) scale(1);
+.tile-total span::after { content:""; position:absolute; inset:-12px -16px -10px -20px; background:var(--pen); opacity:0; transform:rotate(-4deg) scale(.92);
   transition:opacity .25s, transform .35s cubic-bezier(.2,.7,.2,1); -webkit-mask:var(--circle) center / 100% 100% no-repeat; mask:var(--circle) center / 100% 100% no-repeat; }
 a.tile:hover .tile-total span, a.tile:focus-visible .tile-total span { background-size:0% 100%; color:inherit; }
-a.tile:hover .tile-total span::after, a.tile:focus-visible .tile-total span::after { transform:rotate(-6deg) scale(1.04); }
+a.tile:hover .tile-total span::after, a.tile:focus-visible .tile-total span::after { opacity:1; transform:rotate(-4deg) scale(1); }
 
 /* wavy pen line above the footer */
 .foot { border-top:0; position:relative; }
