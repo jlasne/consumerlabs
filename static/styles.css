@@ -673,3 +673,12 @@ a.tile:hover .tile-total span::after, a.tile:focus-visible .tile-total span::aft
 
 .ai-snip code { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 @media (max-width:700px) { .fbar .sel select { font-size:13px; padding:8px 24px 8px 10px; background-position:right 8px center; } }
+
+/* ---------- experiment page: what it means, make it yours ---------- */
+.xp-why { margin:26px 0 0; background:var(--card); border:1px solid var(--line); border-radius:20px; padding:18px 20px 16px; box-shadow:var(--shadow); max-width:760px; }
+.xp-why-lab { margin:-4px 0 6px; }
+.xp-why-lab .note { position:static; transform:none; }
+.xp-why p { margin:0; font-size:16px; line-height:1.55; color:var(--ink2); }
+.xp-why .xp-try { margin-top:10px; font-weight:600; color:var(--ink); }
+.xp-make .prompt-box pre { max-height:none; }
+.xp-make .small { margin:10px 2px 0; }

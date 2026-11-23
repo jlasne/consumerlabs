@@ -1,0 +1,1392 @@
+{
+ "42b6c9fca87c": {
+  "why": "Shipping early put the app in front of real users, so real bugs and needs set the work instead of guesses. Fixing problems as they appeared kept progress moving rather than waiting for full knowledge.",
+  "try_if": "Try it if you keep delaying a launch because you feel you still need to learn more first.",
+  "steps": [
+   "Pick the smallest version of your app that does one job and release it.",
+   "Keep a running list of bugs and user complaints as they come in.",
+   "Fix the most painful issue each week and ship the update before adding new features."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "92b4ecc73cee": {
+  "why": "A short video can keep sending people to the app long after it is posted, so one post can pay off for months. The result suggests it kept reaching new viewers who later paid.",
+  "try_if": "Try it if your app solves a clear problem that you can show in a few seconds on video.",
+  "steps": [
+   "Pick one clear use of your app and show it in a single short video.",
+   "Post it and leave it up, then check its views and installs again each month.",
+   "Compare revenue from that video's traffic to your other posts, then make more like the winner."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "015b8cfc40bb": {
+  "why": "The result shows that early revenue is slow for a first app, and the real lever is getting the first paying users at all. Reaching $100 MRR in 2 months proves people will pay, which matters more than the size of the number.",
+  "try_if": "Try it if you are launching your first app and feel behind because others post big revenue numbers.",
+  "steps": [
+   "Set a small first goal, such as $100 MRR, instead of chasing a big milestone.",
+   "Track how long it takes to reach that goal so you have your own baseline.",
+   "Use the first paying users to learn what they value, then build on that."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f5b4ee36f1bf": {
+  "why": "One person owned the script and the filming, so the ad voice and creative testing stayed consistent and fast. The result suggests that creative was the main lever behind the paid growth.",
+  "try_if": "Try it if you run paid ads for a consumer app and your creative is slow, inconsistent, or split across too many hands.",
+  "steps": [
+   "Pick one person on your team who understands your users and can write and film in a natural style.",
+   "Have that person script and film every paid ad for a fixed stretch so the style stays consistent.",
+   "Track revenue per month against ad creative output, and note which scripts drive the most growth."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f9ba680034cf": {
+  "why": "His followers are mostly developers, not the people who would pay for a consumer app, so his content reached the wrong crowd. Only 5% of paid users came from his socials, so most buyers found the app another way.",
+  "try_if": "Try it if you build a consumer app but your content audience is mostly other makers, developers or founders.",
+  "steps": [
+   "Check where your paid users first heard of you and compare it to your content audience.",
+   "Treat build-in-public posts as a side benefit and not your main way to get users.",
+   "Find channels where your real customers spend time and test acquisition there."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "1f7ea328b593": {
+  "why": "App Store screenshots are often the main thing people see before they decide to download. Clearer, better screenshots can help more visitors understand the app and tap download.",
+  "try_if": "Try it if your product page gets plenty of views but a low share of visitors download.",
+  "steps": [
+   "Review your current screenshots and note which ones fail to show what the app does or why it helps.",
+   "Redesign them so each one shows a single clear benefit, and change nothing else on the page at the same time.",
+   "Compare download conversion rate before and after the update, and watch it over a few days to confirm the lift holds."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "34744c512202": {
+  "why": "Onboarding and pricing decide whether a new user understands the app's value and agrees to pay. Fixing weak spots in both likely helped more people reach and accept the paywall, though the experiment does not say which fix mattered most.",
+  "try_if": "Try it if you have an older app whose onboarding and pricing were built early and never revisited.",
+  "steps": [
+   "List every onboarding screen and pricing choice you would make differently today, and rank them by how close they sit to the paywall.",
+   "Fix them in small batches so you can tell which change moved revenue, since the original result bundled many fixes together.",
+   "Compare revenue before and after each batch, and watch onboarding completion and paywall conversion to see where the gain comes from."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f1fe2bb8cf33": {
+  "why": "Running many accounts is a way to test formats and audiences in parallel, and results are uneven, so a few winners carry most installs. Slow warming helps accounts look like real users, which gives each one a fair shot at reach.",
+  "try_if": "Try it if your app has a visual, repeatable content format and you can't predict which angle or audience will take off.",
+  "steps": [
+   "Create several accounts, each with a distinct format or audience angle, and warm them slowly by acting like a real user before posting.",
+   "Track installs per account over time, and avoid judging any account on day one since early signals are unreliable.",
+   "Move effort from accounts or formats that stay flat to the few that bring installs, and copy what those winners do."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "77895196e761": {
+  "why": "Prices, screenshots and store text that fit each market make the offer feel local and fairer to buyers there. A lifetime plan also gives people who dislike subscriptions a way to pay, which likely lifted revenue.",
+  "try_if": "Try it if your app sells in many countries and only offers subscriptions at one global price.",
+  "steps": [
+   "Set prices by country so each market sees an amount that feels normal locally.",
+   "Translate your screenshots and store listing for your top markets.",
+   "Add a lifetime plan beside your subscriptions, then compare revenue before and after, since several changes ran together."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "0f60b6d76882": {
+  "why": "Small, cheap bets let you test many ideas, and your own guess about which will win is often wrong. Shipping more often gives the market more chances to surprise you with a winner.",
+  "try_if": "Try it if you can build an app quickly and cheaply, and you tend to over-plan ideas you feel sure about.",
+  "steps": [
+   "Set a small time limit for each new app so a whim idea can go live fast.",
+   "Ship the idea even if you doubt it, and record MRR for every app in one place.",
+   "Put more effort into the apps that earn, and stop polishing the ones that stay under $100 MRR."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "5ef9d97a91c5": {
+  "why": "Paid ads sent traffic, but the app apparently could not turn that traffic into paying users at a cost that made sense. Spending $2500 to get 2 subs and $40 suggests the offer, store page, or onboarding was not ready for cold traffic.",
+  "try_if": "Try it if you have a brand new app with no proof yet that strangers will subscribe, and you are tempted to buy installs first.",
+  "steps": [
+   "Test a small ad budget first and track cost per subscriber, not just cost per install.",
+   "Fix onboarding, paywall, and store page with organic users before you scale spend.",
+   "Set a stop limit in advance, so you pause the campaign if subs do not appear after that amount."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "65328e7e767d": {
+  "why": "Owning the accounts turns content from a per-post fee into a fixed effort he controls. Many accounts posting the same kind of content can replace paid creator posts without paying for each one.",
+  "try_if": "Try it if you pay creators per post and can make or repurpose short videos in house.",
+  "steps": [
+   "Add up what you pay creators each month and how many posts that buys.",
+   "Set up a small batch of accounts and post your own short videos on a steady schedule.",
+   "Compare installs and cost per post from your own accounts against creator posts, then expand what holds up."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "1d263daf93e0": {
+  "why": "Marco's time and attention went to one app instead of six, so that app got the fixes and updates it needed. The result is a single case, so the link between focus and growth is not proven.",
+  "try_if": "Try it if you run several small apps alone and none of them is getting steady traction.",
+  "steps": [
+   "List your apps and note which one shows the most real growth or user interest today.",
+   "Pick that one app and move most of your build and marketing time to it for a set period.",
+   "Watch whether that app's growth changes over that period and decide whether to keep the focus or switch."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "40ab0ebf76f5": {
+  "why": "Watching real people use the app shows where they get stuck and why, which analytics alone can't. That gave a steady stream of specific fixes to ship.",
+  "try_if": "Try it if your onboarding numbers look weak but you can't tell what is confusing users.",
+  "steps": [
+   "Book short calls with new users and ask them to share their screen while they go through onboarding.",
+   "Stay quiet and note every spot where they hesitate, misread something, or tap the wrong thing.",
+   "Turn each stumble into a fix, ship the changes in small updates, then run a few more calls to check."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "e847f30f5993": {
+  "why": "A playable web version gives search engines real pages to index and lets people try the app before installing. That can bring in visitors who would never have found the app store listing.",
+  "try_if": "Try it if your app's core experience is simple enough to play or sample in a browser without an account.",
+  "steps": [
+   "Pick the one core feature that shows the app's value and rebuild it as a free web version.",
+   "Write each page around a phrase people already search for, so search engines can index it.",
+   "Add a clear path from the web version to your app or paid plan, and track how many visitors convert."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c05198a76b59": {
+  "why": "A personal story about a 90 day challenge gives readers a reason to care before any pitch. The app only comes up when commenters ask for it, so the interest feels pulled instead of pushed.",
+  "try_if": "Try it if your app helps people change a habit or quit something, so a real personal story can come before the product.",
+  "steps": [
+   "Pick a change your app supports and document your own experience of it over a fixed stretch of time.",
+   "Write the post as a story with what happened and what you learned, and keep the app name out of the main text.",
+   "Reply to commenters who ask about the app, then track how many asks and installs each post brings."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "914938524765": {
+  "why": "Jake kept shipping for 6+ years before one app worked, so each earlier attempt likely taught him something about what to build. The experiment does not say what made this app different.",
+  "try_if": "Try it if you are a solo founder with past apps that stalled and you are unsure whether to build another.",
+  "steps": [
+   "Write down what each past app taught you about users, pricing, and what you could not get people to adopt.",
+   "Pick your next idea using those lessons, and launch it small instead of waiting for a perfect version.",
+   "Track first-year revenue and which changes moved it, so you know what to repeat or drop."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "96b9c9675aa1": {
+  "why": "Studying 100+ paywalls likely showed which sections show up again and again, so the 5-section layout leaned on proven patterns instead of guesses. A clear structure may also help users decide faster.",
+  "try_if": "Try it if your paywall is a single screen built from instinct and you have never compared it with what other apps do.",
+  "steps": [
+   "Collect screenshots of paywalls from many apps, starting with ones close to your category.",
+   "List the sections that repeat across them and pick the ones that fit your app.",
+   "Build one structured paywall from those sections and track conversion and revenue over a fixed period."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "7cb6fa275a51": {
+  "why": "Measuring each onboarding step shows where people quit, so changes can target a real drop-off instead of a guess. The experiment does not say which fixes were made after measuring.",
+  "try_if": "Try it if you have an onboarding flow with several steps and no clear view of where users leave.",
+  "steps": [
+   "List every onboarding step and add an anonymous event to each one, so you can see how many people reach the next step.",
+   "Find the step with the biggest drop and change only that step, so you can tell what caused any shift.",
+   "Track overall completion after each change and keep the ones that raise it."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "6be5b1f50dc3": {
+  "why": "Voice effects like robots and aliens gave people a playful reason to use the app and share what they made. The result shows a fun feature can matter more than polish, but the experiment does not say which part drove the revenue.",
+  "try_if": "Try it if your app does something useful but feels plain, and users could enjoy a more playful way to use it.",
+  "steps": [
+   "Pick one core action in your app and list playful twists that change how its output sounds or looks.",
+   "Ship a small set of those twists as a single feature and make them easy to find.",
+   "Track monthly revenue and feature usage before and after launch to see whether the twists are what moved the number."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "5a660ec52cda": {
+  "why": "Showing a lower price up front likely made tickets look cheaper while people browsed, so more of them stayed in the flow and reached purchase. The 14% lift in buying suggests the first price shown shaped the decision.",
+  "try_if": "Try it if your app sells items where extra charges like fees or taxes are added on top of a base price.",
+  "steps": [
+   "Audit your purchase flow and list every fee or charge added after the base price.",
+   "Run a split test where one group sees the base price first and fees only at checkout.",
+   "Compare purchase rate between groups, and also watch refunds, complaints and reviews about surprise costs."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "0d41c417e83a": {
+  "why": "An annual plan at $39.99 collects a full year of revenue up front. With an average CAC of $20, each paying user covered their acquisition cost the moment they paid.",
+  "try_if": "Try it if your app has paid acquisition and you need ad spend to pay back fast instead of waiting on monthly renewals.",
+  "steps": [
+   "Compare your average CAC to the upfront price of your annual plan to see if one payment covers it.",
+   "Make the annual plan the main option on your paywall and present it first.",
+   "Track how long it takes paying users to cover their CAC, and watch whether trial-to-paid conversion changes."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "54a145b11ef4": {
+  "why": "Posting from many accounts at high frequency gave the app far more chances to reach new people, so each post cost almost nothing while the total audience kept growing. Reach came from volume of content, not from paid ads.",
+  "try_if": "Try it if your app has a simple, repeatable content format and you cannot afford paid acquisition at scale.",
+  "steps": [
+   "Pick one content format that can be made quickly and repeated across many posts.",
+   "Set up several accounts and keep a steady posting schedule, such as three posts per day each.",
+   "Track installs and cost per user against total spend to see whether the volume is paying off."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "966f445d0d35": {
+  "why": "Selling AI search visibility audits found real demand, since it reached $10,000 MRR. But running AI agents over each business website cost more per user than the revenue that user brought in.",
+  "try_if": "Try it if your app runs AI agents or heavy model calls for every customer and you have not yet checked cost per user against price.",
+  "steps": [
+   "Track cost of goods per user from the first paying customer, including every agent run and model call.",
+   "Compare that cost to revenue per user before you push for more growth or more MRR.",
+   "Cut the work each user triggers, or raise the price, until revenue per user clearly beats cost per user."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f3d9ae281c7f": {
+  "why": "Screenshots are the main thing people see before they decide to download. Making them clearer or more persuasive likely helped more store visitors understand the app's value and tap install.",
+  "try_if": "Try it if your store page gets steady traffic but a lot of visitors leave without downloading.",
+  "steps": [
+   "Review your current screenshots and note which benefit each one shows in the first glance.",
+   "Design a new set that leads with your strongest benefit, then run it as an A/B test against the old set.",
+   "Let the test collect enough store visits, then keep the winner and test the next screenshot idea."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "ce1c91ea2356": {
+  "why": "Organic growth had stalled, so paid reach added new people on top of it. Running ads through creator-style accounts likely made them feel like native posts, not ads, which may have helped them get watched.",
+  "try_if": "Try it if your app's organic growth has flattened and your product already shows well in short creator-style videos.",
+  "steps": [
+   "Pick the organic posts or formats that worked best for your app and use them as the template for your ad creative.",
+   "Set up a creator-style account to run those videos as ads, and keep a small test budget at first.",
+   "Track new subscribers and MRR weekly against your organic baseline, and only raise spend while the numbers keep climbing."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "70624edceceb": {
+  "why": "Screenshots shape whether a store visitor decides to install. Better ones turned more of the same traffic into downloads, which fits the lift coming with no keyword changes.",
+  "try_if": "Try it if your app already gets store impressions but a weak share of visitors install.",
+  "steps": [
+   "Save your current screenshots as the baseline and note your current download numbers.",
+   "Test a first round of new screenshots against the original and keep the one that wins.",
+   "Run a second round against that winner, then compare the final set to the original while keeping keywords unchanged."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "eeff6ad9c18d": {
+  "why": "Subtle highlights drew the eye to the key features without cluttering the screenshots. People could see what the app does at a glance, which likely made downloading an easier call.",
+  "try_if": "Try it if your App Store screenshots show full app screens but visitors may not notice which features matter.",
+  "steps": [
+   "Pick the one or two features that matter most to new users.",
+   "Add a light highlight to those features in each screenshot, keeping the rest of the screen clean.",
+   "Compare downloads before and after the update, and check that nothing else changed at the same time."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "df5a660535b9": {
+  "why": "Keyword research helped the app show up for searches people already make. Screenshots and reviews from launch likely made more of those viewers decide to install, though the experiment does not say which part mattered most.",
+  "try_if": "Try it if your app relies on App Store search and you can set up keywords, screenshots and reviews before or at launch.",
+  "steps": [
+   "List the search terms your target users type and choose keywords that match what your app does.",
+   "Design screenshots that show the main benefit clearly so a visitor understands the app at a glance.",
+   "Ask happy users for reviews from day one and track your ranking in each country over several months."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "843140d78929": {
+  "why": "Searchers typing a competitor's name already want an app like yours, so ads on those terms reach people ready to install. Starting on day one means paid traffic arrives before organic ranking does.",
+  "try_if": "Try it if your app has named competitors that people search for in the App Store and you have no organic ranking yet.",
+  "steps": [
+   "List the competitor app names your target users would type into App Store search.",
+   "Create an Apple Search Ads campaign that bids only on those competitor names and set a small daily budget.",
+   "Track installs and revenue per competitor keyword, then pause the names that bring no paying users and keep the ones that do."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "1efb1fbe280c": {
+  "why": "A viral launch brought in a large pool of free attention, so the paid and organic installs were spread over more people and the average cost to acquire a user fell. The drop lasted about a month, which suggests the effect faded as the views slowed.",
+  "try_if": "Try it if your app has a clear hook that people can understand and share in a short video at launch.",
+  "steps": [
+   "Build the launch around one short, shareable video that shows the core hook in seconds.",
+   "Track CAC weekly before and after the launch so you can see how long the drop lasts.",
+   "Plan a follow-up content or ad push before the month ends so the lower CAC does not fade without a response."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c278824df058": {
+  "why": "Paid ads on Meta brought in users at a $24 CPA, and the return was close to 2x. That suggests the app earned back more per user than it paid to acquire them.",
+  "try_if": "Try it if your app already earns revenue per user and you want a repeatable channel you can scale by spending more.",
+  "steps": [
+   "Work out what a new user is worth to you in revenue before you set any ad budget.",
+   "Run Meta and TikTok ads side by side and compare the cost per acquisition on each.",
+   "Put more budget on the channel where return beats your cost, and cut the one that does not."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "83bc4116d1ae": {
+  "why": "Creators put the app in front of people who already follow them and trust their taste, so the app reached a focused audience without any ad spend. Each creator's content brought its own downloads.",
+  "try_if": "Try it if your app fits a clear niche where people already follow creators and you have no ad budget yet.",
+  "steps": [
+   "Pick a small group of creators whose audience matches the people who would use your app.",
+   "Reach out to each creator with a simple offer and let them show the app in their own style.",
+   "Track downloads per creator, then put more effort into the ones that bring in the most users."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "0dc67734be03": {
+  "why": "Creators got their audiences interested before launch day, so people were ready to pay when the app went live. That likely pulled revenue into the first week instead of building slowly.",
+  "try_if": "Try it if your app is niche enough that creators already have a matching audience ready to buy.",
+  "steps": [
+   "Pick creators whose followers match the people your app is built for.",
+   "Ask them to promote a pre-order or early access offer ahead of launch day.",
+   "Track first-week revenue by creator so you can see which audiences paid and repeat with them."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "0f22db090251": {
+  "why": "A creator with an audience in a specific niche puts your app in front of people already interested in it. That likely made the videos pay back far more than the goal.",
+  "try_if": "Try it if your app serves a clear niche, like boxing, where a few creators already reach the exact people you want.",
+  "steps": [
+   "Pick one creator whose audience matches your app's core use case, not just a large follower count.",
+   "Set a payback goal before you pay, then track installs and revenue from the videos against it.",
+   "Pay for a small batch of videos first, and only scale to more creators if the return beats your goal."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "1c6c6bfeee12": {
+  "why": "Fight AI was built fast as a small internal tool after the team saw an AI app builder ad, so the cost to try the idea stayed low. With little spent, ~$1,000 of pure margin was enough to count as a win.",
+  "try_if": "Try it if you can ship a narrow app idea quickly with an AI builder and want to test demand before investing more.",
+  "steps": [
+   "Pick one narrow app idea you can describe in a sentence.",
+   "Build a first version with an AI app builder, keeping time and spend small.",
+   "Launch it, track revenue against what you spent, and decide whether to keep going."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "450d2634124a": {
+  "why": "Users did not need to buy or learn new hardware, so the barrier to start tracking was much lower. Building on watches people already wear let the app reach them where their data already lived.",
+  "try_if": "Try it if your app depends on a sensor or device and buying new hardware slows people down.",
+  "steps": [
+   "List the devices your target users already own and wear daily.",
+   "Move your core feature into software that runs on those devices.",
+   "Track how many new users start without any hardware purchase and compare that to your old signup path."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "5af8b28a7920": {
+  "why": "Speaking out loud is the skill language learners want, so lessons built around it deliver the outcome directly instead of a stand-in like tapping answers. The result shared is $100M+ annualized revenue in Nov 2025, but the experiment does not say how much of that came from this change.",
+  "try_if": "Try it if your app teaches a skill people want to perform in real life, but your core loop has them tap or click instead.",
+  "steps": [
+   "List the real-world action your users want to be able to do after using your app.",
+   "Compare it to what users actually do in your main lesson or core loop, and note the gap.",
+   "Rebuild one core flow around the real action, then watch completion, return visits, and paid conversion against your old flow."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "25bfe666968b": {
+  "why": "A free trial removes the cost of trying the app, so more people start a subscription and more of them convert to paid. The result shows this brought in more revenue than a discounted intro price did.",
+  "try_if": "Try it if your app has a clear payoff after a few days of use and people hesitate to pay before they see it.",
+  "steps": [
+   "Pick your current discounted intro offer as the control and set up a free trial as the variant.",
+   "Split new users evenly between the two paywalls and keep everything else on the screen the same.",
+   "Compare revenue per user over the same period, not just trial starts, and watch how many trials turn into paid."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "63389fffaa83": {
+  "why": "Removing profiles and swiping took away the browsing and judging that stalls many social apps, so users commit to a real meeting instead. Seating them with five strangers gives each person one clear action and a reason to show up.",
+  "try_if": "Try it if your app helps people meet or do something together and choosing among options slows them down.",
+  "steps": [
+   "List the browsing, filtering, or profile steps between a user and the real-world outcome they want.",
+   "Cut or hide those steps and let your app make the match or placement for the user.",
+   "Track how many users go from signup to showing up, and compare it with your old flow."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "36ce9881056a": {
+  "why": "People tend to accept the first option they see as the default. Putting annual up front made it the baseline choice, while monthly stayed available without extra friction.",
+  "try_if": "Try it if your app offers both monthly and annual plans and you want more users on the longer commitment.",
+  "steps": [
+   "Reorder your paywall so the annual plan is the first and most visible option.",
+   "Keep monthly one tap away so users who want it can still find it easily.",
+   "Track the share of buyers choosing annual before and after the change, and watch total conversion to make sure it does not drop."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "ee26b66b0c76": {
+  "why": "Showing credit packs next to the subscription likely gave people a cheaper way out, so fewer picked the plan. Hiding them left subscribing as the main way to get AI features.",
+  "try_if": "Try it if your app sells both a subscription and one-off purchases on the same paywall and you want more people on the plan.",
+  "steps": [
+   "Check how many paywall buyers pick one-off packs instead of the subscription.",
+   "Hide the packs on the main paywall and keep the subscription as the clear choice.",
+   "Compare new subscription revenue against your earlier baseline, and watch total revenue so lost pack sales do not cancel the gain."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "57523c8703e9": {
+  "why": "Shipping paywall tests faster means more experiments run in the same time, so the team learns what works sooner and keeps the wins that compound. The result here is test speed, not a conversion lift.",
+  "try_if": "Try it if your paywall tests wait on app releases or long review cycles and you only run a few each year.",
+  "steps": [
+   "Map every step between a paywall idea and a live test, and note where each one waits.",
+   "Move paywall layout, copy, and pricing display into remote config or a paywall tool so changes skip a full app release.",
+   "Track tests shipped per month as a metric, and watch whether it keeps rising as you cut delays."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "779b57ea110f": {
+  "why": "Dropping the hook-and-demo format likely removed the early reason to keep watching and the proof that the app works. Viewers had less cause to stay or tap download, and downloads fell 20-30%.",
+  "try_if": "Try it if you rely on short videos to drive installs and are tempted to switch to a new format.",
+  "steps": [
+   "Open with a clear hook in the first seconds that names the problem or payoff.",
+   "Show the app working on screen right after the hook so viewers see the result.",
+   "Test any new format against your hook-and-demo baseline and compare downloads before changing your main approach."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f716125fc8a9": {
+  "why": "People who leave checkout have already shown interest, and a different offer such as a lifetime plan gives them another reason to buy. This recovered $2,700 from checkouts that would have been lost.",
+  "try_if": "Try it if your app has a paywall where many people start checkout but do not finish paying.",
+  "steps": [
+   "Track how many people open checkout and leave without paying.",
+   "Show an exit offer at the moment they leave, such as a lifetime plan.",
+   "Compare revenue from the exit offer against your usual checkout to see what it adds."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "fbe08692eba0": {
+  "why": "Prank videos spread widely because they entertain on their own, which drove 30 million views. Without a clear link to the product, viewers had little reason to download, so conversion lagged.",
+  "try_if": "Try it if you need cheap awareness for a consumer app and can accept that views may not turn into installs or paying users.",
+  "steps": [
+   "Track installs and trial starts per video, not just views, so you see which content actually converts.",
+   "Add a clear, simple hook in each video that connects the entertainment to what the app does.",
+   "Compare prank-style videos against product-led videos and put more effort into the format that brings better users."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c828dd5a11d7": {
+  "why": "Photographing every item asks users for a lot of effort before they see any value. Scanning photos they already have removes that work, so the closet is ready in about 2 minutes.",
+  "try_if": "Try it if your app needs users to enter a lot of personal content before it becomes useful.",
+  "steps": [
+   "List the setup tasks in your onboarding that ask users to create content from scratch.",
+   "Check whether the data already exists on the phone, such as in the camera roll, and could be pulled in with permission.",
+   "Process it on-device if you can, tell users nothing leaves their phone, and watch how many finish setup and how long it takes."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c78857967275": {
+  "why": "Each user shared a prompt on Instagram, so friends had a reason to open the app and reply anonymously. Every reply pulled in a new user who then posted their own prompt, which kept the loop going.",
+  "try_if": "Try it if your app produces something people want to post on a social feed and others want to respond to.",
+  "steps": [
+   "Pick one social platform where your users already post and build the share format to fit it natively.",
+   "Make each shared item invite a response that can only be given inside your app.",
+   "Track how many people who respond go on to share their own, and cut any friction between those two moments."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "81b9f4e869e3": {
+  "why": "Sending 2,000 outreach messages a day put the app in front of a huge number of creators, so more of them posted about it and each post brought in new users. Volume gave the team many chances to find the creators who worked.",
+  "try_if": "Try it if your app is visual and easy to show in a short video, so creators can demo it in seconds.",
+  "steps": [
+   "Build a list of creators in your niche and set a daily outreach target you can sustain.",
+   "Write one short message template and tweak it as you learn which replies turn into posts.",
+   "Track installs and revenue per creator, then send more outreach toward the types that perform best."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "293ab092a5ce": {
+  "why": "A cute, easy-to-watch demo gave viewers a reason to watch and share without needing the creator's following. Reach seems to have come from the content itself, not from account size.",
+  "try_if": "Try it if your app has a visual or charming moment you can show in a few seconds and your audience is still small.",
+  "steps": [
+   "Pick the single most delightful moment in your app and build the video around it.",
+   "Open with that moment right away so viewers see the payoff before they scroll.",
+   "Post it at launch and track views over the first hours to see if the format spreads."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "b37afc3590f0": {
+  "why": "Reddit posts put the app in front of people already discussing the problem, so users arrived without paid spend. The result shows reach was strong, but $50 MRR suggests few of those users paid.",
+  "try_if": "Try it if your app solves a problem people already ask about in niche communities and you have little budget for ads.",
+  "steps": [
+   "Find subreddits where your target users describe the problem you solve.",
+   "Write posts that share something useful or a real story, not a bare link to your app.",
+   "Track which posts bring installs and which of those users convert to paid, then repeat the best ones."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "9967c87ecafb": {
+  "why": "Revenue can lag far behind effort, so the $0 months were not proof the app was failing. Staying in the game long enough let the app reach $9K a month, by Arthur's own account.",
+  "try_if": "Try it if your consumer app has no revenue yet but you still see signs that people use it or that you are improving it.",
+  "steps": [
+   "Write down what would have to be true for you to quit, before you feel the urge to stop.",
+   "Track usage and retention signals each month, so you judge progress on more than revenue alone.",
+   "Set a fixed review date, then decide to continue or stop based on the signals you listed."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "7e0f540538e7": {
+  "why": "Jurre put 30 days of undivided attention on one app, Gotcha, so every hour went into improving it instead of being split across projects. Focused time compounds, which likely helped revenue and MRR grow.",
+  "try_if": "Try it if you run several side projects or a busy schedule and one app has clear growth potential but gets scattered attention.",
+  "steps": [
+   "Pick one app and commit to working only on it for a fixed block of time.",
+   "Remove other projects and commitments from the calendar before the block starts.",
+   "Track revenue and MRR at the start and end of the block to see what the focus produced."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c2e63b75e1c9": {
+  "why": "Writing each email in the creator's own language makes the message feel personal instead of mass-sent, so more creators answer. Scraping by niche hashtag also puts the pitch in front of people already making content about that topic.",
+  "try_if": "Try it if you sell to creators in several countries and cannot write fluently in each of their languages.",
+  "steps": [
+   "Scrape creators from TikTok with a tool like Apify, filtering by hashtags that match your app's niche.",
+   "Have Claude draft each email in the creator's language, then review and send it yourself.",
+   "Send from a warmed-up Gmail account and log every contact in a simple database, then track replies over the first 48 hours."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "5cbf88529b26": {
+  "why": "Comparing the app to something people already know lets them grasp it in seconds. A familiar reference removes the need to explain, so the pitch is easy to repeat and share.",
+  "try_if": "Try it if your app has a new or hard-to-explain idea that resembles a product people already know.",
+  "steps": [
+   "Pick one well-known product whose core feeling matches your app's experience.",
+   "Write a one-sentence pitch in the form '[Known thing], but for [your twist]' and use it everywhere.",
+   "Post it in your content and store copy, then track organic installs to see if the line spreads."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "26a2627acc88": {
+  "why": "The result came from a missing check, not a tweak. Adam built the game around ASO and Apple Search Ads, but ads in the language learning category were too expensive for his plan, so the main channel could not pay off.",
+  "try_if": "Try it if you plan to rely on paid ads or search keywords in a crowded category before you start building.",
+  "steps": [
+   "Look up the likely keyword costs in Apple Search Ads for your category before writing any code.",
+   "Compare those costs to what one paying user could realistically be worth to you, and drop the idea if the gap is large.",
+   "Pick a channel you can afford in that category, or a niche with cheaper keywords, then build for it."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "97ceb06a658b": {
+  "why": "Short videos of the build give people something easy to watch and share, so each post can reach beyond current followers. Showing progress also gives people a reason to keep following.",
+  "try_if": "Try it if your app has a visual product or a build story that looks good in short clips.",
+  "steps": [
+   "Record short screen captures of features as you build them.",
+   "Post a video on X on a steady schedule and note which ones get shared.",
+   "Repeat the formats that bring new followers and track your follower count over time."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "5daee3c14adf": {
+  "why": "A fake funnel let him test region, ad creative and pricing with real people before writing code. He then built the listing and onboarding around what already converted, so day 1 had fewer guesses.",
+  "try_if": "Try it if you have an app idea, a paid model, and no proof yet that people will pay or which audience to target.",
+  "steps": [
+   "Build a fake funnel with a clear promise, a price and a sign-up or purchase step before you write app code.",
+   "Run ads with a few creatives across regions and note which region, creative and price convert best.",
+   "Copy the winning message, price and region focus into your App Store listing and onboarding flow."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f5567a479704": {
+  "why": "Each failed idea taught Frederick James something and gave him another try, so persistence raised his odds of finding one that worked. Staying in the game long enough let a winner show up after 13 ideas in 3 years.",
+  "try_if": "Try it if you are an indie founder with a few failed apps and wonder whether to quit or launch the next idea.",
+  "steps": [
+   "Set a fixed number of ideas or a time window before you judge your results, so one flop does not end the effort.",
+   "Write down what each failed idea taught you about users, channels and your own build speed.",
+   "Ship the next small idea quickly, reusing what you learned instead of starting from zero."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "6ab5e1bbf89e": {
+  "why": "Tracking each step in PostHog showed where users dropped off, so each fix targeted a real weak point instead of a guess. Repeating that loop pushed completion to 85%+ even with 13 steps.",
+  "try_if": "Try it if your onboarding has several steps and you only know the overall completion rate, not where people quit.",
+  "steps": [
+   "Log an event for every onboarding step in PostHog or a similar analytics tool.",
+   "Build a funnel and find the step with the biggest drop in users.",
+   "Change that one step, ship it, and compare completion before and after, then repeat."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c9e8b1f6a298": {
+  "why": "Adrian did no marketing, yet Anim8 reached $1300 MRR, so something outside paid effort is bringing in subscribers. He doesn't say what, so the exact source is unknown.",
+  "try_if": "Try it if your app already gets paying users without promotion and you want to find out why.",
+  "steps": [
+   "Ask your newest paying users how they found your app.",
+   "Check which in-app or store surface leads to the most subscriptions.",
+   "Improve that one source before adding any new marketing channels."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "346ab32af008": {
+  "why": "Frederick James moved the rating ask into onboarding, then kept adjusting a minimal paywall until it reached 3-4% conversion. The experiment does not say which tweak mattered most, so the gain likely came from repeated small paywall changes.",
+  "try_if": "Try it if your paywall converts below where you want and you can ship small edits often.",
+  "steps": [
+   "Add a rating prompt inside onboarding and check that it fires correctly, since the original needed a patch.",
+   "Strip the paywall to its minimal form so one offer and one action are clear.",
+   "Change one paywall element at a time and track conversion after each change until it settles."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "906bbd04da6c": {
+  "why": "Removing notifications doubled retention, per Frederick James. The experiment does not say why, but a likely lever is that users who return on their own are more committed, and nobody is nudged back by prompts they may find annoying.",
+  "try_if": "Try it if your app is something people open on their own intent and your current notifications feel more like nudges than useful alerts.",
+  "steps": [
+   "Audit every notification you send and list what each one asks the user to do.",
+   "Test a cohort with notifications off against your current setup and compare retention over the same period.",
+   "Add back only the alerts that give clear value, and watch whether retention drops when each one returns."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c4ab7da05b0e": {
+  "why": "The result is $11.03 per install, which is the cost of getting one user from this video creative. The experiment does not say whether that is good or bad, so the creative's value depends on what each install is worth to the app.",
+  "try_if": "Try it if you are testing paid video ads and need a clear cost per install to compare creatives against each other.",
+  "steps": [
+   "Run your video creative with a set budget and record the cost per install it produces.",
+   "Compare that cost to what an average user earns you over time, such as subscription or ad revenue.",
+   "Test a second creative against it and keep the one with the lower cost per install at similar user quality."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f6697b05b897": {
+  "why": "If most weekly subscribers leave after about 3 weeks, they pay roughly 3x the weekly price in total. Pricing annual at that same amount lets users pay once for what a typical weekly user would spend anyway.",
+  "try_if": "Try it if your app sells both weekly and annual plans and weekly users tend to churn within a few weeks.",
+  "steps": [
+   "Check your weekly subscriber data to find how many weeks most users stay before churning.",
+   "Multiply your weekly price by that number of weeks and set the annual price near that total.",
+   "Watch revenue consistency over time to see whether the retention assumption holds for your app."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "0f0bd21b416d": {
+  "why": "Cutting running costs raised the share of each revenue dollar kept as profit. Margin went from 25% in month 1 to about 75%, so growth in MRR now leaves far more money in hand.",
+  "try_if": "Try it if your app has recurring costs, such as servers or AI usage, that grow with users and eat into subscription revenue.",
+  "steps": [
+   "List every recurring cost your app pays each month and sort them from largest to smallest.",
+   "Find the biggest cost and look for a cheaper way to deliver the same result for users.",
+   "Track profit margin each month next to MRR so you can see whether cost changes are working."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "2dc803a1745c": {
+  "why": "A tight 3-week build got a real product in front of users fast, so Arthur could learn from paying customers instead of guessing. Shipping early let sales feedback shape the app sooner.",
+  "try_if": "Try it if you have an app idea you keep polishing and have not yet put in front of paying users.",
+  "steps": [
+   "Set a hard deadline of a few weeks for a first version and cut every feature that is not core.",
+   "Release it to real users and charge from early on so you learn what they will pay for.",
+   "Track users and sales together, then build the next update around what paying users actually do."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "9da75b7d2710": {
+  "why": "A skit with the plug placed late keeps viewers watching for entertainment, which drives reach. The same placement means the product feels like an afterthought, so few viewers act on it.",
+  "try_if": "Try it if you need broad awareness for your app and can accept that views may not turn into installs.",
+  "steps": [
+   "Pick one content goal, either reach or conversion, before you write the skit.",
+   "Move the product moment earlier, or tie it to the joke, and compare installs against the late plug version.",
+   "Track installs or sign-ups per view, not views alone, to see whether the plug placement changed the outcome."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "98fa42078239": {
+  "why": "Buyers of a scanner app mostly pay for a finished product on the App Store, not for the code behind it, so sharing the code did not remove the reason to buy. Open source can also add trust and visibility.",
+  "try_if": "Try it if your app's value is the polished, ready-to-use experience and not a secret technique that a copy could easily replace.",
+  "steps": [
+   "List what users actually pay for, such as convenience, support, updates, or a finished design, and check whether the code is part of it.",
+   "Open source one app or one core part first, and keep your brand, store listing, and backend or API keys private.",
+   "Track sales and downloads before and after the release, and watch for clones, so you can see whether revenue holds."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "a5a62b743a74": {
+  "why": "Letting users try premium right after they closed the paywall showed them the value firsthand instead of asking them to imagine it. Freemium conversion rose from 0.4% to 4.5%.",
+  "try_if": "Try it if your app has a clear premium feature set that free users rarely experience before they decide to dismiss the paywall.",
+  "steps": [
+   "Pick the moment a free user closes the paywall without buying.",
+   "Offer temporary premium access at that moment, with a clear end point.",
+   "Track conversion from free to paid for users who got the trial against those who did not."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "8dfbeca489a0": {
+  "why": "Free users who already know the app see the offer again at a regular, predictable moment. Repeated exposure catches people whose interest or budget has changed since they first said no.",
+  "try_if": "Try it if your app has a large free user base that rarely sees the paywall after onboarding.",
+  "steps": [
+   "Pick one fixed trigger, such as the first app open of each week, and show the paywall to free users only.",
+   "Cap it at one view per user per week and make it easy to dismiss.",
+   "Track the share of new revenue from these views and watch reviews and support messages for complaints."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "2b3aa7b7e39d": {
+  "why": "A long, detail-rich paywall lifted Japan revenue by 20% but flopped in the US. The same page can persuade in one market and add friction in another, so the right amount of detail depends on the audience.",
+  "try_if": "Try it if your app sells in several countries and you currently show one paywall to everyone.",
+  "steps": [
+   "Pick one market and test a long, detail-rich paywall against your current shorter one.",
+   "Run the same test in a second market and compare revenue for each country separately.",
+   "Keep the long version only in markets where it wins, and keep the shorter one where it does not."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "28fd17786536": {
+  "why": "A feature puts your app in front of many store browsers who are already looking for something new to download. Arthur says one feature can bring more downloads than months of ads, and nominating costs nothing.",
+  "try_if": "Try it if your app is polished, has a clear story or recent update, and you have little budget for paid ads.",
+  "steps": [
+   "Find the App Store nomination form in your developer account and read what Apple asks for.",
+   "Write a short pitch covering what is new, who the app helps, and why it suits a feature.",
+   "Submit the nomination, then track downloads and store traffic so you can compare any change with your usual baseline."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "a92a781579d7": {
+  "why": "Lower prices seem to have attracted buyers who value the app less, so they expected more and put in less effort. A cheap plan may signal low value, which can lead to complaints, quick quits and refunds.",
+  "try_if": "Try it if you are tempted to cut prices or stack discounts to lift paid conversions on your paywall.",
+  "steps": [
+   "Track complaints, early cancellations and refund requests by price tier, not only conversion rate.",
+   "Test a discount against your full price on a small share of new users and compare how long each group stays active.",
+   "Hold the lower price back if the discounted group quits faster or asks for more refunds, and test a different value pitch instead."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c2f167825cf5": {
+  "why": "The new pricing did not convert, and it also raised the number of support tickets. That suggests buyers were confused or surprised by the price or what it covered, which adds friction before and after purchase.",
+  "try_if": "Try it if you are changing prices on a live paywall and your support inbox is already a signal you can read.",
+  "steps": [
+   "Change only the price in one test so you can tell what caused any shift in conversions or tickets.",
+   "Tag incoming support tickets by topic, such as billing or pricing questions, and compare them before and after the change.",
+   "Read the first tickets right away and revert quickly if they show confusion about what the price includes."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c5a171b422dc": {
+  "why": "The app and creatives stayed the same, so the audience was the lever. Users in the US appear to have been more willing to pay for this app than users in Germany.",
+  "try_if": "Try it if your ads get installs or traffic but little revenue, and you have only tested one country.",
+  "steps": [
+   "Pick one new country to test and keep your creatives, app and offer unchanged.",
+   "Run ads there for a short test and track revenue per install, not just install count.",
+   "Compare the result with your current country, then move budget toward the one that earns more."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "ebfb7593244a": {
+  "why": "Short-form creator videos give viewers about three seconds to grasp the app. If the core feature shows its value in that window, the video sells the app. If not, paying creators cannot make up for it.",
+  "try_if": "Try it if you plan to rely on creator or short-form video to drive installs and your core feature takes explaining.",
+  "steps": [
+   "Write down your core feature and film it as one continuous clip, then check if the value is clear in 3 seconds.",
+   "Cut setup screens, sign-ups and menus from the clip so the payoff shows right away.",
+   "If it still needs explaining, rework the feature or its first-use flow before you spend on creators."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f641a41358e1": {
+  "why": "More creators posting more often meant Cal AI showed up in far more feeds than rivals did. Speed in signing creators also locked in the best ones before competitors could reach them.",
+  "try_if": "Try it if your app is in a crowded category where short creator videos drive discovery and rivals are still hiring slowly.",
+  "steps": [
+   "Build a simple outreach and onboarding process so you can sign creators within days, not weeks.",
+   "Ask each creator to post more often than a typical sponsorship deal would require, and agree on a clear posting cadence.",
+   "Track posting volume against competitors and watch whether your share of attention in your category grows, since the result here was stated by Jake and not given as a figure."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "63bf9c2a2e5b": {
+  "why": "Users judge an app in seconds, and photos that look AI-made signal low effort, so they leave. Replacing them with photos that look real and consistent builds trust early.",
+  "try_if": "Try it if your app's value depends on visual content like outfits, recipes, or products, and users decide quickly whether it feels trustworthy.",
+  "steps": [
+   "Audit every image in the app and flag the ones that look AI-generated or inconsistent.",
+   "Redo the flagged images in one pass with a single repeatable process so the whole set looks consistent.",
+   "Track early session exits and day-one retention before and after the swap, since the result was not shared."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "3975249a27d7": {
+  "why": "A narrow audience lets you make clear choices about features, messaging and design, so the app feels made for them. Broad apps tend to feel generic and are harder to explain or stand out.",
+  "try_if": "Try it if your app has vague positioning and you struggle to say in one sentence who it is for.",
+  "steps": [
+   "Write down one specific group of people who would most want your app and the problem they share.",
+   "Cut or hide features and copy that do not serve that group, and rewrite your store listing for them.",
+   "Watch whether installs, trial starts and retention from that group improve compared with your earlier broad audience."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "a4160727529a": {
+  "why": "Automating slideshows lets a founder post to TikTok and Instagram often without making each post by hand. More posts reach more people at little ongoing effort, which is the likely lever behind the passive income.",
+  "try_if": "Try it if your app has a visual story that works as swipeable images and you cannot afford to film new videos regularly.",
+  "steps": [
+   "Pick one repeatable slideshow format that shows your app's value in a few images.",
+   "Set up a tool or template that builds and schedules those slides on TikTok and Instagram.",
+   "Track installs or revenue tied to the posts, since the amount was not shared, and cut formats that bring nothing."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "ed27cc95b317": {
+  "why": "Putting profit aside early frees you to spend time on the product and on reaching more people. A better product and a bigger user base give you more to build on later. No result was shared, so the effect is unproven here.",
+  "try_if": "Try it if you have enough runway to go a year without profit and your app gets better as more people use it.",
+  "steps": [
+   "Set a year 1 goal around users reached and product quality instead of revenue.",
+   "Pick one or two quality signals to watch, such as retention or user feedback, and review them on a regular schedule.",
+   "Decide in advance when you will start testing monetization, so the no-profit phase has a clear end."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "63d10f09f75d": {
+  "why": "People searching for 'best apps for X' are already looking to install something. A comparison article puts your app in front of them at that moment, and keyword targeting helps the page show up in search.",
+  "try_if": "Try it if your app competes in a category where people search for alternatives or 'best of' lists before they download.",
+  "steps": [
+   "List the search phrases your users would type when looking for an app like yours, and add them to your website pages.",
+   "Write a 'Top 5 apps for...' article that compares your app with competitors in a fair, useful way.",
+   "Track website visits from search and the installs that follow, since the result was not shared, and compare them after a few weeks."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "b13a6604e3bd": {
+  "why": "Good onboarding gets people in the door, but the first session is where they decide if the app is worth keeping. Nadia's view is that the first session shapes whether people buy, renew or churn.",
+  "try_if": "Try it if your onboarding completion looks healthy but users still drop off soon after they finish it.",
+  "steps": [
+   "Map what users do right after onboarding ends, from the first screen to the moment they close the app.",
+   "Find the point in that first session where most users stop or leave, and fix that moment first.",
+   "Compare day one return and first purchase rates for users before and after your first session changes, since no result was shared here."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "9af297300b21": {
+  "why": "Delaying sign-up lets people get value before any friction, and extra questions make the app feel tailored to them. That can raise commitment before the paywall. The result was not shared, so treat this as a hypothesis.",
+  "try_if": "Try it if your app is in a category like fitness, where people expect a personalized plan and your onboarding asks for sign-up on the first screen.",
+  "steps": [
+   "Move sign-up after the first questions, so people answer before they create an account.",
+   "Add a few questions about goals and habits, and use the answers to personalize what comes next.",
+   "Compare onboarding completion, sign-up rate, and subscription screen conversion against your current flow, and check where people drop off."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c5564d762d60": {
+  "why": "In a crowded category, features are easy to copy, but a clear point of view is not. People pick the app whose opinion on how the job should be done matches their own.",
+  "try_if": "Try it if you are building in a crowded category like tracking or productivity, where many apps already do the basic job.",
+  "steps": [
+   "Write down one strong opinion about how your app category should work, especially one other apps ignore.",
+   "Cut or change features that go against that opinion, even if competitors offer them.",
+   "Say the opinion plainly in your App Store copy and onboarding, then watch whether people who share it stay and pay."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "78fa2d639d1b": {
+  "why": "Steady outside visits seem to signal to the App Store that people want the app, which lifts its ranking. Short bursts did not appear to work, so the signal likely needs to stay consistent over time.",
+  "try_if": "Try it if your app has a clear web audience, such as searchable topics or a niche community, that you can reach every week.",
+  "steps": [
+   "Pick one or two outside sources, such as SEO pages or referral links, that you can keep feeding each week.",
+   "Link those sources straight to your App Store page so visits turn into views and installs.",
+   "Track your ranking over several weeks instead of days, and keep the traffic going before judging the effect."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "9542b83745ba": {
+  "why": "Changing screenshots by gut feeling gives no clean read on what worked, since other factors shift at the same time. A/B tests show different versions to different visitors at once, so the difference comes from the screenshots.",
+  "try_if": "Try it if you run an iOS app and keep swapping screenshots without knowing whether conversion actually improved.",
+  "steps": [
+   "Open Product Page Optimization in App Store Connect and set up a test with your current screenshots as the control.",
+   "Create one alternative that changes a single idea, such as the first screenshot's message, so you know what caused any difference.",
+   "Let the test run until Apple shows a clear result, then apply the winner and plan the next test."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "dfe0917a9bfb": {
+  "why": "One shared metric made every creator deal comparable, so spend followed what earned revenue. Deals that could not be tracked had no proof of return, so they were cut.",
+  "try_if": "Try it if you pay several creators for content and cannot tell which deals actually bring in revenue.",
+  "steps": [
+   "Pick one metric for all creator deals, such as revenue per 1,000 views, and write down how you will calculate it.",
+   "Set up tracking before signing, such as unique links or codes, so each deal can be tied to revenue.",
+   "Review each deal on that number at renewal and drop the ones you cannot measure."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "d25395a8f9ab": {
+  "why": "Signing the first creators yourself shows you which pitch, offer and creator type actually work. A hired lead without that knowledge has to guess, and you pay for the guessing.",
+  "try_if": "Try it if you are a solo founder of a creator-driven app and have not yet reached the $50k/mo mark Jake mentions.",
+  "steps": [
+   "Write a short list of creators who fit your app and contact the first 50 yourself.",
+   "Log each pitch, reply and signup so you can see which message and creator type convert.",
+   "Turn those notes into a written playbook before you hand any of this work to a hire."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "16779370e1ce": {
+  "why": "Splitting time across several apps leaves each one with too little attention to learn what works. Putting all effort into one app gives you enough data and iteration to see whether it can grow.",
+  "try_if": "Try it if you are a solo founder with several half-finished apps and none of them has clear traction.",
+  "steps": [
+   "Pick the one app with the most early signs of interest, such as organic installs or user feedback.",
+   "Pause work on the other apps and set a clear 3 month window to push the chosen one.",
+   "Track one core metric weekly, like retention or installs, and decide at the end whether to continue or switch."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "4a9d209c376d": {
+  "why": "People buy the result they want, not the technology behind it. Pointing the message at looking good in summer speaks to the reason users downloaded the app.",
+  "try_if": "Try it if your app's pitch leans on a feature or technology, like AI, while users really want a visible personal outcome.",
+  "steps": [
+   "List the features you highlight today and write the personal result each one leads to for the user.",
+   "Rewrite your store listing, onboarding, and ad copy so the desired outcome comes first and the technology comes second.",
+   "Compare the new messaging against the old and watch whether installs, trial starts, or onboarding completion shift, since no numbers were shared here."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "aafd5d52caf3": {
+  "why": "Reddit communities and spam filters treat a brand-new account that posts a link as a likely promoter. Building a short history first makes the account look like a normal member, so its posts are less likely to be removed.",
+  "try_if": "Try it if you promote your app on Reddit and your posts or accounts keep getting removed or banned.",
+  "steps": [
+   "Create or reuse an account and spend 2 weeks commenting helpfully in relevant subreddits before sharing anything.",
+   "Build up 20-30 karma from genuine replies, not links to your app.",
+   "Post your first link only after that, and watch whether it stays up or gets removed compared with your earlier fresh-account posts."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "3c3e3fcd401f": {
+  "why": "A creator's best video is often a one-off spike, while median views show what they can usually deliver. Niche share shows whether their audience is likely to care about your app.",
+  "try_if": "Try it if you pay UGC creators for app ads and often get picked by their top clips.",
+  "steps": [
+   "Open the creator's feed and note the view count on their last several videos, then find the middle value.",
+   "Scroll the same feed and count how many videos are in your app's niche versus unrelated topics.",
+   "Compare creators on these two checks before paying, and watch whether the ones who score well bring better ad results."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "9771481c4413": {
+  "why": "A store page in a user's own language is easier to read and trust, so more people who find the app may install it. The CLI and Claude make the work cheap enough to cover many markets at once.",
+  "try_if": "Try it if your app already gets store views from countries where your page is only in English and you have no budget for translators.",
+  "steps": [
+   "Export your current store text, including title, subtitle, description and keywords, from App Store Connect.",
+   "Ask Claude to translate each field per locale, then upload the results with the App Store Connect CLI.",
+   "Compare installs and page conversion by country before and after, and have a native speaker check your top few languages."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "6b69af6aa628": {
+  "why": "A format that already went viral has proven it holds attention, so you skip guessing what content works. Copying it on one page keeps the effort small and lets you see if your app's topic fits it.",
+  "try_if": "Try it if your app has a clear topic that people already make short videos about and you have no content channel yet.",
+  "steps": [
+   "Pick one Instagram or TikTok page and search for viral formats close to your app's topic.",
+   "Copy one format closely using your own app's angle, without UGC or AI, and post on a steady schedule.",
+   "Watch views, follows and app page visits per post, then keep the formats that bring people to your app and drop the rest."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "aafce0c18c0d": {
+  "why": "Views measure attention, not buying intent. The experiment does not say why nobody bought, so the gap could be audience fit, the offer, or a weak path from video to purchase.",
+  "try_if": "Try it if you are paying influencers to promote a new app and judging success by views alone.",
+  "steps": [
+   "Pick influencers whose audience already has the problem your app solves, not just a large following.",
+   "Give each influencer a trackable link or code so you can see installs and sales per creator.",
+   "Test with one or two small posts first and watch purchases, not views, before spending more."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "edcad6e81dc1": {
+  "why": "Adam's utility apps depended on App Store search alone for new users. He says that channel is not as viable anymore, so a single source of installs became a weak spot.",
+  "try_if": "Try it if your utility app gets nearly all its installs from App Store search and you have no second channel.",
+  "steps": [
+   "Check what share of your installs comes from App Store search versus other sources.",
+   "Pick one non-ASO channel, such as short video, communities, or referrals, and test it for a few weeks.",
+   "Watch whether your search installs hold steady and whether the new channel brings users at a cost you accept."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "aa2d86f731d5": {
+  "why": "Because every app reuses the same accounts and users, each new app starts with an audience instead of from zero. That lowers the cost of each launch and spreads risk across ten bets instead of one.",
+  "try_if": "Try it if you can build small apps quickly and your apps serve the same kind of user, so one sign-up can carry across them.",
+  "steps": [
+   "Pick one shared account system and user base that every new app can plug into.",
+   "Set a modest revenue target per app, like Alex's $10K MRR, instead of chasing one big outcome.",
+   "Offer each new app to your existing users first, and watch how many of them adopt it before spending on new acquisition."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "506f8b434f03": {
+  "why": "Organic posts cost no ad spend, so each new user keeps more of the revenue they bring in. Alex says this keeps profit higher than paid ads.",
+  "try_if": "Try it if your app has a small budget and a story or use case that people will share or search for.",
+  "steps": [
+   "Pick one platform where your users already talk about your topic and post there on a steady schedule.",
+   "Track installs and revenue from each post type so you can see which content brings paying users.",
+   "Repeat the post formats that bring paying users and compare profit against any paid test before you spend on ads."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "e8977dc0339d": {
+  "why": "Many makers set prices low because they are afraid to ask, not because users refuse to pay. A yearly plan near $30 to $40 plus a weekly plan near $10 to $15 gives two clear options at prices that reflect real value.",
+  "try_if": "Try it if your paywall is priced low out of doubt and you have not tested a higher yearly price.",
+  "steps": [
+   "Set a yearly plan inside the $30 to $40 range and a weekly plan inside the $10 to $15 range.",
+   "Show only those two plans so the choice stays simple.",
+   "Watch paid conversion and revenue per user, since the result was not shared, and compare against your old prices."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "e15bb78a2008": {
+  "why": "Replying to unhappy reviewers shows the user, and anyone reading, that someone is listening. That can turn a bad rating into a short-term problem. Adrian's result is his own view, and no numbers were shared.",
+  "try_if": "Try it if your app has a few low ratings that mention fixable problems and you can reply to reviews yourself.",
+  "steps": [
+   "Read every low rating and sort the complaints by type, such as bugs, missing features or confusion.",
+   "Reply to each one with a short, polite answer that names the problem and says what you will do.",
+   "Watch whether those users update their rating, and track your average rating over the following weeks."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "a04f40b14cd4": {
+  "why": "The idea came from a ChatGPT revenue projection, not from talking to tradespeople who would pay. A projection can look solid on paper without showing whether anyone has the problem or will pay to fix it.",
+  "try_if": "Try it if you are about to build an app because an AI model or a spreadsheet says the market is big.",
+  "steps": [
+   "Talk to several people in your target trade or niche before writing any code, and ask how they handle the problem today.",
+   "Ask for a commitment first, such as a pre-order, a waitlist signup, or a paid pilot, and treat it as proof of demand.",
+   "Treat any AI revenue projection as a guess to test, and write down which assumption you will check first."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "ea23831336c5": {
+  "why": "The result does not say why the designer's set lost, so any reason is a guess. Polish alone did not lift conversion, which suggests the original screenshots may have explained the app or matched what visitors wanted more clearly.",
+  "try_if": "Try it if you are thinking of paying a designer to redo your store screenshots and your current set already converts acceptably.",
+  "steps": [
+   "Run the designer's set against your current one in a store listing test before replacing anything.",
+   "Compare which message each screenshot leads with, not only how it looks, and note the differences.",
+   "Keep the winning set and change one element at a time, such as the first screenshot, to find what drives the gap."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f3ac7ac77073": {
+  "why": "Talking to real users and watching what they post shows you what people actually want and say. Models, reports and early funding rest on guesses, so they can send you far in the wrong direction before any user has told you so.",
+  "try_if": "Try it if you are an early B2C founder with few or no paying users and you are tempted to plan, hire or raise before you have heard from customers.",
+  "steps": [
+   "Talk to a handful of real users each week and write down the exact words they use about the problem.",
+   "Scroll TikTok in your category and note what people complain about, ask for or share.",
+   "Hold off on long financial models, agencies and fundraising until someone has paid you, and watch whether user conversations change what you build."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "36383b977dca": {
+  "why": "Selfdrive appears to have given Jurre a guided way to work on his App Store listing and begin paid search. The result is described in his words only, with no numbers shared.",
+  "try_if": "Try it if you run a small app like Gotcha and have not yet tuned your App Store listing or started Apple Search Ads.",
+  "steps": [
+   "Review your current App Store listing and note which keywords and screenshots you have never tested.",
+   "Start a small Apple Search Ads campaign to see which search terms bring in installs.",
+   "Watch which search terms convert, then feed them back into your listing text and keywords."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "9bc4c369c4da": {
+  "why": "Submitting about 50 cloned apps in a week looks like bulk spam to an app store, so the account drew a termination notice. The store seems to treat volume of near-identical apps as a risk to the account, not as testing.",
+  "try_if": "Try it if you want to test many app ideas, but only by shipping a few distinct apps instead of clones.",
+  "steps": [
+   "Test one idea in one app and change the listing or onboarding before building a second app.",
+   "Make each app solve a different problem with its own design, content and purpose.",
+   "Read the store's spam and duplicate app rules before submitting, and watch for review warnings that signal account risk."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "b500c85a2d52": {
+  "why": "Ranking-style videos did not catch on with organic viewers, but they worked when paid distribution put them in front of a targeted audience. Paid delivery likely mattered more than the format alone.",
+  "try_if": "Try it if you have a video format that flops organically and you can afford a small paid test to check it.",
+  "steps": [
+   "Pick one ranking-style video and post it organically to set a baseline.",
+   "Run the same video as a paid ad with a small budget and a clear target audience.",
+   "Compare the organic and paid results side by side before you decide to drop or scale the format."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "ebd6f1b555df": {
+  "why": "A calorie tracker gives people a reason to open the app every day, not just once. Daily use builds a habit, and habits are what keep people from leaving.",
+  "try_if": "Try it if your app has a core outcome people work on every day, like fitness, health, or habit building.",
+  "steps": [
+   "Pick one small daily action that ties directly to your app's main goal.",
+   "Place that action on the home screen so it takes seconds to complete.",
+   "Watch how many users do it each day and compare their retention with users who skip it."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "da40d5478144": {
+  "why": "Polished visuals did not bring in paying users, so CPA stayed very high and revenue stayed at zero. Looking good did not make people want to install or pay.",
+  "try_if": "Try it if your team assumes premium-looking ad creative will lift results without testing rougher styles against it.",
+  "steps": [
+   "Run your polished ad next to a simpler, more native-looking version with the same offer.",
+   "Track cost per paying user and revenue for each ad, not just installs or clicks.",
+   "Cut any creative that spends budget without bringing in revenue, then test a new angle."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "7e4caddcdd96": {
+  "why": "Remote paywall flags and abandon offers can change what Apple reviewers see, which puts app approval at risk. Adam's view is that the possible gain does not justify that risk.",
+  "try_if": "Try it if your app has already had review friction, or if your paywall logic depends on remote flags that change what users see.",
+  "steps": [
+   "List every remote flag and abandon offer that changes what the paywall shows.",
+   "Remove or lock the ones that could show reviewers something different from real users.",
+   "Watch review outcomes and paywall conversion after the change, since no result numbers were shared."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "ed9515a0b354": {
+  "why": "Apple appears to be rejecting new apps as spam, so shipping many small apps fast risks wasted work. Fewer, more considered releases put the effort into apps worth approving.",
+  "try_if": "Try it if you ship many small apps quickly and have started seeing spam rejections from Apple.",
+  "steps": [
+   "Pause your fixed release schedule and list the apps you plan to build next.",
+   "Ask for each idea whether it is different enough from your other apps to be worth building.",
+   "Watch your rejection rate and review feedback as you slow down, and compare it to your earlier pace."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "109f7850d2ef": {
+  "why": "Spreading spend across many influencers means no single creator carries the result. More creators also means more content styles tested at once, so the ones that bring cheap downloads can be found and repeated.",
+  "try_if": "Try it if your app relies on creator videos for installs and one or two creators currently drive most of your downloads.",
+  "steps": [
+   "Start with a small group of creators and track cost per download for each one.",
+   "Add more creators in batches, keeping the brief and tracking method the same.",
+   "Review results often, then put more budget behind creators and formats with the lowest cost per download."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "009f1e9b67ec": {
+  "why": "Paid channels and agency content cost money before the app's first session was ready to keep people. Organic content, micro influencers and a better onboarding fixed the product side first, so the traffic that arrived had a reason to stay.",
+  "try_if": "Try it if you are a small indie app with a limited budget and you are thinking about paying for UGC or ads before onboarding is solid.",
+  "steps": [
+   "Review your onboarding and first session before you spend anything on paid traffic.",
+   "Post organic content regularly and note which posts bring real installs.",
+   "Reach out to a few micro influencers and compare what they bring in against what you would have paid for ads."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "d2475dc2f1b2": {
+  "why": "Viral traffic brought a surge of new users, but the app had no hooks to keep them. Reach raised installs, while weak retention meant most of them left quickly.",
+  "try_if": "Try it if you expect a traffic spike from press, social posts, or a creator mention and your first-week experience is still thin.",
+  "steps": [
+   "Check your early retention on a small group of new users before pushing any big acquisition or promotion.",
+   "Fix the first session and the first week, such as onboarding and a clear reason to return, before a spike arrives.",
+   "Watch day-one and week-one return rates during any spike, and compare them with your normal traffic to see if the new users stick."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "7645ae1f4bd6": {
+  "why": "Features that an AI tool can produce in one prompt are easy for anyone to copy. A hard technical problem that takes real effort to solve makes your app harder to clone.",
+  "try_if": "Try it if you build with AI tools and worry that a competitor could rebuild your app's main feature in a weekend.",
+  "steps": [
+   "List your app's features and mark which ones you got working in one prompt or with little effort.",
+   "Pick one core feature that solves a real user problem and invest time in the harder, less obvious version of it.",
+   "Treat the next technical roadblock as a signal to keep going, and watch whether similar apps manage to copy what you solved."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "90cf63c90bed": {
+  "why": "Jurre added a game layer with an optional zoo park to Gotcha in version 2.0, aiming to give people a reason to come back beyond the core use. The result was not shared, so the effect on retention is unknown.",
+  "try_if": "Try it if your app has a useful core loop that people complete once and then forget to return to.",
+  "steps": [
+   "Pick one habit you want users to repeat and describe the reward loop around it.",
+   "Add the game layer as optional, so users who prefer the plain app are not forced into it.",
+   "Compare return rates for users who engage with the game layer against those who skip it, and watch whether they keep coming back over the following weeks."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "495c376a536a": {
+  "why": "Passive screens ask nothing of the user, so it is easy to drift away. A questionnaire or interactive demo gets them to act, and that shift from consuming to participating can build early commitment.",
+  "try_if": "Try it if your onboarding is mostly swipe-through screens or videos and new users leave before they take a first action.",
+  "steps": [
+   "Audit your onboarding and mark every screen where the user only watches or reads.",
+   "Replace one of those screens with a short questionnaire or a hands-on demo of your core feature.",
+   "Compare completion of onboarding and first key action against your current flow, since no result was shared for this change."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "0fb7136f33f9": {
+  "why": "Formats that work in other apps have already been tested by many users, so borrowing them can cut down on friction you would otherwise find by trial and error. The result was not shared, so it is unclear whether the mix worked for his app.",
+  "try_if": "Try it if you are building or rebuilding onboarding and have no data yet on which flow suits your users.",
+  "steps": [
+   "Pick three to five apps in your category with onboarding you believe is working, and screenshot each step.",
+   "List the shared patterns, such as screen order, questions asked, and where the paywall or signup appears, then combine them into one flow.",
+   "Track completion at each onboarding step and the conversion rate to your key action, then compare against your old flow before keeping the change."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "0136ef27e21a": {
+  "why": "The person who uses the app is not the person who pays. Parents see a kids piano game as an investment in their child, so they accept the paywall. Teens and young adults do not.",
+  "try_if": "Try it if your app serves kids or learners who do not control the budget, and a parent can buy for them.",
+  "steps": [
+   "Identify who pays and who uses your app, then write a pitch aimed at the payer.",
+   "Frame the paywall around the benefit a parent wants for their child, such as learning through play.",
+   "Compare conversion by audience, such as parents versus teens or adults, to see where paying interest drops off."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "17f03716d5fc": {
+  "why": "A small fixed test budget caps the loss on weak creatives while letting real performers show themselves. Comparing CPA to LTV ties scaling to whether a user pays back, not to clicks or installs.",
+  "try_if": "Try it if you run many TikTok creatives at once and already have a rough LTV estimate for your paying users.",
+  "steps": [
+   "Set a fixed test budget per creative, such as the $50 Frederick used, and give every new creative the same amount.",
+   "After the budget is spent, compare each creative's CPA to your estimated LTV.",
+   "Scale only creatives where CPA is below LTV, and stop or rework the rest. Watch whether your LTV estimate holds as spend grows."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "02119b43ccea": {
+  "why": "Targeting profit on the first transaction means each ad dollar pays for itself early, so he is not waiting on later purchases to break even. That likely made spending safer to repeat and scale.",
+  "try_if": "Try it if you run paid ads on an app with a purchase or subscription and cash flow is tight.",
+  "steps": [
+   "Calculate what you earn from a first transaction after fees and costs.",
+   "Set your ad cost target per customer at or below that first-transaction profit.",
+   "Compare results against your old payback-based approach and watch whether spend stays profitable."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "bed2f79bf011": {
+  "why": "The result was not shared, so the effect is unknown. The order suggests the screenshots and reviews carry the most weight in convincing a visitor to download, ahead of the name, subtitle and icon.",
+  "try_if": "Try it if your store page gets views but few installs and you are unsure which element to fix first.",
+  "steps": [
+   "Rewrite your screenshots first so each one shows a clear benefit of the app.",
+   "Check your reviews next and reply to complaints or ask happy users to rate the app.",
+   "Revise the name and subtitle, then the icon, and watch your page-to-install conversion after each change."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c655770b27cf": {
+  "why": "Marketing effort builds on itself when it goes into one app: audience, learnings and reputation stack up over time. Splitting time across several apps spreads that effort thin, so each one compounds less.",
+  "try_if": "Try it if you are choosing between several app ideas and your main goal is income rather than enjoyment.",
+  "steps": [
+   "Write down your real goal: financial return or enjoyment of building.",
+   "Pick the one app with the best early signs and put your marketing time into it.",
+   "Review after a long stretch of steady focus, and only add another app if the goal is fun."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "998c8884c83a": {
+  "why": "With few users, churn numbers swing a lot and say little. Fixing the top of the funnel first brings in more users, which makes later retention data easier to read.",
+  "try_if": "Try it if your B2C app is early, has a small user base, and churn figures jump around from week to week.",
+  "steps": [
+   "Pick one top of funnel metric, such as store page views to installs, and make it your main focus.",
+   "Test changes to your store listing, ads, or onboarding entry point to bring in more new users.",
+   "Watch whether churn becomes steadier as your user count grows, then return to retention work."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f69e965a07d1": {
+  "why": "A monthly plan at 14.99 sits between 7.99 weekly and 49.99 yearly, so it gives users a middle option to compare against. That can make the yearly plan look like better value and the weekly plan look more expensive over time.",
+  "try_if": "Try it if your hard paywall only offers weekly and yearly plans and you want to test a middle option.",
+  "steps": [
+   "Keep your current weekly and yearly prices as they are, and add one monthly plan between them.",
+   "Set up the new plan as a separate offering in RevenueCat and show all three on the hard paywall.",
+   "Compare paywall conversion before and after, and watch which plan people pick most."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "2c028178a4c0": {
+  "why": "Adding a weekly plan gave users a cheaper way to commit, so some who would have paid for the full year chose the small option. Proceeds per user fell as a result.",
+  "try_if": "Try it if your annual-only paywall already converts decently and you are tempted to add a cheaper short plan.",
+  "steps": [
+   "Record proceeds per user and annual share of buyers on your current paywall before changing anything.",
+   "Add the short plan to a portion of new users and keep the rest on annual only.",
+   "Compare proceeds per user between both groups, not just conversion rate, and drop the short plan if the number falls."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "babac981f22a": {
+  "why": "Competitor reviews show real user pain in the users' own words, so the app can target a need people already feel. Strong design makes the app feel trustworthy and easy, which helps people stick around.",
+  "try_if": "Try it if you are building in a crowded category where competitors already have reviews and users complain about the same problems.",
+  "steps": [
+   "Read recent reviews of your top competitors and list the pain points that come up again and again.",
+   "Pick the one pain point tied to a deep human need and build your core promise around it.",
+   "Polish the look, feel and UI of the first screens, then watch whether new users complete the core action and return."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "4d067a1480df": {
+  "why": "Growing first hid a weak spot: many people who paid were not staying. Once the user count passed 100, the retention gap became visible and worth fixing before pushing for more growth.",
+  "try_if": "Try it if your app is gaining paying users steadily but you have not yet looked at how many of them stick around.",
+  "steps": [
+   "Check how many paying users from each signup month are still active or subscribed today.",
+   "List the points where users drop off, such as after the first week or at renewal.",
+   "Fix the biggest drop-off first, then recheck retention before spending more on acquiring users."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "b3191410b0e4": {
+  "why": "Checking keyword demand before building and releasing free lets the market show interest cheaply. A small core feature keeps build cost low, so an app that gets no traction costs little to drop.",
+  "try_if": "Try it if you are a solo founder with several app ideas and limited time to build each one.",
+  "steps": [
+   "Research the keywords people search for your idea before writing any code.",
+   "Cut the app down to one core feature and release it free.",
+   "Watch installs and search traffic for a set period, then drop the app if nothing moves."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "e23cbafe6432": {
+  "why": "Most people decide from the first few screenshots without reading much. A big benefit title tells them what they get in a glance, and three screenshots in sequence carry one story instead of listing features.",
+  "try_if": "Try it if your store page lists features in screenshots and visitors have to work out the benefit themselves.",
+  "steps": [
+   "Write the single biggest benefit for each of your first three screenshots as a short, large title.",
+   "Add a small subtitle under each title that gives one supporting detail, and keep the three in a story order.",
+   "Watch your store page conversion rate before and after the change, since the result was not shared here."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "a8648dbf24b8": {
+  "why": "Different users value different plans, so a single paywall leaves money on the table. Showing each person the plan they are most likely to take can lift revenue without changing the product.",
+  "try_if": "Try it if your app has several plans and a large, varied user base where one paywall fits some people poorly.",
+  "steps": [
+   "Group users by signals you already have, such as country, device, or how they found the app.",
+   "Test a different lead plan for each group against a single default paywall.",
+   "Track revenue per user for each group and keep the plan that earns most for that group."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "58014fb39742": {
+  "why": "A higher yearly price raises the revenue earned from each subscriber. That gives more room to spend on paid acquisition and still make the numbers work.",
+  "try_if": "Try it if your paid acquisition costs are too high for your current yearly price to pay back.",
+  "steps": [
+   "Work out what you can afford to pay for a new subscriber, based on what one yearly plan brings in.",
+   "Test a much higher yearly price against your current one, and watch conversion and revenue per visitor.",
+   "If revenue per visitor holds up, raise your ad bids and check whether paid channels now pay back."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c29ec000653e": {
+  "why": "One Flutter codebase kept early work simple, but widgets and iCloud sync are platform features that Flutter alone does not cover well, so the team ended up with three codebases. Users asking for native features pushed the architecture, not the original plan.",
+  "try_if": "Try it if you are an indie founder picking a first stack and expect users to ask for native features like widgets or sync.",
+  "steps": [
+   "List the native features your category's users are likely to request, such as widgets or cloud sync.",
+   "Start with one shared codebase to ship fast, and keep business logic separate from the interface.",
+   "Watch user requests, and split into platform code only when a native feature clearly justifies the added upkeep."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "747a39d164c0": {
+  "why": "Paying for a famous face raised cost but did not give people a stronger reason to download or subscribe. Reach is not the same as demand, so spend rose while results lagged.",
+  "try_if": "Try it if you are weighing a celebrity campaign and can test it small before committing a large budget.",
+  "steps": [
+   "Set a spending cap for the celebrity test and agree in advance what result would justify more.",
+   "Run a cheaper content campaign alongside it and compare cost per paying subscriber for both.",
+   "Check whether the celebrity message explains what your app does and why someone should try it."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "72f3e78eb87b": {
+  "why": "Paid ads brought in installs and subscribers, but revenue of $889 did not clear the €897 spend, and that is before any store fees or other costs. The channel is not paying for itself yet.",
+  "try_if": "Try it if you want to test whether paid installs can pay back their cost before putting more budget behind them.",
+  "steps": [
+   "Set a small weekly ad budget and record spend, installs, new subs and revenue for that week.",
+   "Compare revenue to spend, then subtract store fees and other costs to see real profit rather than revenue alone.",
+   "Hold or cut spend until you improve what happens after install, such as onboarding or paywall, then retest with the same budget."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "294c20de3ecb": {
+  "why": "Screenshots are the first thing many people see on a store page, so clearer, more polished visuals can make more visitors install. The experiment doesn't share a before-and-after, so the screenshots are likely one factor among several.",
+  "try_if": "Try it if your App Store screenshots are plain raw captures and you have no design help or budget.",
+  "steps": [
+   "Pick the one benefit you want each screenshot to show, and write it as a short headline.",
+   "Generate screenshot designs with an image tool like GPT-Image-2, then check that the text and your real app screens look right.",
+   "Swap them in and compare page views to installs before and after, so you can see if the change helped."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f41b0f54dfad": {
+  "why": "Someone asking to cancel or get a refund has just decided to leave, so their reason points straight at what drives churn. No result was shared, so watch whether churn drops after you act on those reasons.",
+  "try_if": "Try it if you get refund or cancel requests but don't yet know why those users leave.",
+  "steps": [
+   "Reply to every refund or cancel request and ask what made them leave.",
+   "Log each reason in a simple list and group the ones that repeat.",
+   "Fix the most common reason, then compare churn for users who joined before and after the fix."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "22ee05ff06f9": {
+  "why": "Scaling prices by each country's spending power aims to match the price to what local users can pay. The result was not shared, so the effect is unproven.",
+  "try_if": "Try it if your app has downloads from many countries and you currently charge one flat US price everywhere.",
+  "steps": [
+   "Set a US base ladder of weekly, monthly and yearly prices, like 6.99, 14.99 and 49.99.",
+   "Scale each country's prices by its spending power, and consider a lower yearly exit offer such as 29.99 for users who leave the paywall.",
+   "Watch trial starts, paid conversion and revenue per user by country for a few weeks, then adjust the markets that lag."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ }
+}
