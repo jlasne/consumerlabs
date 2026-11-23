@@ -27,7 +27,7 @@ mark { background:${marker} center / 100% 100% no-repeat; color:#111; padding:.0
 .n { font-family:"Geist Mono",monospace; font-size:22px; color:#8b8b87; background:#f7f7f5; padding-left:10px; }
 </style></head><body>
 <div class="lab">the database of what works in mobile apps</div>
-<h1>What works in mobile apps.<br><mark>Tested by the builders.</mark></h1>
+<h1>What works in consumer apps.<br><mark>Tested by the builders.</mark></h1>
 <div class="note" style="display:none">every result links to its post<svg viewBox="0 0 64 46"><path d="M59 3 C 58 19, 45 32, 9 35"/><path d="M9 35 l 12 -9"/><path d="M9 35 l 13 6"/></svg></div>
 <div class="foot"><span class="brand">${svg}<span class="hw">consumerlabs<b>.</b>app</span></span><span class="n">every result links to its post</span></div>
 </body></html>`;
