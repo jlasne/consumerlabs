@@ -152,14 +152,25 @@
       history.replaceState(null, '', location.pathname + (qs ? `?${qs}` : ''));
     };
 
+    // The builder strip above the filters sets the same builder filter.
+    const who = $$('[data-who] .wchip[data-builder]');
+    const markWho = () => who.forEach((w) => w.classList.toggle('on', w.dataset.builder === builder.value));
+    who.forEach((w) => w.addEventListener('click', () => {
+      builder.value = builder.value === w.dataset.builder ? '' : w.dataset.builder;
+      apply();
+      markWho();
+    }));
+    markWho();
+
     q.addEventListener('input', apply);
-    builder.addEventListener('change', apply);
+    builder.addEventListener('change', () => { apply(); markWho(); });
     sort.addEventListener('change', apply);
     num.addEventListener('change', apply);
     topicSel.addEventListener('change', apply);
     clears.forEach((c) => c.addEventListener('click', () => {
       q.value = ''; topicSel.value = ''; builder.value = ''; num.checked = false; sort.value = 'top';
       apply();
+      markWho();
     }));
     apply();
   }
