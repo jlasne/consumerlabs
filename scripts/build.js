@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadDb, SITE } from '../lib/data.js';
-import { homePage, experimentsPage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, mapPage, xpPath } from '../lib/render.js';
+import { homePage, experimentsPage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, mapPage, toolsPage, xpPath } from '../lib/render.js';
 import { mapData } from '../lib/map.js';
 import { loadKnowledge } from '../lib/knowledge.js';
 
@@ -62,6 +62,7 @@ for (const b of db.builders) {
     writeFileSync(join(OUT, `${lower}.html`), `<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${SITE.url}${to}"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace(${JSON.stringify(to)}+location.search+location.hash)</script><a href="${to}">${b.name}</a>\n`);
   }
 }
+write('/tools', toolsPage(db, assets));
 write('/ai', agentsPage(db, assets));
 write('/404', notFoundPage(db, assets), { sitemap: false });
 // Hidden: no link, no sitemap, noindex.
