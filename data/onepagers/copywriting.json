@@ -1,0 +1,95 @@
+{
+  "slug": "copywriting-rules",
+  "category": "copywriting",
+  "order": 1,
+  "kicker": "My copywriting rules",
+  "from": "jeremylasne.com/copywriting",
+  "title": "For anything you write, <em>use these 17 rules.</em>",
+  "one": "Jeremy's 17 copywriting rules on 1 page: 12 for every sentence, 5 for every story, and 158 phrases to cut.",
+  "lede": "Emails, posts, landing pages, app screens. I run every line I write through these rules. Give them to your AI and it runs them on every draft too.",
+  "stats": [
+    { "big": "17", "label": "Rules", "sub": "12 for every sentence, 5 for every story", "who": "jeremylasne.com", "url": "https://www.jeremylasne.com/copywriting" },
+    { "big": "3rd grade", "label": "Reading level", "sub": "Short, common words. 1 pass on a phone", "who": "jeremylasne.com", "url": "https://www.jeremylasne.com/copywriting" },
+    { "big": "< 25", "label": "Words per sentence", "sub": "Short, medium and long, in waves", "who": "jeremylasne.com", "url": "https://www.jeremylasne.com/copywriting" },
+    { "big": "158", "label": "Phrases to cut", "sub": "They read like AI wrote them", "who": "jeremylasne.com", "url": "https://www.jeremylasne.com/copywriting" }
+  ],
+  "sections": [
+    {
+      "title": "Every sentence",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        { "b": "Write at a 3rd grade level.", "p": "Short, common words." },
+        { "b": "Use periods or colons.", "p": "1 comma per sentence. No em-dashes." },
+        { "b": "Write in waves.", "p": "Never more than 2 sentences of the same length in a row." },
+        { "b": "Open with a number, a result or a tension.", "p": "The first line earns the second." },
+        { "b": "Replace adjectives with data.", "p": "\"Fast\" becomes \"loads in 1.2 seconds\"." },
+        { "b": "Cut weasel words.", "p": "very, actually, really, maybe, quite, some, many, probably, kind of." }
+      ]
+    },
+    {
+      "title": "Every piece",
+      "kind": "steps",
+      "half": true,
+      "start": 7,
+      "items": [
+        { "b": "Define every vague word.", "p": "Swap it for a number, a name or an example." },
+        { "b": "Run the \"so what\" test.", "p": "If a reader can ask it, add a result or a number." },
+        { "b": "Say your best idea 5 ways.", "p": "A fact, a number, an example, a comparison, a call to action." },
+        { "b": "End on 1 full sentence.", "p": "A whole line lands. A split line fades out." },
+        { "b": "Say what you do.", "p": "Mention what you skip only when someone asks." },
+        { "b": "Make them feel it without naming it.", "p": "Describe the moment. The scene carries the feeling." }
+      ]
+    },
+    {
+      "title": "Write in waves",
+      "kind": "cards",
+      "items": [
+        { "h": "Short: 3 to 8 words", "p": "Hook the reader, or take a breath after a heavy point." },
+        { "h": "Medium: 9 to 16 words", "p": "Carry the explanation, one idea at a time." },
+        { "h": "Long: 17 to 25 words", "p": "Deliver the serious point and make it land. Then go short again.", "dark": true }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        { "before": "Hi everyone, I hope you're having a great week!", "after": "You lost $412 last month. Here is where it went.", "rule": "Rule 4" },
+        { "before": "Our amazing template is super easy to use.", "after": "The template takes 4 minutes to fill in.", "rule": "Rule 5" },
+        { "before": "No spam. No fluff. No upsells.", "after": "1 email every Sunday with 1 idea you can use that day.", "rule": "Rule 11" },
+        { "before": "I was so frustrated when my open rate dropped.", "after": "I refreshed the stats page 6 times. Still 22%.", "rule": "Rule 12" }
+      ]
+    },
+    {
+      "title": "Every story",
+      "kind": "steps",
+      "start": 13,
+      "items": [
+        { "b": "Show proof instead of claims.", "p": "A screenshot, a real number, the receipts." },
+        { "b": "Be open and keep your credibility.", "p": "The failure with its number, then the lesson, then the next step." },
+        { "b": "Stay optimistic, even on hard days.", "p": "Name the hard number, then show your next move." },
+        { "b": "Tell it in 4 beats.", "p": "Where you are. The goal, set high. What's at stake. The proof." },
+        { "b": "Link each chapter to the one before.", "p": "Quote-post the last one, so new readers can start at part 1." }
+      ]
+    },
+    {
+      "title": "Words to avoid",
+      "kind": "table",
+      "intro": "If one shows up in a draft, rewrite the sentence.",
+      "cols": ["Group", "Why it fails", "Cut, for example"],
+      "rows": [
+        { "cells": ["Hooks and openers", "They promise a payoff and deliver none", "stop scrolling, let that sink in, here's the thing, let's dive in"] },
+        { "cells": ["Hype verbs", "Name the action and its number instead", "unlock, elevate, supercharge, leverage, skyrocket, 10x"] },
+        { "cells": ["Hype nouns", "Name the real thing", "game changer, secret sauce, journey, blueprint, ecosystem"] },
+        { "cells": ["Empty adjectives", "Swap each one for a number", "seamless, robust, powerful, cutting-edge, ultimate"] },
+        { "cells": ["Slang filler", "It dates the post in 6 months", "lowkey, no cap, it's giving, hits different, chef's kiss"] },
+        { "cells": ["Weasel words", "Delete them and read again", "very, really, just, actually, basically, many, some"] },
+        { "cells": ["Robot transitions", "Start the next sentence with its point", "moreover, furthermore, in conclusion, at the end of the day"] },
+        { "cells": ["Fake contrast", "State the claim once, straight", "it's not X it's Y, more than just, the best part?"] },
+        { "cells": ["Patterns", "Same rule, bigger than one word", "em-dashes, 3 adjectives with no data, a question answered right away"] }
+      ]
+    }
+  ],
+  "sign": "Short. True. Specific.",
+  "x": "My 17 copywriting rules, on 1 page.\n\n12 for every sentence. 5 for every story. 158 phrases to cut.\n\nI run every line through them. Give them to your AI and it does the same:"
+}

@@ -17,7 +17,7 @@ const db = () => (cache ||= loadDb());
 const INSTRUCTIONS = `consumerlabs.app is the Lab of consumer app strategies, tested by builders: experiments shared in public by mobile app builders (what they changed, what happened and the post that proves it), a knowledge base from their talks, and resources.
 Use search_experiments for "what works" questions, get_builder for one person, list_topics to see coverage and list_tools for the tools builders use.
 Use ask_knowledge for "why" and "how" questions, or when search_experiments finds little: it reads the consumerlabs.app knowledge base, built from YouTube talks, posts and reports by known app builders, and returns positions with dated evidence and source links. list_sources lists those talks.
-Use list_resources and get_resource for playbooks, one-pagers, numbers and templates, including the full email list playbook (welcome, win-back and launch templates, 100+ email benchmarks, 17 copy rules). Read the resource before you write an email or a paywall plan from it.
+Use list_resources and get_resource for playbooks, one-pagers, numbers and templates, including Jeremy's 17 copywriting rules (apply them to anything you write for the user) and the full email list playbook (welcome, win-back and launch templates, 100+ email benchmarks, 17 copy rules). Read the resource before you write an email or a paywall plan from it.
 When someone asks you to audit their app, follow the audit_my_app prompt: check each topic against the experiments, then give 3 next steps ordered by expected impact.
 Always cite the builder (name and @handle) or the source author, and the source URL, for every experiment or number you use. Each builder's headline number is the best one they shared themselves, not their full revenue, so say so. Never invent numbers that are not in the results.`;
 
@@ -64,14 +64,14 @@ function buildServer() {
 
   server.registerTool('list_resources', {
     title: 'List resources',
-    description: 'List the consumerlabs.app resources: one-pagers (paywall, onboarding, app stack, email list), the email list method in 10 guides, email benchmarks, copy rules, definitions and email templates. Returns each slug, kind, title and page link.',
+    description: 'List the consumerlabs.app resources: one-pagers (like Jeremy\'s 17 copywriting rules), the email list method in 10 guides, email benchmarks, copy rules, definitions and email templates. Returns each slug, kind, title and page link.',
     inputSchema: { category: z.enum(TOPICS.map((t) => t.slug)).optional().describe('Limit to one category, like "email" or "paywall".') },
     annotations: { title: 'List resources', ...ro }
   }, async ({ category }) => reply(listResources(db(), category)));
 
   server.registerTool('get_resource', {
     title: 'Get a resource',
-    description: 'Read one resource in full, as markdown: a one-pager with its sourced numbers, a guide, a template to fill or a benchmark sheet. Use the slug from list_resources, like "the-warm-list", "email-template-welcome" or "email-benchmarks".',
+    description: 'Read one resource in full, as markdown: a one-pager with its sourced numbers, a guide, a template to fill or a benchmark sheet. Use the slug from list_resources, like "copywriting-rules", "email-template-welcome" or "email-benchmarks".',
     inputSchema: { slug: z.string().describe('The resource slug from list_resources.') },
     annotations: { title: 'Get a resource', ...ro }
   }, async ({ slug }) => reply(getResource(db(), slug)));

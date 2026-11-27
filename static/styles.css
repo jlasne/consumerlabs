@@ -401,7 +401,7 @@ ol.climb .v { font-size:20px; font-weight:700; letter-spacing:-.02em; }
   .filter-row .toggle { flex:1 1 100%; justify-content:center; }
   .nav { gap:14px; }
   .nav-cta { padding:7px 11px; font-size:13px; }
-  .nav > a[href="/builders"] { display:none; }
+
 }
 /* Small phones: the menu moves under the logo. */
 @media (max-width:440px) {
@@ -877,3 +877,12 @@ a.op-src:hover { color:#141413; text-decoration:underline; }
 .proof span + span::before { content:"·"; margin-right:10px; }
 .rbox.wide .rgroup.ops { grid-column:1 / -1; }
 .rempty { margin:4px 0 0; }
+.op-ba { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+.op-ba-row { display:grid; grid-template-columns:1fr auto 1fr; gap:10px; align-items:center; padding:12px 14px; background:#f4f4f1; border-radius:4px; position:relative; }
+.op-ba-row p { margin:0; font-size:13.5px; line-height:1.4; }
+.op-ba-row .b { color:#8a4a3c; text-decoration:line-through; text-decoration-color:rgba(138,74,60,.45); }
+.op-ba-row .a { color:#141413; font-weight:600; }
+.op-ba-arrow { font-weight:700; color:#5aa52a; }
+.op-ba-row small { grid-column:1 / -1; order:-1; margin-bottom:-4px; font-family:var(--mono); font-size:9.5px; color:#8b8b87; }
+.poster-only .op-ba { grid-template-columns:repeat(2, minmax(0,1fr)); }
+@media (max-width:760px) { .op-ba { grid-template-columns:1fr; } }

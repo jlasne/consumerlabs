@@ -8,7 +8,7 @@ Live at **consumerlabs.app**. Logo: a handwritten c with a green bar, the money 
 
 ## One promise, one job per page
 
-Every email box says "Get Lab Notes": free, every Wednesday and Sunday. One signup on a browser is remembered (localStorage) and hides the signup boxes.
+Every email box says "Get Lab Notes": free, every Sunday. One signup on a browser is remembered (localStorage) and hides the signup boxes.
 
 | Page | Job |
 |---|---|
