@@ -1,11 +1,11 @@
-// Copies Jeremy's MobileApps research notes (jeremylasne.com/knowledge) into
+// Copies the consumerlabs folder (Jeremy's Knowledge app, octopus workspace) into
 // data/knowledge.json, so the MCP can answer from them with source links.
 //   node scripts/pull-knowledge.js              pull everything (the folder allows 120 reads per 10 minutes)
 //   node scripts/pull-knowledge.js --from DIR    reuse a saved pull: DIR/brain.txt, DIR/sources.txt, DIR/concepts/<slug>.txt
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
-const BRAIN = 'mobileapps';
+const BRAIN = process.env.KNOWLEDGE_BRAIN || 'consumerlabs';
 const ENDPOINT = process.env.KNOWLEDGE_MCP_URL || `https://uncommon-wolf-174.eu-west-1.convex.site/mcp/v1?b=${BRAIN}`;
 const OUT = new URL('../data/knowledge.json', import.meta.url);
 
@@ -64,7 +64,7 @@ function parseConcept(text) {
   let part = '';
   for (const line of lines) {
     if (line.startsWith('# ')) c.title = line.slice(2).trim();
-    else if (/^brain: /.test(line)) c.slug = (line.match(/\(mobileapps\/([^)]+)\)/) || [])[1] || '';
+    else if (/^brain: /.test(line)) c.slug = (line.match(new RegExp(`\\(${BRAIN}\\/([^)]+)\\)`)) || [])[1] || '';
     else if (line === 'POSITION') part = 'position';
     else if (line.startsWith('EVIDENCE')) part = 'evidence';
     else if (line === 'DATA') part = 'data';

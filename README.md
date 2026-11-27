@@ -12,7 +12,9 @@ Every email box says "Get Lab Notes": free, every Wednesday and Sunday. One sign
 
 | Page | Job |
 |---|---|
-| `/` | Get the email. Then the builder cards |
+| `/` | The Lab: explain it, then lead to the MCP. One-pagers, builders, Lab Notes below |
+| `/resources` | Every resource by category: one-pagers, the email list method, numbers, templates |
+| `/resources/<slug>` | One guide, template or sheet (markdown), or one one-pager (a poster to share on X) |
 | `/experiments` | Find what works: search plus compact dropdowns (topic with live counts, builder, sort) and "with a number". Filters live in the URL, so a filtered list is a link |
 | `/experiments/<slug>` | One experiment for search engines: change, result, quote, builder, source, related. Set `"slug"` in the builder file to fix a URL |
 | `/builders` | Every builder |
@@ -60,6 +62,24 @@ npm run check      # build and fail on any warning (run before publishing)
 | `scripts/build.js` | Writes `public/`, `sitemap.xml`, `robots.txt` |
 | `scripts/import-grok.js` | Turns Grok's research JSON into a builder file |
 | `scripts/make-images.js` | Re-renders `static/og.png` and the touch icon |
+| `data/resources/<category>/*.md` | Guides, templates and sheets. Frontmatter: title, category, kind, group, order, one |
+| `data/onepagers/*.json` | One-pagers: stats, sections (cards, table, list, kill, steps, score, tools), sources on every item |
+| `lib/resources.js` | Loads resources, and answers `list_resources` and `get_resource` in the MCP |
+| `scripts/make-onepagers.js` | Renders each one-pager to `static/onepagers/<slug>.png` (needs Playwright, run locally) |
+| `scripts/export-drop.js` | Writes `drop/`: 1 file per builder plus the email playbook, to drop in the Knowledge folder |
+| `scripts/pull-knowledge.js` | Copies the Knowledge folder `consumerlabs` into `data/knowledge.json` |
+
+## The knowledge loop
+
+1. Drop sources in the `consumerlabs` folder of the Knowledge app (octopus workspace). `drop/` holds every experiment, ready to drop.
+2. Run `node scripts/pull-knowledge.js --from .pull` (the folder allows 120 reads per 10 minutes, so a full pull takes about 40 minutes; `.pull/` keeps what was read).
+3. `npm run check`, then push. The MCP answers from the new `data/knowledge.json`.
+
+## Add a one-pager
+
+1. Write `data/onepagers/<name>.json`. Every number gets `who` and `url`.
+2. `node scripts/build.js && node scripts/make-onepagers.js && node scripts/build.js`.
+3. Open `/resources/<slug>`: download the image or post it on X from the page.
 
 ## Add a builder
 

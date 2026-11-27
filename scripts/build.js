@@ -9,6 +9,8 @@ import { loadDb, SITE } from '../lib/data.js';
 import { homePage, experimentsPage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, mapPage, toolsPage, xpPath } from '../lib/render.js';
 import { mapData } from '../lib/map.js';
 import { loadKnowledge } from '../lib/knowledge.js';
+import { loadResources, resourcePath } from '../lib/resources.js';
+import { resourcesPage, resourcePage, onePagerCard, posterOnly } from '../lib/render-resources.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public');
@@ -30,10 +32,15 @@ if (db.errors.length) {
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 
-// Copy static assets.
-for (const f of readdirSync(STATIC)) {
-  if (statSync(join(STATIC, f)).isFile()) copyFileSync(join(STATIC, f), join(OUT, f));
-}
+// Copy static assets, folders included (static/onepagers/*.png).
+(function copyDir(from, to) {
+  mkdirSync(to, { recursive: true });
+  for (const f of readdirSync(from)) {
+    const p = join(from, f);
+    if (statSync(p).isDirectory()) copyDir(p, join(to, f));
+    else copyFileSync(p, join(to, f));
+  }
+})(STATIC, OUT);
 const hash = (f) => createHash('sha1').update(readFileSync(join(STATIC, f))).digest('hex').slice(0, 8);
 const assets = { css: hash('styles.css'), js: hash('app.js') };
 
@@ -49,7 +56,17 @@ const write = (path, html, { sitemap = true, lastmod = db.updated } = {}) => {
 };
 
 // Home, experiments (one page each), builders, AI agents. /mcp is the MCP endpoint (api/mcp.js).
-write('/', homePage(db, assets));
+const knowledge = loadKnowledge();
+const res = loadResources(db);
+write('/', homePage(db, assets, { knowledge, res, onePagerCard }));
+write('/resources', resourcesPage(db, res, assets));
+for (const r of res.items) {
+  write(resourcePath(r), resourcePage(db, res, r, assets));
+  if (r.kind === 'one-pager') {
+    mkdirSync(join(OUT, 'poster'), { recursive: true });
+    writeFileSync(join(OUT, 'poster', `${r.slug}.html`), posterOnly(r, assets));
+  }
+}
 write('/experiments', experimentsPage(db, assets));
 for (const x of db.experiments) write(xpPath(x), experimentPage(db, x, assets), { lastmod: x.date });
 write('/builders', buildersPage(db, assets));

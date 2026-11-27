@@ -1,0 +1,43 @@
+{
+  "slug": "the-app-stack",
+  "category": "building",
+  "order": 1,
+  "kicker": "The app stack",
+  "from": "the tools builders name in public",
+  "title": "The stack <em>builders name.</em>",
+  "one": "Every tool the builders on consumerlabs name, sorted by job, with who uses it.",
+  "lede": "One AI model writes most of the app. A handful of tools take the money, measure the funnel and make the ads. This page fills itself from what builders post.",
+  "stats": [
+    { "big": "@revenuecat", "label": "", "sub": "", "auto": "top-1" },
+    { "big": "@claude", "label": "", "sub": "", "auto": "top-2" },
+    { "big": "$99/yr", "label": "Apple Developer Program", "sub": "Needed to ship on the App Store", "who": "Apple", "url": "https://developer.apple.com/programs/" },
+    { "big": "$25", "label": "Google Play, paid once", "sub": "Needed to ship on Android", "who": "Google", "url": "https://support.google.com/googleplay/android-developer/answer/6112435" }
+  ],
+  "sections": [
+    {
+      "title": "By job, with who names it",
+      "kind": "tools",
+      "jobs": [
+        { "job": "Build", "cats": ["AI", "dev", "backend"] },
+        { "job": "Get paid", "cats": ["payments"] },
+        { "job": "Measure", "cats": ["analytics", "attribution"] },
+        { "job": "Store page", "cats": ["design"] },
+        { "job": "Make content", "cats": ["video", "content"] },
+        { "job": "Buy ads", "cats": ["ads"] },
+        { "job": "Find ideas", "cats": ["data"] },
+        { "job": "Email and support", "cats": ["email", "support"] }
+      ]
+    },
+    {
+      "title": "Rules builders follow",
+      "kind": "list",
+      "items": [
+        { "b": "Give each ad creative $50 of spend.", "p": "After $50, scale it if cost per buyer is below lifetime value.", "who": "Frederick James", "url": "https://x.com/frederickjames/status/2068346460563743050" },
+        { "b": "Measure onboarding before you change it.", "p": "PostHog took a 13-step flow to 85%+ completion.", "who": "Frederick James", "url": "https://x.com/frederickjames/status/2068346460563743050" },
+        { "b": "Scrape what already works.", "p": "Apify pulls TikTok posts by niche hashtag for ideas.", "who": "Nadia Zueva", "url": "https://x.com/nestymee" }
+      ]
+    }
+  ],
+  "sign": "Build. Charge. Measure. Sell.",
+  "x": "The tools app builders name in public, sorted by job, on 1 page.\n\nBuild: Claude.\nGet paid: RevenueCat.\nMeasure: PostHog.\nAds: TikTok and Apple Search Ads.\n\nWho uses what, with sources:"
+}
