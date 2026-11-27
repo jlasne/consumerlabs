@@ -87,4 +87,4 @@ Apps: AbMaxx ($50k/month, in under 4 months, 2026-11-19)
 - Don't treat a refund request as only a cost or ignore the message because the person is already leaving.
 - 3 steps: 1. Collect this week's cancel and refund requests in one sheet, with the reason each person gave. 2. Message each person with one short question asking what made them leave. 3. Group the answers, fix the most repeated reason, and compare cancellations over the next few weeks.
 
-Profile: https://consumerlabs.app/GeorgeLampro20
+Profile: https://www.consumerlabs.app/GeorgeLampro20

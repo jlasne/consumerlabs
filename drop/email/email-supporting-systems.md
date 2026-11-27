@@ -32,7 +32,7 @@ Bought lists break the rules. Yahoo tells senders to never buy mailing lists ([Y
 6. **Run the review rhythm.** Put 3 checks on your calendar and keep them.
    - **Weekly:** Look at the last send. Check complaints, bounces and clicks against the table below. Fix any number past its line before the next send.
    - **Monthly:** Look at the trend. Compare warm rate and revenue per subscriber with last month. Send every reader who slipped into cooling through the Cooling Recovery.
-   - **Quarterly:** Look at the big picture. Run a Full List Audit and check that your DNS records still pass. Then reset your sponsor rates and your goals for the next 90 days using the new warm rate.
+   - **Quarterly:** Look at the big picture. Run a list audit and check that your DNS records still pass. Then reset your sponsor rates and your goals for the next 90 days using the new warm rate.
 
 ## Numbers to watch
 
@@ -47,6 +47,6 @@ Bought lists break the rules. Yahoo tells senders to never buy mailing lists ([Y
 | Unsubscribe rate | 0.22% median per campaign | [MailerLite, 2025](https://www.mailerlite.com/blog/compare-your-email-performance-metrics-industry-benchmarks) |
 | Click rate | 3.23% average in 2025 | [beehiiv, 2026](https://www.beehiiv.com/blog/the-state-of-newsletters-2026) |
 | Open rate | 41.24% average in 2025, read next to clicks | [beehiiv, 2026](https://www.beehiiv.com/blog/the-state-of-newsletters-2026) |
-| Warm rate | Up month over month | Your Full List Audit |
+| Warm rate | Up month over month | Your list audit |
 
 Read the open row last. Apple's machine opens lift it for every sender, so clicks and complaints tell you more about where your mail lands.

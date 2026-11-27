@@ -113,4 +113,4 @@ Apps: Aesty ($10K MRR, 2026-09-21)
 - Don't trust a tiny A/B test, an AI agent's opinion or a long financial model in place of real user input.
 - 3 steps: 1. Book short calls with real users and ask what they do today instead of pitching your idea. 2. Spend time in your TikTok feed noting how your target users talk about the problem. 3. Hold off on financial models, agency hires and fundraising until someone has paid you.
 
-Profile: https://consumerlabs.app/nestymee
+Profile: https://www.consumerlabs.app/nestymee

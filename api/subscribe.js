@@ -49,7 +49,7 @@ export default async function handler(req, res) {
         utm_source: 'consumerlabs.app',
         utm_medium: 'website',
         utm_campaign: source,
-        referring_site: 'https://consumerlabs.app'
+        referring_site: 'https://www.consumerlabs.app'
       });
     } else if (env.RESEND_API_KEY && env.RESEND_SEGMENT_ID) {
       await post('https://api.resend.com/contacts', env.RESEND_API_KEY, {

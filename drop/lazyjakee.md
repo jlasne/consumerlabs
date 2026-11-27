@@ -87,4 +87,4 @@ Apps: Main app ($28K to nearly $60K MRR in 2 months, 2026-11-16)
 - Don't start a new app or side project during the 3 months, even if the idea feels exciting.
 - 3 steps: 1. List your apps and pick the one with the most promise or user interest. 2. Pause work on the others and write down the date your 3 months end. 3. Set weekly goals for that one app, such as releases, tests and marketing pushes. Watch what moves.
 
-Profile: https://consumerlabs.app/lazyjakee
+Profile: https://www.consumerlabs.app/lazyjakee

@@ -2,7 +2,7 @@
 // One markdown file per builder, so each dropped source keeps its author.
 //   node scripts/export-drop.js            writes drop/<handle>.md and drop/email/*.md
 // Then drop each file in the Knowledge app, consumerlabs folder.
-import { mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdirSync, writeFileSync, rmSync, readdirSync, readFileSync } from 'node:fs';
 import { loadDb, SITE, fmtDate } from '../lib/data.js';
 import { TOPIC_BY_SLUG } from '../lib/topics.js';
 import { loadResources } from '../lib/resources.js';
@@ -61,10 +61,21 @@ for (const b of db.builders) {
 // The email list playbook: one file per guide, template or sheet, in drop/email/.
 mkdirSync(new URL('email/', OUT), { recursive: true });
 let emailFiles = 0;
+const emailOrder = [];
 for (const r of loadResources(db).items.filter((r) => r.category === 'email' && r.kind !== 'one-pager')) {
   writeFileSync(new URL(`email/${r.slug}.md`, OUT), `# ${r.title}\n\nAuthor: Jeremy Lasne, consumerlabs.app email list playbook, compiled 2026-11-24. Every number names its source and year.\n\n${r.one ? `${r.one}\n\n` : ''}${r.body}\n`);
   emailFiles++;
+  emailOrder.push(`${r.slug}.md`);
 }
 
 console.log(`✓ drop/email/: ${emailFiles} email list files.`);
+
+// Everything in one long file: drop/consumerlabs-all.md, for a single drop.
+const parts = [
+  ...readdirSync(OUT).filter((f) => f.endsWith('.md') && f !== 'consumerlabs-all.md').sort().map((f) => readFileSync(new URL(f, OUT), 'utf8')),
+  ...emailOrder.map((f) => readFileSync(new URL(`email/${f}`, OUT), 'utf8'))
+];
+const contents = parts.map((p) => `- ${p.split('\n')[0].replace(/^# /, '')}`).join('\n');
+writeFileSync(new URL('consumerlabs-all.md', OUT), `# consumerlabs.app: every experiment and the email list playbook\n\nCompiled by consumerlabs.app on ${db.updated}. Part 1: experiments from ${files} app builders, one section per builder, each with its source post. Part 2: the email list playbook (guides, numbers, rules, templates), each number with its source and year.\n\n## Contents\n\n${contents}\n\n---\n\n${parts.map((p) => p.trim().replace(/^(#+) /gm, '#$1 ')).join('\n\n---\n\n')}\n`);
+console.log(`✓ drop/consumerlabs-all.md: ${parts.length} sections in 1 file.`);
 console.log(`✓ drop/: ${files} files, ${count} experiments. Last builder update: ${fmtDate(db.updated)}.`);

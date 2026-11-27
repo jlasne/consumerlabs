@@ -74,4 +74,4 @@ Apps: 5 consumer apps, combined ($42K in October 2026, 2026-10-31)
 - Don't add features or messaging for other groups just to widen the audience early.
 - 3 steps: 1. Write one sentence naming who your app is for and the problem it solves. 2. Rewrite your store title, subtitle and first screen to speak directly to that group. 3. Watch whether installs and early retention from that group improve, since no result was shared.
 
-Profile: https://consumerlabs.app/alexcooldev
+Profile: https://www.consumerlabs.app/alexcooldev

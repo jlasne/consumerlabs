@@ -25,7 +25,7 @@ How to use these skeletons:
 4. Social post, video or podcast
 5. Swap partner
 6. Event or webinar
-7. Personal network (Fresh Start)
+7. Personal network (starting from 0)
 
 ## 1. Lead magnet
 
@@ -213,7 +213,7 @@ Hit reply, and I will answer the top questions in [day]'s issue.
 
 [First name]
 
-## 7. Personal network (Fresh Start)
+## 7. Personal network (starting from 0)
 
 These are the first 100 subscribers. The owner sends each invite by hand, one person at a time.
 

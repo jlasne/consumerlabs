@@ -74,4 +74,4 @@ Apps: Cal AI (Sold to MyFitnessPal)
 - Don't hand growth to a head of growth before you have a working process and revenue to support the role.
 - 3 steps: 1. Write a list of 50 creators whose audience matches your app's users. 2. Message them yourself and log replies, objections and the terms that got a yes. 3. Turn your notes into a simple playbook before you consider hiring anyone for growth.
 
-Profile: https://consumerlabs.app/jakecastilloooo
+Profile: https://www.consumerlabs.app/jakecastilloooo

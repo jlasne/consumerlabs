@@ -254,4 +254,4 @@ Apps: Stealth app (Crossed $10K MRR, 2026-11-06); Habit tracker ($1.5K MRR in 34
 - Don't assume screenshots alone drove the $1.6k MRR in 36 days, since other changes were not shared.
 - 3 steps: 1. Write down the single main benefit you want each of your first three screenshots to show. 2. Generate new screenshot designs with an image tool like GPT-Image-2 and fix any unreadable text by hand. 3. Upload them, then compare product page conversion and installs against the previous weeks.
 
-Profile: https://consumerlabs.app/frederickjames
+Profile: https://www.consumerlabs.app/frederickjames

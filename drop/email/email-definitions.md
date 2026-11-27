@@ -64,7 +64,7 @@ If the owner only has per-send stats, estimate and label every number `(estimate
 - **Warm estimate:** the average open rate of sends in the last 30 days times subscribers. Then subtract the hot estimate.
 - **Cooling + Cold:** everyone else. Report them as one group until the owner pulls count 4.
 
-Tell the owner the warm estimate runs high. Apple opens push it up. Replace the estimate with real counts at the next Weekly Warmth Loop.
+Tell the owner the warm estimate runs high. Apple opens push it up. Replace the estimate with real counts at the next weekly check.
 
 ## 4. Warm rate
 

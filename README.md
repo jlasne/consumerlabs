@@ -109,18 +109,18 @@ Add to `vercel.json` in `jlasne/jeremyportfolio` (Vercel sends `permanent` redir
 ```json
 {
   "redirects": [
-    { "source": "/consumerlabs", "destination": "https://consumerlabs.app/", "permanent": true },
-    { "source": "/consumerlabs/:path*", "destination": "https://consumerlabs.app/:path*", "permanent": true }
+    { "source": "/consumerlabs", "destination": "https://www.consumerlabs.app/", "permanent": true },
+    { "source": "/consumerlabs/:path*", "destination": "https://www.consumerlabs.app/:path*", "permanent": true }
   ]
 }
 ```
 
 ## MCP
 
-Endpoint: `https://consumerlabs.app/mcp`. Tools: `search_experiments(query, topic?, with_number?)`, `get_builder(handle)`, `list_topics()`, `list_tools(category?)`. Every answer cites the builder and the source post.
+Endpoint: `https://www.consumerlabs.app/mcp`. Tools: `search_experiments(query, topic?, with_number?)`, `get_builder(handle)`, `list_topics()`, `list_tools(category?)`. Every answer cites the builder and the source post.
 
 Prompt: `audit_my_app(app, goal?)`. The user's AI audits their app topic by topic against the experiments and returns 3 next steps, each cited. The same text, with blanks to fill, sits on the `/mcp` page (`lib/audit.js`).
 
 ```bash
-claude mcp add --transport http consumerlabs https://consumerlabs.app/mcp
+claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
 ```

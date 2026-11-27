@@ -28,7 +28,7 @@ Here is how it pays. Say 1,500 of your 10,000 subscribers are hot and 3,000 are 
 
 ## Do this
 
-1. **Tag every reader with a tier.** Use the same 4 tiers as the Full List Audit:
+1. **Tag every reader with a tier.** Use the same 4 tiers as your list audit:
    - **Hot:** clicked, replied or bought in the last 30 days.
    - **Warm:** opened in the last 30 days, or clicked in the last 31 to 60 days.
    - **Cooling:** no click or reply for 61 to 90 days.

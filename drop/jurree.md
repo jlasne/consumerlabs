@@ -61,4 +61,4 @@ Apps: Gotcha ($20K+ in 30 days, MRR quadrupled, 2026-08-11)
 - Don't treat the idea as proven, because Jurre did not share any result for version 2.0.
 - 3 steps: 1. Pick one core action in your app that you want users to repeat. 2. Design a small optional reward space, like a collection, that grows when users repeat that action. 3. Ship it to a subset of users and compare return visits against those without it.
 
-Profile: https://consumerlabs.app/jurree
+Profile: https://www.consumerlabs.app/jurree

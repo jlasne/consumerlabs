@@ -252,4 +252,4 @@ Apps: Fish Identifier: AI Scanner ($902 in the past 30 days, $34.5k all time, 20
 - Don't ship a thin landing page and call it a web version, because it gives people and search nothing to engage with.
 - 3 steps: 1. Pick the one core feature of your app that works well in a browser. 2. Build a simple free web version of it and publish it on a crawlable page. 3. Add a clear path from the web version to your app and paid plan, then track signups.
 
-Profile: https://consumerlabs.app/adamlyttleapps
+Profile: https://www.consumerlabs.app/adamlyttleapps

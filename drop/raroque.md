@@ -126,4 +126,4 @@ Apps: Ellie (Revenue up 41% after 6 weeks of fixes, 2026-11-17); Amy ($2K MRR, ~
 - Don't judge a feature by how fast you shipped it, since easy builds are the easiest for others to clone.
 - 3 steps: 1. List your app's core features and mark which ones an AI prompt could produce in one go. 2. Pick one feature where you hit a real technical roadblock and decide to push through it. 3. Spend this week solving that problem properly, then make it a visible part of your app.
 
-Profile: https://consumerlabs.app/raroque
+Profile: https://www.consumerlabs.app/raroque

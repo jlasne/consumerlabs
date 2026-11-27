@@ -15,7 +15,7 @@ How to use these skeletons:
 - A bracket stays only for a fact only the owner knows. It is marked `[ADD: ...]`.
 - Run the copy self-check in the Copy rules resource before the owner sends anything.
 - Path A uses the full flow: Email 1 to Email 5.
-- Path B (Fresh Start) uses Email 1 plus a 3-email flow: Emails 2, 3 and 5. Add Email 4 once the owner has real proof.
+- Path B (starting from 0) uses Email 1 plus a 3-email flow: Emails 2, 3 and 5. Add Email 4 once the owner has real proof.
 
 ## Contents
 

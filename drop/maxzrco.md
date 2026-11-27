@@ -74,4 +74,4 @@ Apps: Main app ($889 in one week from paid ad users, 2026-11-20)
 - Don't set your price from your own discomfort with asking, especially for a simple app.
 - 3 steps: 1. Write down your current prices and note which ones you chose out of fear. 2. Set a yearly plan between $30 and $40 and a weekly plan between $10 and $15. 3. Track paywall conversion and revenue per visitor for a week, then compare against your old prices.
 
-Profile: https://consumerlabs.app/maxzrco
+Profile: https://www.consumerlabs.app/maxzrco

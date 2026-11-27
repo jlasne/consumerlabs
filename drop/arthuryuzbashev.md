@@ -126,4 +126,4 @@ Apps: Consumer app ($9K a month after 8 months at $0, 2026-09-06); 3rd app ($26K
 - Don't treat a feature as guaranteed or skip tracking downloads, since Arthur shared no exact numbers.
 - 3 steps: 1. Find the App Store feature nomination form and check what details it asks for. 2. Write a short pitch covering what is new, who it helps, and why it stands out. 3. Submit the nomination, then watch your download count and store page views for any change.
 
-Profile: https://consumerlabs.app/arthuryuzbashev
+Profile: https://www.consumerlabs.app/arthuryuzbashev

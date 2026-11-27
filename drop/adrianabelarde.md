@@ -61,4 +61,4 @@ Apps: Anim8 ($1300 MRR, 2026-09-16); Keeby ($8.03K+, period not stated, 2026-11-
 - Don't paste the same generic reply everywhere or argue with the reviewer in public.
 - 3 steps: 1. Sort your store reviews by lowest rating and list the ones with no reply. 2. Write a short personal reply to each, naming their issue and what you will do. 3. Fix the issue, then update your reply and watch whether those users change their rating.
 
-Profile: https://consumerlabs.app/adrianabelarde
+Profile: https://www.consumerlabs.app/adrianabelarde
