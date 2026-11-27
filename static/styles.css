@@ -886,3 +886,5 @@ a.op-src:hover { color:#141413; text-decoration:underline; }
 .op-ba-row small { grid-column:1 / -1; order:-1; margin-bottom:-4px; font-family:var(--mono); font-size:9.5px; color:#8b8b87; }
 .poster-only .op-ba { grid-template-columns:repeat(2, minmax(0,1fr)); }
 @media (max-width:760px) { .op-ba { grid-template-columns:1fr; } }
+.lab-wins .block-row { justify-content:center; margin-bottom:6px; }
+.lab-nums small { font-family:var(--mono); font-size:11px; color:var(--muted); margin-top:4px; }
