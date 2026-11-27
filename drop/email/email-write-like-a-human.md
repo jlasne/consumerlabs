@@ -6,7 +6,7 @@ Emails that sound human get more replies, clicks and sales. Follow 17 rules and 
 
 17 rules. 1 page. Every email you write after this one sounds like you on your best day.
 
-The rules come from [Jeremy's copywriting page](https://www.jeremylasne.com/copywriting/). 12 core rules shape each sentence. 5 storytelling rules shape each story you tell. Give them to your AI and it runs all 17 on every draft. Here they are in full, each with a before and an after. A list of words to avoid closes the page.
+12 core rules shape each sentence. 5 storytelling rules shape each story you tell. Give them to your AI and it runs all 17 on every draft. Here they are in full, each with a before and an after. A list of words to avoid closes the page.
 
 ## Why it pays
 
