@@ -1,7 +1,7 @@
 // Builds the static site into public/ from data/.
 //   node scripts/build.js           build, print warnings
 //   node scripts/build.js --strict  also fail on warnings (use before publishing)
-import { mkdirSync, rmSync, writeFileSync, readFileSync, readdirSync, copyFileSync, statSync } from 'node:fs';
+import { mkdirSync, rmSync, writeFileSync, readFileSync, readdirSync, copyFileSync, statSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -18,6 +18,8 @@ const STATIC = join(ROOT, 'static');
 const strict = process.argv.includes('--strict');
 
 const db = loadDb();
+// Builder photos stored in static/avatars/<handle>.jpg load from the site, not a third party.
+for (const b of db.builders) if (existsSync(join(STATIC, 'avatars', `${b.handle}.jpg`))) b.avatar = `/avatars/${b.handle}.jpg`;
 
 // Group the "not confirmed" notes into one line so real problems stand out.
 const unconfirmed = db.warnings.filter((w) => w.endsWith('not confirmed by Jeremy yet'));
