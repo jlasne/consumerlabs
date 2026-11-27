@@ -1032,3 +1032,15 @@ a.op-src:hover { color:#141413; text-decoration:underline; }
   .home .hero-lab .sub { font-size:18px; }
   .demo-slide { padding-top:18px; }
 }
+/* home v4: hero with rotating topic + newsletter */
+.rot { display:inline-grid; vertical-align:bottom; text-align:right; }
+.rot-w { grid-area:1 / 1; position:relative; opacity:0; transform:translateY(.35em); transition:opacity .35s, transform .35s; }
+.rot-w.on { opacity:1; transform:none; }
+.rot-w::after { content:""; position:absolute; left:0; right:0; bottom:-.06em; height:.12em; background:var(--mark); -webkit-mask:var(--squiggle) center / 100% 100% no-repeat; mask:var(--squiggle) center / 100% 100% no-repeat; }
+.home .hero-lab .sub { max-width:640px; }
+.hero-join { width:100%; max-width:520px; margin-top:28px; }
+.hero-join .join.big input { font-size:16px; }
+.hero-free { margin:10px 0 0; font-size:13.5px; color:var(--muted); }
+.home .hero-lab .bubbles-sec { margin:38px 0 0; width:100%; }
+.home .hero-lab { padding-bottom:clamp(40px,6vw,64px); }
+@media (prefers-reduced-motion: reduce) { .rot-w { transition:none; } }
