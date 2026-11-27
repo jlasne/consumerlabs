@@ -1,4 +1,5 @@
-// Lab Notes signup. Works with beehiiv or Resend, picked by env vars:
+// Lab Notes signup. Works with MailCheap, beehiiv or Resend, picked by env vars (first one set wins):
+//   MailCheap: MAILCHEAP_API_KEY (a "Signups only" key works), optional MAILCHEAP_NEWSLETTER (id or slug)
 //   beehiiv: BEEHIIV_API_KEY + BEEHIIV_PUBLICATION_ID
 //   Resend:  RESEND_API_KEY + RESEND_SEGMENT_ID
 // With neither set, the signup still opens the lessons and the email is
@@ -41,7 +42,18 @@ export default async function handler(req, res) {
 
   try {
     const env = process.env;
-    if (env.BEEHIIV_API_KEY && env.BEEHIIV_PUBLICATION_ID) {
+    if (env.MAILCHEAP_API_KEY) {
+      // https://mailcheap.ai/docs/api: add_contact. The subscriber gets the welcome email.
+      const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+      const tag = `src-${source.toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '')}`.slice(0, 60);
+      await post('https://mailcheap.ai/api/v1/contacts', env.MAILCHEAP_API_KEY, {
+        email,
+        source: 'website',
+        tags: ['consumerlabs', tag],
+        ...(env.MAILCHEAP_NEWSLETTER ? { newsletter: env.MAILCHEAP_NEWSLETTER } : {}),
+        ...(ip ? { ip } : {})
+      });
+    } else if (env.BEEHIIV_API_KEY && env.BEEHIIV_PUBLICATION_ID) {
       await post(`https://api.beehiiv.com/v2/publications/${env.BEEHIIV_PUBLICATION_ID}/subscriptions`, env.BEEHIIV_API_KEY, {
         email,
         reactivate_existing: false,

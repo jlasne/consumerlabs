@@ -93,10 +93,11 @@ Rules the build enforces: every revenue number needs a `url`, every experiment n
 
 ## Lab Notes signup
 
-Set one pair of environment variables in Vercel. beehiiv wins if both are set.
+Set one provider in Vercel. MailCheap wins, then beehiiv, then Resend.
 
 | Provider | Variables |
 |---|---|
+| MailCheap | `MAILCHEAP_API_KEY` (a "Signups only" key works), optional `MAILCHEAP_NEWSLETTER` |
 | beehiiv | `BEEHIIV_API_KEY`, `BEEHIIV_PUBLICATION_ID` |
 | Resend | `RESEND_API_KEY`, `RESEND_SEGMENT_ID` |
 
