@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadDb, SITE } from '../lib/data.js';
-import { homePage, experimentsPage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, mapPage, toolsPage, xpPath } from '../lib/render.js';
+import { homePage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, mapPage, toolsPage, xpPath } from '../lib/render.js';
 import { mapData } from '../lib/map.js';
 import { loadKnowledge } from '../lib/knowledge.js';
 import { loadResources, resourcePath } from '../lib/resources.js';
@@ -69,7 +69,6 @@ for (const r of res.items) {
     writeFileSync(join(OUT, 'poster', `${r.slug}.html`), posterOnly(r, assets));
   }
 }
-write('/experiments', experimentsPage(db, assets));
 for (const x of db.experiments) write(xpPath(x), experimentPage(db, x, assets), { lastmod: x.date });
 write('/builders', buildersPage(db, assets));
 for (const b of db.builders) {

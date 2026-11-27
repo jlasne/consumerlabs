@@ -1086,3 +1086,10 @@ a.op-src:hover { color:#141413; text-decoration:underline; }
   .nav-cta { padding:7px 9px; font-size:12px; }
 }
 @media (max-width:600px) { .hero-join .join.big input[type=email], .hero-join .join.big .btn { flex:0 0 auto; } }
+/* headline: always 2 rows */
+@media (max-width:600px) {
+  .home .hero-h { --h:9.2vw; --k:.8; }
+  .home .hero-h .l1, .home .hero-h .l2 { white-space:nowrap; }
+}
+@media (max-width:380px) { .home .hero-h { --h:9vw; } }
+@media (max-width:345px) { .nav > a:not(.btn) { display:none; } }
