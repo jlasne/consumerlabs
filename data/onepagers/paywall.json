@@ -3,72 +3,75 @@
   "category": "paywall",
   "order": 1,
   "kicker": "The paywall playbook",
-  "from": "23 experiments and 1 industry report",
-  "title": "Structure moves <em>more money</em> than price.",
-  "one": "What builders changed on their paywall, what it paid, and the order to test it in.",
-  "lede": "Builders who changed how their paywall looks earned more than builders who changed the number on it. Here is what they tested and what to copy first.",
+  "from": "what builders tested",
+  "title": "Test the paywall <em>before the price.</em>",
+  "one": "The A/B tests to run on your paywall, in order, with what to compare and what to watch.",
+  "lede": "Builders earned more by changing how the paywall looks than by changing the number on it. Here is what to test, in what order, and how to read the result.",
+  "cite": "Built from 23 paywall experiments shared by app builders and RevenueCat's State of Subscription Apps 2026.",
   "stats": [
-    { "big": "~10%", "label": "Average conversion on a 5-section paywall", "sub": "$10,578 in 62 days, built after studying 100+ paywalls", "who": "Frederick James", "url": "https://x.com/frederickjames/status/2114347402819690646" },
-    { "big": "+140%", "label": "Revenue from a free trial vs a discounted intro price", "sub": "Same app, same paywall, one change", "who": "Tim Gabe, Pregnancy+", "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0" },
-    { "big": "60 → 80%", "label": "Users picking annual once it shows first", "sub": "Monthly stayed one tap away", "who": "Tim Gabe, Built With Science", "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0" },
-    { "big": "8x", "label": "Revenue per install, hard paywall vs freemium", "sub": "$2.32 vs $0.27 at Day 14, median", "who": "RevenueCat, 2026", "url": "https://www.revenuecat.com/state-of-subscription-apps/" }
+    { "big": "Layout", "label": "Test it before the price", "sub": "Order, plans and extras move more money" },
+    { "big": "1", "label": "Change per test", "sub": "Or you won't know what worked" },
+    { "big": "Annual", "label": "Shown first", "sub": "Monthly one tap away" },
+    { "big": "Exit", "label": "Catch people who leave", "sub": "An offer when they close checkout" }
   ],
   "sections": [
     {
-      "title": "3 moves that paid",
+      "title": "6 A/B tests to run first",
+      "kind": "table",
+      "cols": ["Test", "A", "B", "Watch"],
+      "rows": [
+        { "cells": ["Plan order", "Monthly first", "Annual first, monthly one tap away", "Share of buyers picking annual"] },
+        { "cells": ["Trial or discount", "Discounted first month", "Free trial", "Revenue per install"] },
+        { "cells": ["Extras", "Subscription plus add-ons, like credit packs", "Subscription only", "New subscription revenue"] },
+        { "cells": ["The exit", "Nothing when they leave", "A lifetime offer or a short free pass", "Revenue from people who closed checkout"] },
+        { "cells": ["Number of plans", "Weekly and yearly", "Weekly, monthly and yearly", "Revenue per buyer"] },
+        { "cells": ["Length by country", "Short paywall", "Long, detailed paywall", "Revenue in each country"] }
+      ]
+    },
+    {
+      "title": "Tips that held up",
       "kind": "cards",
       "items": [
-        { "h": "Show annual first", "p": "Put the yearly plan on top and keep monthly one tap away. The annual pick rate rose from 60% to 75-80%.", "who": "Tim Gabe, Built With Science", "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0" },
-        { "h": "Cut the extras", "p": "Hiding AI credit packs made the subscription the clear choice: +14% new subscription revenue.", "who": "Tim Gabe, Mojo", "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0" },
-        { "h": "Catch the exit", "p": "A lifetime offer when people leave checkout made $2,700. A short free pass after closing the paywall took freemium conversion from 0.4% to 4.5%.", "who": "Frederick James, RevenueCat", "url": "https://x.com/frederickjames/status/2104522475761455536", "dark": true }
+        { "h": "Price from how long they stay", "p": "Users who churn after 3 weeks should find the yearly plan worth more than 3 weeks of weekly. Set the gap from your own churn." },
+        { "h": "Price each country", "p": "Start from one price ladder, then scale it to each country's spending power. Translate the store page with it." },
+        { "h": "Show it at the high point", "p": "Put the paywall right after the user sees their result in onboarding. Ask before that moment and they leave.", "dark": true }
       ]
     },
     {
-      "title": "Prices builders use",
-      "kind": "table",
-      "cols": ["Who", "Weekly", "Monthly", "Yearly", "Their reason"],
-      "rows": [
-        { "cells": ["Frederick James", "$6.99", "$14.99", "$49.99", "US prices, scaled to each country's spending power"], "url": "https://x.com/frederickjames/status/2121640550311022929" },
-        { "cells": ["Marco", "$10 to $15", "none", "$30 to $40", "2 plans only. Most makers underprice out of fear"], "url": "https://x.com/maxzrco/status/2119823075826942388" },
-        { "cells": ["Adam Lyttle", "your base", "none", "3x weekly", "Users stay about 3 weeks before they churn"], "url": "https://x.com/adamlyttleapps/status/2024827979541708939" },
-        { "cells": ["Market median", "$5.99", "$10", "$34.80", "Yearly rose from $31.60. Weekly and monthly held flat"], "url": "https://www.revenuecat.com/state-of-subscription-apps/" }
-      ]
-    },
-    {
-      "title": "Trial or no trial",
-      "kind": "list",
+      "title": "Run a clean test",
+      "kind": "steps",
       "half": true,
-      "intro": "Longer trials convert better, yet 46.5% of trials last 4 days or less.",
       "items": [
-        { "b": "4 days or less: 25.5% trial to paid.", "p": "The most common length.", "who": "RevenueCat, 2026", "url": "https://www.revenuecat.com/state-of-subscription-apps/" },
-        { "b": "5 to 9 days: 37.4%.", "p": "12 points more buyers.", "who": "RevenueCat, 2026", "url": "https://www.revenuecat.com/state-of-subscription-apps/" },
-        { "b": "17 to 32 days: 42.5%.", "p": "Only 5% of apps run trials this long.", "who": "RevenueCat, 2026", "url": "https://www.revenuecat.com/state-of-subscription-apps/" },
-        { "b": "Trial beat a discount by 140%.", "p": "Test a trial before you cut the price.", "who": "Tim Gabe, Pregnancy+", "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0" }
+        { "b": "Change 1 thing.", "p": "Two changes at once hide the winner." },
+        { "b": "Judge on revenue per install.", "p": "A higher conversion can still earn less." },
+        { "b": "Wait for enough buyers.", "p": "Stop on day 2 and you pick noise." },
+        { "b": "Ship tests fast.", "p": "Aim for several a month, not one a quarter." },
+        { "b": "Watch refunds and tickets.", "p": "A price test is a support test too." }
       ]
     },
     {
-      "title": "Kill list",
+      "title": "Don't",
       "kind": "kill",
       "half": true,
       "items": [
-        { "b": "Price cuts as a fix.", "p": "Lower prices and discounts on MediaFast brought louder complaints, quick quits and refund requests.", "who": "Arthur", "url": "https://x.com/arthuryuzbashev/status/2124418354899460485" },
-        { "b": "A weekly plan with no test.", "p": "Added to an annual-only paywall, it lowered proceeds per user.", "who": "Adam Lyttle", "url": "https://x.com/adamlyttleapps/status/2024827979541708939" },
-        { "b": "One design for every country.", "p": "A long, detailed paywall lifted revenue 20% in Japan and flopped in the US.", "who": "RevenueCat, 2026", "url": "https://www.revenuecat.com/state-of-subscription-apps/" },
-        { "b": "A slow test loop.", "p": "Pregnancy+ went from 1 paywall test every 3 months to 3 or more a month.", "who": "Tim Gabe", "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0" }
+        { "b": "Cut the price to fix weak sales.", "p": "Discounts brought complaints, quick quits and refunds." },
+        { "b": "Add a plan without a test.", "p": "A new weekly plan lowered revenue per user." },
+        { "b": "Copy one design everywhere.", "p": "The same long paywall won in one country and lost in another." },
+        { "b": "Test button colors first.", "p": "Start with the big levers above." }
       ]
     },
     {
-      "title": "Test in this order",
-      "kind": "steps",
+      "title": "What to watch",
+      "kind": "score",
       "items": [
-        { "b": "Plan order.", "p": "Annual first, monthly one tap away." },
-        { "b": "Trial vs intro price.", "p": "Run the trial first. It won by 140%." },
-        { "b": "Clutter.", "p": "Remove every option that is not the subscription." },
-        { "b": "The exit.", "p": "Lifetime offer or a short free pass." },
-        { "b": "Countries.", "p": "Localize prices and the store page. Frederick saw +30% with a lifetime plan added." }
+        { "b": "Paywall view rate", "p": "Do people reach the ask?" },
+        { "b": "Trial start rate", "p": "Does the offer land?" },
+        { "b": "Trial to paid", "p": "Did the trial show the value?" },
+        { "b": "Revenue per install", "p": "The number that decides each test" },
+        { "b": "Refunds and tickets", "p": "The cost the dashboard hides" }
       ]
     }
   ],
-  "sign": "Show it. Price it. Catch the exit.",
-  "x": "23 paywall experiments from app builders, on 1 page.\n\nThe pattern: structure moves more money than price.\n\nAnnual shown first: 60% → 80% pick annual.\nFree trial vs discount: +140% revenue.\nExit offer: $2,700 saved.\n\nEvery number links to its source:"
+  "sign": "Layout first. 1 change. Watch revenue.",
+  "x": "The paywall A/B tests to run first, on 1 page.\n\nPlan order. Trial or discount. Extras. The exit offer. Number of plans. Length by country.\n\nWhat to compare, what to watch, and what to skip:"
 }
