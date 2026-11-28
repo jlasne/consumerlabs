@@ -70,7 +70,7 @@ for (const group of g.lessons_by_topic || []) {
     }
     experiments.push({
       change: clean(l.lesson),
-      result: '',
+      result: clean(l.result),
       topic: slug || 'building',
       quote: clean(l.quote),
       date: iso(l.date),
