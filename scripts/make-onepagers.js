@@ -1,4 +1,5 @@
-// Renders every one-pager to static/onepagers/<slug>.png (1200px wide, 2x) for X and the cards.
+// Renders every one-pager to static/onepagers/<slug>.png (1200px wide, 2x) for X and the cards,
+// and to static/onepagers/<slug>.pdf (1 page, same size) for the download button.
 // Run after a build, on a machine with Playwright:
 //   node scripts/build.js && node scripts/make-onepagers.js && node scripts/build.js
 import { createServer } from 'node:http';
@@ -30,8 +31,12 @@ for (const slug of slugs) {
   await page.goto(`http://127.0.0.1:4499/poster/${slug}`, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
   await page.locator('#poster').screenshot({ path: join(OUT, `${slug}.png`) });
+  // The same poster as 1 PDF page, exactly its size, in screen styles.
+  await page.emulateMedia({ media: 'screen' });
+  const h = Math.ceil(await page.locator('#poster').evaluate((el) => el.getBoundingClientRect().height));
+  await page.pdf({ path: join(OUT, `${slug}.pdf`), width: '1200px', height: `${h + 2}px`, printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 }, pageRanges: '1' });
   await page.close();
-  console.log(`✓ static/onepagers/${slug}.png`);
+  console.log(`✓ static/onepagers/${slug}.png and .pdf`);
 }
 await browser.close();
 server.close();
