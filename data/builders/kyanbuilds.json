@@ -1,0 +1,209 @@
+{
+  "name": "Kyan Santiago-Callin",
+  "handle": "kyanbuilds",
+  "asof": "2026-11-28",
+  "one": "Built ToneAdapt, a guitar tone matching app, in 3 days as a college student. Grows it with organic UGC and Meta ads.",
+  "teaser": "From 150 followers to an $84K month on organic UGC: 10 creators, 9 formats and every post tested as an ad.",
+  "best": { "value": "$84K", "what": "in October 2026 on ToneAdapt", "date": "2026-11-27", "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story" },
+  "stats": [],
+  "apps": [
+    { "name": "ToneAdapt", "category": "Guitar tone matching", "status": "live", "revenue": "About $84K in October 2026", "date": "2026-11-27", "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story" },
+    { "name": "New app", "category": "", "status": "live", "revenue": "On pace for $10K this month", "date": "2026-11-18", "url": "https://x.com/kyanbuilds/status/2122910291138638301" }
+  ],
+  "products": [
+    { "name": "Cartoon video generator", "kind": "tool", "note": "animated videos made with Claude", "status": "live", "revenue": "", "date": "2026-11-23", "url": "https://x.com/kyanbuilds/status/2124870490808623356" }
+  ],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "A broke computer science student who did UGC deals for other apps, then built ToneAdapt in 3 days. His own videos took it to $12K a month, then 3 creators copying his formats took it to about $40K.",
+    "urls": [
+      "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story",
+      "https://x.com/kyanbuilds/status/2116897308600139917"
+    ]
+  },
+  "now": {
+    "summary": "About 10 UGC creators post 1 to 3 videos a day from a bank of 9 formats. Every organic video goes into a shared folder and gets tested as a Meta ad. He also runs influencers, an Android version and new apps.",
+    "urls": [
+      "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story",
+      "https://x.com/kyanbuilds/status/2121382170912571637"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Tested 3 price pairs with no trial: $35/yr and $9/wk, $40/yr and $10/wk, $60/yr and $20/mo",
+      "result": "The cheapest converted best, but higher prices earned more per user",
+      "key": "",
+      "topic": "paywall",
+      "app": "ToneAdapt",
+      "quote": "The conversion was the best with the $35 and $9 paywall with no trial, but the average revenue per user ended up being better with $40 a year and $10 a week with no trial. And now $60 a year and $20 a month has a lower conversion rate, but the average revenue per user is a lot higher.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Showed paid-ad users and organic users different paywalls",
+      "result": "Each group converts better on its own paywall, in his words",
+      "key": "",
+      "topic": "paywall",
+      "app": "ToneAdapt",
+      "quote": "With paid users, I try and send users to paywalls with less free trials. Users who come organically will get shown different paywalls, maybe with free trials or different pricing.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Moved from full-screen paywalls to a bottom-sheet paywall with 2 plans",
+      "result": "The bottom sheet worked a little better",
+      "key": "",
+      "topic": "paywall",
+      "app": "ToneAdapt",
+      "quote": "I kind of found out the bottom sheet usually just ends up working a little bit better.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Tested a $9.99 weekly plan next to a $60 annual plan",
+      "result": "Some weekly users paid about $300 over 30 weeks",
+      "key": "$300",
+      "topic": "paywall",
+      "app": "ToneAdapt",
+      "quote": "One of the weekly prices I have tested is $9.99/week. Some users have paid ~$300 over the past 30 weeks while the annual plan is only $60",
+      "date": "2026-11-20",
+      "url": "https://x.com/kyanbuilds/status/2123889379835867488"
+    },
+    {
+      "change": "Tested $29.99 against $39.99",
+      "result": "$29.99 won",
+      "key": "$29.99",
+      "topic": "paywall",
+      "app": "ToneAdapt",
+      "quote": "i tested 29.99 and 39.99, 29.99 won",
+      "date": "2026-08-31",
+      "url": "https://x.com/kyanbuilds/status/2094433229763957047"
+    },
+    {
+      "change": "Made his own videos showing the app, starting from an account with 150 followers",
+      "result": "$12K a month from his own videos, a little over a month in",
+      "key": "$12K",
+      "topic": "content",
+      "app": "ToneAdapt",
+      "quote": "I got it to around like $12,000 a month in revenue completely with my own UGC.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Hired 3 UGC creators to post his winning formats every day",
+      "result": "About $40K a month with him and 3 creators",
+      "key": "$40K",
+      "topic": "content",
+      "app": "ToneAdapt",
+      "quote": "With myself posting and those three UGC creators, I got it to, I believe, around like $40,000 a month in revenue.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Gave creators a Notion brief of 9 formats, each with 3 example videos to copy as closely as possible",
+      "result": "",
+      "key": "",
+      "topic": "content",
+      "app": "ToneAdapt",
+      "quote": "There's three example videos of videos that they should try and copy literally as closely as possible.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Paid creators $500 to $850 a month for about 30 videos, plus view bonuses from 50K views",
+      "result": "",
+      "key": "",
+      "topic": "content",
+      "app": "ToneAdapt",
+      "quote": "$50 if one video hits 50,000 views, $75 if one video hits 100,000 views, $300 if a video hits 500,000 views, and $600 if it hits a million views.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Had creators upload every organic video to a shared folder, then tested them as Meta ads",
+      "result": "75% of his winning ads come from organic creator posts",
+      "key": "75%",
+      "topic": "ads",
+      "app": "ToneAdapt",
+      "quote": "I'd say 75% of my winning ads just come straight from UGC posts that my creators have made.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Ran a weekly ad testing day: many new videos in 1 ad set at $100 to $300 a day",
+      "result": "A couple of winners from each test, in his words",
+      "key": "",
+      "topic": "ads",
+      "app": "ToneAdapt",
+      "quote": "Anywhere from a hundred to $300 a day is a good portion to kind of test with. Usually, you'll be able to find like a couple winners from that.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Compared Meta ads by clicks against purchases",
+      "result": "A 19% click rate ad had no purchases. A 1.5% click rate ad hit 4x return",
+      "key": "4x",
+      "topic": "ads",
+      "app": "ToneAdapt",
+      "quote": "One of my ads has 14k clicks and a 19% CTR and NO purchases Meanwhile another one of my ads has 30 clicks and a 1.5% CTR, yet already at 4x ROAS",
+      "date": "2026-11-24",
+      "url": "https://x.com/kyanbuilds/status/2125341490121499003"
+    },
+    {
+      "change": "Launched on Android with paid ads on the videos already winning on iOS",
+      "result": "$25K in the first 5 weeks",
+      "key": "$25K",
+      "topic": "app-store",
+      "app": "ToneAdapt",
+      "quote": "Marketing I did to bring in $25K in the first 5 weeks of my Android launch: 1. Paid ads on creatives that were already winning on iOS",
+      "date": "2026-11-13",
+      "url": "https://x.com/kyanbuilds/status/2121382170912571637"
+    },
+    {
+      "change": "Put sign-in right before the personalized result, after the questions and the demo",
+      "result": "Less drop-off than asking first. He now advises no sign-in at all",
+      "key": "",
+      "topic": "onboarding",
+      "app": "ToneAdapt",
+      "quote": "If you have an account registration page in your onboarding for your app, you're going to experience at least a 5% drop off just from having that screen.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Showed the gap between the song's gear and the user's gear, then the fix, right before the paywall",
+      "result": "",
+      "key": "",
+      "topic": "onboarding",
+      "app": "ToneAdapt",
+      "quote": "It shows you the problem. Their rig isn't yours, right? The same settings won't allow you to sound like that song on your gear.",
+      "date": "2026-11-27",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "change": "Posted animated cartoon videos made with Claude",
+      "result": "Strong as ads and as organic posts, in his words",
+      "key": "",
+      "topic": "content",
+      "app": "ToneAdapt",
+      "quote": "not only do they do insane as ads they go fucking CRAZY as organic posts as well",
+      "date": "2026-11-22",
+      "url": "https://x.com/kyanbuilds/status/2124637740536897697"
+    },
+    {
+      "change": "Waited until the app was doing well before building in public",
+      "result": "Worth it for a unique app, in his words",
+      "key": "",
+      "topic": "building",
+      "app": "ToneAdapt",
+      "quote": "For me it has been worth it, because I waited until my app was doing well Since my app is completely unique, if I was building in public from day 1, i could have gotten cooked",
+      "date": "2026-11-24",
+      "url": "https://x.com/kyanbuilds/status/2125342156328182187"
+    }
+  ],
+  "tools": [
+    { "name": "Superwall", "category": "payments", "quote": "", "url": "https://x.com/kyanbuilds/status/2125363097640587600" },
+    { "name": "RevenueCat", "category": "payments", "quote": "", "url": "https://x.com/kyanbuilds/status/2055481745500487704" },
+    { "name": "Claude", "category": "AI", "quote": "", "url": "https://x.com/kyanbuilds/status/2124863285572813208" }
+  ]
+}

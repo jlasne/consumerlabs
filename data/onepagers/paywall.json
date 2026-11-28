@@ -7,34 +7,115 @@
   "title": "Test the paywall <em>before the price.</em>",
   "one": "The A/B tests to run on your paywall, in order, with what to compare and what to watch.",
   "lede": "Builders earned more by changing how the paywall looks than by changing the number on it. Here is what to test, in what order, and how to read the result.",
-  "cite": "Built from 23 paywall experiments shared by app builders and RevenueCat's State of Subscription Apps 2026.",
+  "cite": "Built from 28 paywall experiments shared by app builders, a founder interview on the Superwall Podcast and RevenueCat's State of Subscription Apps 2026.",
   "stats": [
-    { "big": "Layout", "label": "Test it before the price", "sub": "Order, plans and extras move more money" },
-    { "big": "1", "label": "Change per test", "sub": "Or you won't know what worked" },
-    { "big": "Annual", "label": "Shown first", "sub": "Monthly one tap away" },
-    { "big": "Exit", "label": "Catch people who leave", "sub": "An offer when they close checkout" }
+    {
+      "big": "Layout",
+      "label": "Test it before the price",
+      "sub": "Order, plans and extras move more money"
+    },
+    {
+      "big": "1",
+      "label": "Change per test",
+      "sub": "Or you won't know what worked"
+    },
+    {
+      "big": "Annual",
+      "label": "Shown first",
+      "sub": "Monthly one tap away"
+    },
+    {
+      "big": "Exit",
+      "label": "Catch people who leave",
+      "sub": "An offer when they close checkout"
+    }
   ],
   "sections": [
     {
-      "title": "6 A/B tests to run first",
+      "title": "7 A/B tests to run first",
       "kind": "table",
-      "cols": ["Test", "A", "B", "Watch"],
+      "cols": [
+        "Test",
+        "A",
+        "B",
+        "Watch"
+      ],
       "rows": [
-        { "cells": ["Plan order", "Monthly first", "Annual first, monthly one tap away", "Share of buyers picking annual"] },
-        { "cells": ["Trial or discount", "Discounted first month", "Free trial", "Revenue per install"] },
-        { "cells": ["Extras", "Subscription plus add-ons, like credit packs", "Subscription only", "New subscription revenue"] },
-        { "cells": ["The exit", "Nothing when they leave", "A lifetime offer or a short free pass", "Revenue from people who closed checkout"] },
-        { "cells": ["Number of plans", "Weekly and yearly", "Weekly, monthly and yearly", "Revenue per buyer"] },
-        { "cells": ["Length by country", "Short paywall", "Long, detailed paywall", "Revenue in each country"] }
+        {
+          "cells": [
+            "Plan order",
+            "Monthly first",
+            "Annual first, monthly one tap away",
+            "Share of buyers picking annual"
+          ]
+        },
+        {
+          "cells": [
+            "Traffic source",
+            "1 paywall for everyone",
+            "Ad users: fewer free trials. Organic users: lower price, maybe a trial",
+            "Revenue per install, for each source"
+          ]
+        },
+        {
+          "cells": [
+            "Trial or discount",
+            "Discounted first month",
+            "Free trial",
+            "Revenue per install"
+          ]
+        },
+        {
+          "cells": [
+            "Extras",
+            "Subscription plus add-ons, like credit packs",
+            "Subscription only",
+            "New subscription revenue"
+          ]
+        },
+        {
+          "cells": [
+            "The exit",
+            "Nothing when they leave",
+            "A lifetime offer or a short free pass",
+            "Revenue from people who closed checkout"
+          ]
+        },
+        {
+          "cells": [
+            "Number of plans",
+            "Weekly and yearly",
+            "Weekly, monthly and yearly",
+            "Revenue per buyer"
+          ]
+        },
+        {
+          "cells": [
+            "Style",
+            "Full-screen paywall",
+            "Bottom sheet with 2 plans",
+            "Conversion and revenue per buyer"
+          ]
+        }
       ]
     },
     {
       "title": "Tips that held up",
       "kind": "cards",
       "items": [
-        { "h": "Price from how long they stay", "p": "Users who churn after 3 weeks should find the yearly plan worth more than 3 weeks of weekly. Set the gap from your own churn." },
-        { "h": "Price each country", "p": "Start from one price ladder, then scale it to each country's spending power. Translate the store page with it." },
-        { "h": "Show it at the high point", "p": "Put the paywall right after the user sees their result in onboarding. Ask before that moment and they leave.", "dark": true }
+        {
+          "h": "Price from how long they stay",
+          "p": "Users who churn after 3 weeks should find the yearly plan worth more than 3 weeks of weekly. Set the gap from your own churn."
+        },
+        {
+          "h": "Test a higher price",
+          "p": "A higher price can convert a little less and still earn more per buyer. It also lets paid ads pay back on day 1."
+        },
+        {
+          "h": "Show it at the high point",
+          "p": "Put the paywall right after the user sees their result in onboarding. Ask before that moment and they leave.",
+          "dark": true
+        }
       ]
     },
     {
@@ -42,11 +123,26 @@
       "kind": "steps",
       "half": true,
       "items": [
-        { "b": "Change 1 thing.", "p": "Two changes at once hide the winner." },
-        { "b": "Judge on revenue per install.", "p": "A higher conversion can still earn less." },
-        { "b": "Wait for enough buyers.", "p": "Stop on day 2 and you pick noise." },
-        { "b": "Ship tests fast.", "p": "Aim for several a month, not one a quarter." },
-        { "b": "Watch refunds and tickets.", "p": "A price test is a support test too." }
+        {
+          "b": "Change 1 thing.",
+          "p": "Two changes at once hide the winner."
+        },
+        {
+          "b": "Judge on revenue per install.",
+          "p": "A higher conversion can still earn less."
+        },
+        {
+          "b": "Wait for enough buyers.",
+          "p": "Stop on day 2 and you pick noise."
+        },
+        {
+          "b": "Ship tests fast.",
+          "p": "Aim for several a month, not one a quarter."
+        },
+        {
+          "b": "Watch refunds and tickets.",
+          "p": "A price test is a support test too."
+        }
       ]
     },
     {
@@ -54,24 +150,51 @@
       "kind": "kill",
       "half": true,
       "items": [
-        { "b": "Cut the price to fix weak sales.", "p": "Discounts brought complaints, quick quits and refunds." },
-        { "b": "Add a plan without a test.", "p": "A new weekly plan lowered revenue per user." },
-        { "b": "Copy one design everywhere.", "p": "The same long paywall won in one country and lost in another." },
-        { "b": "Test button colors first.", "p": "Start with the big levers above." }
+        {
+          "b": "Cut the price to fix weak sales.",
+          "p": "Discounts brought complaints, quick quits and refunds."
+        },
+        {
+          "b": "Price weekly above a coffee.",
+          "p": "A bigger weekly charge on the bank statement gets cancelled faster."
+        },
+        {
+          "b": "Add a plan without a test.",
+          "p": "A new weekly plan lowered revenue per user."
+        },
+        {
+          "b": "Copy one design everywhere.",
+          "p": "The same long paywall won in one country and lost in another."
+        }
       ]
     },
     {
       "title": "What to watch",
       "kind": "score",
       "items": [
-        { "b": "Paywall view rate", "p": "Do people reach the ask?" },
-        { "b": "Trial start rate", "p": "Does the offer land?" },
-        { "b": "Trial to paid", "p": "Did the trial show the value?" },
-        { "b": "Revenue per install", "p": "The number that decides each test" },
-        { "b": "Refunds and tickets", "p": "The cost the dashboard hides" }
+        {
+          "b": "Paywall view rate",
+          "p": "Do people reach the ask?"
+        },
+        {
+          "b": "Trial start rate",
+          "p": "Does the offer land?"
+        },
+        {
+          "b": "Trial to paid",
+          "p": "Did the trial show the value?"
+        },
+        {
+          "b": "Revenue per install",
+          "p": "The number that decides each test"
+        },
+        {
+          "b": "Refunds and tickets",
+          "p": "The cost the dashboard hides"
+        }
       ]
     }
   ],
   "sign": "Layout first. 1 change. Watch revenue.",
-  "x": "The paywall A/B tests to run first, on 1 page.\n\nPlan order. Trial or discount. Extras. The exit offer. Number of plans. Length by country.\n\nWhat to compare, what to watch, and what to skip:"
+  "x": "The paywall A/B tests to run first, on 1 page.\n\nPlan order. Paywalls by traffic source. Trial or discount. Extras. The exit offer. Number of plans. Bottom sheet vs full screen.\n\nWhat to compare, what to watch, and what to skip:"
 }

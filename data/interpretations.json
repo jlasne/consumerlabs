@@ -1821,5 +1821,226 @@
    "Compare how many new users return after the change against your current churn, cohort by cohort."
   ],
   "model": "anthropic/claude-sonnet-5.5"
+ },
+ "95ac6b4f47b2": {
+  "advice": "Post your own videos showing the app, even if your account is small.",
+  "why": "Videos made by the founder show the app in use and reach people without paid ads. A small following did not stop it, since the content itself carried the reach.",
+  "do": "Do film short videos that show the app doing its job, and post them from your own account.",
+  "dont": "Don't wait for a big following or a polished production before you start posting.",
+  "try_if": "Try it if your app has a clear visual payoff you can show on screen in a few seconds.",
+  "steps": [
+   "Pick one clear thing your app does and film yourself using it.",
+   "Post a video every day for a few weeks from your own account.",
+   "Track which videos bring installs and revenue, then make more like them."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "c797236f8edc": {
+  "advice": "Test your creators' organic posts as paid ads before commissioning separate ad creative.",
+  "why": "Organic posts already show what hooks and formats hold attention. Running them as ads lets real audience behavior pick winners, so you spend less guessing.",
+  "do": "Do ask every creator to upload each organic video to one shared folder, then run them as Meta ads.",
+  "dont": "Don't pick favorites by gut feel or only test the posts that did well organically, since winners may surprise you.",
+  "try_if": "Try it if you already work with UGC creators and pay for separate ad creative.",
+  "steps": [
+   "Create a shared folder and ask every creator to upload each organic video there.",
+   "Pick a batch of those videos and set them up as Meta ads.",
+   "Review results, mark the winners, and note what hooks or formats they share."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "a8403d59b34d": {
+  "advice": "Hire a few UGC creators to post your proven content formats every day.",
+  "why": "Your winning formats already work, so more people posting them means more daily reach without you making every video. Volume on a proven format adds up.",
+  "do": "Do hand creators a format that already performed well for you, then have them post it daily alongside your own posts.",
+  "dont": "Don't hire creators before you have a winning format, or you will pay for volume that has nothing proven to repeat.",
+  "try_if": "Try it if you already have a content format that reliably brings in installs and you are the only one posting.",
+  "steps": [
+   "Pick your best performing format and write down what makes it work.",
+   "Brief three creators with clear examples of that format and a daily posting expectation.",
+   "Track installs and revenue from the creator posts against your own, then keep the ones that perform."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f2dc8695b5a6": {
+  "advice": "Judge Meta ads by purchases and return, not by click rate or click volume.",
+  "why": "Clicks only show an ad got attention. The low-click ad likely drew people who wanted to buy, while the high-click ad drew curious tappers who never paid.",
+  "do": "Do rank each ad by purchases and return on ad spend before deciding which one gets more budget.",
+  "dont": "Don't scale an ad just because its click rate looks great, since 14k clicks produced no purchases here.",
+  "try_if": "Try it if you run Meta ads for an app and your best-looking click rate is not bringing in paying users.",
+  "steps": [
+   "Open your Meta ads report and add purchases and return on ad spend as columns.",
+   "Sort your ads by return instead of click rate and compare the top and bottom.",
+   "Shift budget toward ads with purchases, and pause ads that get many clicks but no buyers."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "64dbb4d4c30f": {
+  "advice": "Test a weekly plan beside your annual plan and track long-term revenue per user.",
+  "why": "Weekly subscribers who stay keep paying every week, so their total can pass the annual price. Here, some weekly users paid about $300 over 30 weeks, while the annual plan costs $60.",
+  "do": "Do compare total revenue per subscriber over many weeks, not just the price people see first.",
+  "dont": "Don't assume every weekly user will stay. The result covers only some users, not everyone.",
+  "try_if": "Try it if your app gives value people come back for week after week.",
+  "steps": [
+   "Add a weekly plan next to your current annual plan on the paywall.",
+   "Group new subscribers by plan and track their cumulative revenue week by week.",
+   "Compare weekly payers with annual buyers over time before choosing which plan to push."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "9136444132b2": {
+  "advice": "Test a lower price point against your current one before raising it.",
+  "why": "Kyan tested $29.99 against $39.99 and $29.99 won. A lower price may bring in enough extra buyers to beat the higher price per sale. The size of the win was not shared, so watch revenue per paywall viewer.",
+  "do": "Do compare revenue per paywall viewer for both prices, not just how many people subscribe.",
+  "dont": "Don't assume $29.99 will win in your app without running your own split test.",
+  "try_if": "Try it if your paywall conversion feels low and you have never tested a lower price.",
+  "steps": [
+   "Pick your current price and one lower price to test against it.",
+   "Split new paywall viewers evenly between the two prices and change nothing else.",
+   "Compare revenue per viewer and subscriber count, then keep the price that earns more."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "b92a298be4e2": {
+  "advice": "Reuse your best-performing iOS video ads when you launch on Android.",
+  "why": "Creatives that already won on iOS have proof they hold attention, so you skip guessing and start Android spend with a tested message.",
+  "do": "Do pick the videos that already won on iOS and run them as paid ads on day one of your Android launch.",
+  "dont": "Don't assume every iOS winner will work the same on Android without watching its results closely.",
+  "try_if": "Try it if you already have iOS video ads that perform well and are about to launch on Android.",
+  "steps": [
+   "List your top performing iOS video creatives and note which ones clearly beat the rest.",
+   "Set up Android paid campaigns using those same videos as your first creatives.",
+   "Track results per video for the first weeks and shift budget toward the Android winners."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "caa29ec40390": {
+  "advice": "Judge paywall prices by revenue per user, not by conversion rate alone.",
+  "why": "The cheapest pair got the most buyers, but higher prices brought in more money from each user. Fewer conversions can still mean more total revenue.",
+  "do": "Do compare average revenue per user across every price pair before picking a winner.",
+  "dont": "Don't crown the price with the highest conversion rate without checking what each user is worth.",
+  "try_if": "Try it if your paywall has no trial and you have only tested one or two price points.",
+  "steps": [
+   "Pick two or three price pairs to test, including one clearly higher than your current price.",
+   "Run each pair with no trial so the price is the only change.",
+   "Track both conversion rate and average revenue per user for each pair, then choose the higher earner."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "fab0faab0434": {
+  "advice": "Pick one day a week to test many new ad videos in one ad set.",
+  "why": "Putting many new videos into a single ad set with a fixed daily budget lets them compete side by side. That surfaces a few clear winners without spreading spend across many setups.",
+  "do": "Do load a batch of new videos into one ad set and spend $100 to $300 a day on it.",
+  "dont": "Don't scale spend or judge the whole test on one video before the batch has had its testing day.",
+  "try_if": "Try it if you already make ad videos and want a steady way to find new ones worth running.",
+  "steps": [
+   "Pick one weekday as your fixed ad testing day and block time to prepare videos.",
+   "Make a batch of new videos and put them all in one ad set.",
+   "Set the daily budget between $100 and $300, then pick the couple of winners to keep running."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "cfc4ca44d877": {
+  "advice": "Show users the gap between their setup and the goal, then your fix, before the paywall.",
+  "why": "The gap makes the problem personal and concrete. When the fix appears right after, the paywall reads as the way to close that gap.",
+  "do": "Do show the mismatch using the user's own setup, then present your app as the fix on the next screen.",
+  "dont": "Don't show a generic problem that could apply to anyone, or the gap will not feel real.",
+  "try_if": "Try it if your app helps users reach a result that depends on their own gear, setup, or starting point.",
+  "steps": [
+   "Pick one input from onboarding that shapes the user's result, like their gear or current level.",
+   "Write a screen that compares that input to the target result and names the gap plainly.",
+   "Add a follow-up screen showing how your app closes the gap, placed right before the paywall."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "e8446f3b814e": {
+  "advice": "Cut the sign-in screen from onboarding, or move it right before the personalized result.",
+  "why": "Asking for an account before showing value makes people leave. After the questions and demo, users have put in effort and want the result, so fewer drop. Kyan now finds even that screen costs users.",
+  "do": "Do let people finish the questions and see the demo before you ask for any account details.",
+  "dont": "Don't assume a late sign-in is harmless, since Kyan says the screen alone can cost at least 5% of users.",
+  "try_if": "Try it if your app asks for an account early and gives a personalized result at the end of onboarding.",
+  "steps": [
+   "List every onboarding screen and mark the ones that ask people to register or sign in.",
+   "Move sign-in to just before the personalized result, after the questions and the demo.",
+   "Test removing sign-in entirely, then compare how many people finish onboarding in each version."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "fa07b21c3c87": {
+  "advice": "Show paid-ad users and organic users different paywalls, then compare conversion by source.",
+  "why": "Users from paid ads and users who find you organically arrive with different intent and price tolerance. One paywall rarely fits both, so splitting them lets each group see the offer that suits it.",
+  "do": "Do send paid-ad users to a paywall with fewer free trials, and test trials or different pricing on organic users.",
+  "dont": "Don't assume his split works for your app without testing it, since the exact conversion lift was not shared.",
+  "try_if": "Try it if you buy ads and also get organic installs, and one paywall converts both groups unevenly.",
+  "steps": [
+   "Segment new users by install source: paid ads versus organic, using your attribution tool.",
+   "Build a second paywall for paid users with fewer free trials, and keep a trial version for organic users.",
+   "Compare conversion for each source on its own paywall, and watch it against your ad spend before keeping the split."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "ada0877377c1": {
+  "advice": "Test a bottom-sheet paywall with two plans against your full-screen paywall.",
+  "why": "A bottom sheet keeps the app visible behind it, so the ask feels lighter. Two plans also mean fewer choices to weigh before deciding.",
+  "do": "Do run the bottom sheet and the full-screen paywall side by side and compare conversion over the same period.",
+  "dont": "Don't expect a big jump, since the result was only a little better and may not hold in every app.",
+  "try_if": "Try it if your full-screen paywall feels heavy or you offer more than two plans.",
+  "steps": [
+   "Pick your current full-screen paywall as the control and note its conversion rate.",
+   "Build a bottom-sheet version that shows just 2 plans and keeps the app visible behind it.",
+   "Split traffic evenly, run both for the same period, and compare conversion before choosing."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "fb987355f816": {
+  "advice": "If your app is truly unique, delay building in public until it shows traction.",
+  "why": "A unique app is easy to copy, so sharing early can hand your idea to others. Waiting let Kyan share once the app was already doing well.",
+  "do": "Do decide up front what traction means for your app, then start sharing publicly once you reach it.",
+  "dont": "Don't copy this if your app is easy to find elsewhere, since secrecy may only cost you early attention.",
+  "try_if": "Try it if your app has a distinct idea that others could clone quickly.",
+  "steps": [
+   "Write down what makes your app unique and how easily a competitor could copy it.",
+   "Set one clear sign of doing well that tells you when to start sharing.",
+   "Keep building quietly until you hit that sign, then share your progress and what you learned."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "3587ddca1259": {
+  "advice": "Give creators a few proven example videos and ask them to copy each one closely.",
+  "why": "Examples remove guesswork. Creators see exactly what a working video looks like, so they spend less effort on ideas and more on matching a format that already performs.",
+  "do": "Do group your briefs by format and attach three real example videos to each, with a clear ask to match them closely.",
+  "dont": "Don't send a vague brief with only written guidelines and expect creators to guess the style you want.",
+  "try_if": "Try it if you pay creators to make videos for your app and each one is currently inventing their own style.",
+  "steps": [
+   "List the video formats you want and pick the ones that have worked for you or others.",
+   "Collect three example videos for each format and put them in a shared doc.",
+   "Ask creators to copy one example closely, then track which formats you want more of."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "1de20c137fe8": {
+  "advice": "Test animated cartoon videos as both a paid ad and an organic post.",
+  "why": "Cartoon videos give viewers something fun to watch, so they work as native content and as ads. One asset can do two jobs, which stretches your creative budget.",
+  "do": "Do post the same cartoon organically first, then put paid spend behind the version that gets attention.",
+  "dont": "Don't assume his result will repeat for you; he shared no numbers, so measure your own views and installs.",
+  "try_if": "Try it if you lack a video budget and want one creative to serve both ads and organic posting.",
+  "steps": [
+   "Write a short, simple cartoon script around one problem or moment your app solves.",
+   "Use Claude to help build the animated video, then keep it short and easy to follow.",
+   "Post it organically and as an ad, then compare views, watch time and installs for each."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "cd5d05a73010": {
+  "advice": "Pair a flat monthly creator fee with bonuses that reward videos that break out.",
+  "why": "The base pay covers steady posting of about 30 videos a month. Bonuses at view milestones add upside only when a video travels far, so creators have a reason to chase hits. The result was not shared, so treat this as a pay design to test.",
+  "do": "Do set a base fee for steady posting and add tiered bonuses at clear view milestones.",
+  "dont": "Don't copy the exact bonus amounts without checking what a view or install is worth to your app.",
+  "try_if": "Try it if you run a consumer app that grows through short videos and can track views per creator.",
+  "steps": [
+   "Set a monthly base fee and a video count you expect from each creator.",
+   "Add two or three view milestones with rising bonuses, starting above your usual video views.",
+   "Track installs per video and total creator spend, then check whether bonuses are paying off."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
  }
 }
