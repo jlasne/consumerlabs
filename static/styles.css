@@ -1094,3 +1094,4 @@ a.op-src:hover { color:#141413; text-decoration:underline; }
 @media (max-width:380px) { .home .hero-h { --h:9vw; } }
 @media (max-width:345px) { .nav > a:not(.btn) { display:none; } }
 .home .hero-lab .hero-h + .hero-join { margin-top:clamp(20px,3vw,30px); }
+.op-list.steps { text-align:left; margin:0; }
