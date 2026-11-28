@@ -38,7 +38,11 @@ async function call(name, args) {
 }
 
 // Public links the folder does not store yet.
-const LINKS = { 'State of Subscription Apps 2026': 'https://www.revenuecat.com/state-of-subscription-apps/' };
+const LINKS = {
+  'State of Subscription Apps 2026': 'https://www.revenuecat.com/state-of-subscription-apps/',
+  'Kyan Santiago-Callin (@kyanbuilds): experiments in consumer apps': 'https://www.consumerlabs.app/kyanbuilds',
+  'consumerlabs.app: every experiment and the email list playbook (Part 1 of 16)': 'https://www.consumerlabs.app/'
+};
 
 const norm = (s) => String(s || '').toLowerCase().replace(/^@/, '').replace(/[^a-z0-9]+/g, '');
 const words = (s) => new Set(String(s || '').toLowerCase().match(/[a-z0-9$%]{3,}/g) || []);
