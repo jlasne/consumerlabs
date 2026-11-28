@@ -19,8 +19,8 @@ async function call(name, args) {
       });
       const raw = await res.text();
       const json = JSON.parse(raw.slice(raw.indexOf('{')));
-      if (json.error) throw new Error(json.error.message);
-      const text = (json.result?.content || []).map((c) => c.text || '').join('\n');
+      const text = json.error ? String(json.error.message || '') : (json.result?.content || []).map((c) => c.text || '').join('\n');
+      // The rate limit can come back as an error or as text: wait and retry either way.
       const wait = text.match(/Rate limit reached.*?(\d+) seconds/);
       if (wait) {
         console.log(`  rate limit: waiting ${wait[1]}s`);
@@ -28,6 +28,7 @@ async function call(name, args) {
         attempt = 0;
         continue;
       }
+      if (json.error) throw new Error(json.error.message);
       return text;
     } catch (e) {
       if (attempt >= 4) throw e;
