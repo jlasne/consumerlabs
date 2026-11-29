@@ -8,22 +8,62 @@
       "title": "I spent $2,000 on Apple Ads this month: what I learned and what I'm changing next",
       "url": "",
       "kind": "post"
+    },
+    {
+      "date": "2026-11-27",
+      "author": "Kyan Santiago-Callin",
+      "title": "He Went From Broke College Student to an $84K/Month App (The Superwall Podcast)",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story",
+      "kind": "video"
+    },
+    {
+      "date": "2026-11-29",
+      "author": "Adrian Partain",
+      "title": "The app growth iceberg (level 6 from Pep AI's own tests and data)",
+      "url": "",
+      "kind": "post"
+    },
+    {
+      "date": "2026-11-18",
+      "author": "Mekka Okereke, Google Play",
+      "title": "Elevating apps: New adaptive quality standards on Google Play",
+      "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards",
+      "kind": "report"
+    },
+    {
+      "date": "2026-11-29",
+      "author": "Jeremy Lasne",
+      "title": "Seasonal store screenshots",
+      "url": "",
+      "kind": "note"
     }
   ],
   "concepts": [
     {
       "slug": "apple-ads-tiered-campaign-structure",
       "evidence": [
-        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "Search Match had 7 installs per 1,000 impressions, ate a big part of the budget and did not pay for itself, so he paused it. One keyword on broad match showed up on unrelated searches, spent the most and never paid back.", "source": 0 }
+        {
+          "date": "2026-11-27",
+          "author": "Adrià Martinez",
+          "text": "Search Match had 7 installs per 1,000 impressions, ate a big part of the budget and did not pay for itself, so he paused it. One keyword on broad match showed up on unrelated searches, spent the most and never paid back.",
+          "source": 0
+        }
       ],
-      "data": ["Search Match: 7 installs per 1,000 impressions on a $2,000 month (Martinez, 2026-11-27)"]
+      "data": [
+        "Search Match: 7 installs per 1,000 impressions on a $2,000 month (Martinez, 2026-11-27)"
+      ]
     },
     {
       "slug": "apple-ads-ipm-installs-per-1000-impressions",
       "title": "Apple Ads: installs per 1,000 impressions is the metric that matters",
       "position": "Installs per 1,000 impressions (IPM) equals tap-through rate times conversion rate times 1,000. Apple shows ads with a low IPM less often and charges more for them. Read it per keyword, never per campaign, because the average hides the bad keywords. Split brand and generic keywords: brand always looks great. A low tap-through rate means the ad does not match the search. A low conversion rate means the product page does not convince.",
       "evidence": [
-        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "IPM is installs per 1,000 impressions. If your ad convinces few people, Apple shows it less and charges you more. Brand keywords ran at 175 to 390, generic keywords at 22 to 32: that is where the margin was going. His goal is 45 on generic keywords.", "source": 0 }
+        {
+          "date": "2026-11-27",
+          "author": "Adrià Martinez",
+          "text": "IPM is installs per 1,000 impressions. If your ad convinces few people, Apple shows it less and charges you more. Brand keywords ran at 175 to 390, generic keywords at 22 to 32: that is where the margin was going. His goal is 45 on generic keywords.",
+          "source": 0
+        }
       ],
       "data": [
         "Brand keywords: 175 to 390 installs per 1,000 impressions (Martinez, 2026-11-27)",
@@ -37,7 +77,12 @@
       "title": "Apple Ads: brand keywords are defense, not profit",
       "position": "Many people searching your app's name would install it anyway. Paying for brand keywords protects your own searches from competitors, but it does not make new money. The profit has to come from generic keywords, so judge the account on those.",
       "evidence": [
-        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "Many people searching your name would install anyway. I pay for brand to protect my own searches, not to make money. The real money has to come from generic keywords.", "source": 0 }
+        {
+          "date": "2026-11-27",
+          "author": "Adrià Martinez",
+          "text": "Many people searching your name would install anyway. I pay for brand to protect my own searches, not to make money. The real money has to come from generic keywords.",
+          "source": 0
+        }
       ],
       "data": [],
       "conflicts": []
@@ -47,9 +92,16 @@
       "title": "Apple Ads: one exact-match ad group per paying keyword",
       "position": "A handful of exact keywords bring the money and the rest eat the budget. Give each paying keyword its own exact-match ad group with its own custom product page that matches the search. Keep the old ad groups for discovery only, with a lower bid and the paying keywords as negatives. Remove every keyword with 0 payments, judge keywords on payments rather than installs, and raise the budget only once installs per 1,000 impressions go up.",
       "evidence": [
-        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "His changes for the same budget: 1 ad group per keyword, exact match, for the 10 keywords that bring paying users. Old ad groups only for discovery, with a lower bid and those 10 as negatives. Search Match paused and every keyword with 0 payments removed. Custom product pages just for ads, matching each search, with the same screenshots, a new cover and a new order. No budget increase until installs per 1,000 impressions go up. Results due on Dec 10.", "source": 0 }
+        {
+          "date": "2026-11-27",
+          "author": "Adrià Martinez",
+          "text": "His changes for the same budget: 1 ad group per keyword, exact match, for the 10 keywords that bring paying users. Old ad groups only for discovery, with a lower bid and those 10 as negatives. Search Match paused and every keyword with 0 payments removed. Custom product pages just for ads, matching each search, with the same screenshots, a new cover and a new order. No budget increase until installs per 1,000 impressions go up. Results due on Dec 10.",
+          "source": 0
+        }
       ],
-      "data": ["10 exact keywords brought the paying users in his account (Martinez, 2026-11-27)"],
+      "data": [
+        "10 exact keywords brought the paying users in his account (Martinez, 2026-11-27)"
+      ],
       "conflicts": []
     },
     {
@@ -57,12 +109,242 @@
       "title": "Apple Ads: check hidden search terms and impression share",
       "position": "Much of the spend can go to search terms Apple does not show in the main view. Open the Search Terms report to see what you really pay for, and check impression share to see how often your ad appears for your best keywords. A low share on paying keywords means budget is leaking to weaker searches.",
       "evidence": [
-        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "82% of my spend went to search terms Apple doesn't show you. I was showing up on only 0 to 6% of the searches for my best keywords. Open the Search Terms report to see what you're really paying for, and check impression share.", "source": 0 }
+        {
+          "date": "2026-11-27",
+          "author": "Adrià Martinez",
+          "text": "82% of my spend went to search terms Apple doesn't show you. I was showing up on only 0 to 6% of the searches for my best keywords. Open the Search Terms report to see what you're really paying for, and check impression share.",
+          "source": 0
+        }
       ],
       "data": [
         "82% of spend on search terms Apple does not show (Martinez, 2026-11-27)",
         "Impression share on his paying keywords: 0 to 6% (Martinez, 2026-11-27)"
       ],
+      "conflicts": []
+    },
+    {
+      "slug": "scaling-ugc-creator-strategy-from-one-win-dhgj7z",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "He got ToneAdapt to $12K a month with his own videos, then about $40K with 3 creators copying his formats, then about $84K with 10 creators posting 1 to 3 videos a day. Creators get a Notion brief of 9 formats, each with 3 example videos to copy as closely as possible, and post every video in a public Discord feedback channel before it goes live.",
+          "source": 1
+        }
+      ],
+      "data": [
+        "$12K/mo from his own videos, about $40K/mo with 3 creators, about $84K in October 2026 with 10 creators (Santiago-Callin, 2026-11-27)"
+      ]
+    },
+    {
+      "slug": "pair-a-flat-monthly-creator-fee-with-brea-y65yyw",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "He pays creators $500 to $850 a month for about 30 videos, plus view bonuses: $50 at 50,000 views, $75 at 100,000, $300 at 500,000 and $600 at 1 million. He adds a $5,000 bonus at 3 million views so creators aim to go viral, knowing almost nobody reaches it.",
+          "source": 1
+        }
+      ],
+      "data": [
+        "Creator base: $500 to $850 a month for about 30 videos (Santiago-Callin, 2026-11-27)"
+      ]
+    },
+    {
+      "slug": "test-creators-organic-posts-as-paid-ads-b-wfjeny",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "Every creator uploads every organic video to a shared Google Drive folder. Once a week he puts many of them in 1 new ad set at $100 to $300 a day and lets Meta pick. 75% of his winning ads come from organic creator posts, and a post with 5,000 views can run as a winning ad for about 2 months. He watches cost per acquisition, not CPM.",
+          "source": 1
+        }
+      ],
+      "data": [
+        "75% of winning Meta ads come from organic UGC posts (Santiago-Callin, 2026-11-27)"
+      ]
+    },
+    {
+      "slug": "ugc-format-talking-hook-then-demo",
+      "title": "UGC format: a talking hook, then a long demo",
+      "position": "Find the educational videos already explaining the painful way to do what your app does, copy their hook and format, then show the app doing it instead. A short talking hook names the result and the objections, and about 80% of the video is pure demo. Familiar songs everyone loves keep the video engaging.",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "He copied the hook and format of guitar tone tutorials and showed his app solving the problem instead. His sixth video got 604,000 views. Reaction formats played over Smells Like Teen Spirit and Everlong kept performing.",
+          "source": 1
+        }
+      ],
+      "data": [
+        "6th video: 604,000 views; first TikTok about the app: 282,000 views (Santiago-Callin, 2026-11-27)"
+      ],
+      "conflicts": []
+    },
+    {
+      "slug": "onboarding-create-the-gap-then-bridge-it",
+      "title": "Onboarding: create the gap, then bridge it right before the paywall",
+      "position": "After a few questions and an interactive mini demo, show the user the gap between what they want and what they have, explain how the app closes it, then show their personal result, social proof and the paywall. The mechanism screen is what most onboardings skip.",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "ToneAdapt asks a few questions, runs a mini demo, has the user search their own gear among 4,000 guitars and amps, then draws a diagram of where their tone differs from the song's and how the app fixes it. Social proof and the paywall come right after.",
+          "source": 1
+        }
+      ],
+      "data": [],
+      "conflicts": []
+    },
+    {
+      "slug": "sign-in-screen-costs-onboarding-drop-off",
+      "title": "A sign-in screen costs at least 5% of onboarding",
+      "position": "An account screen in onboarding loses users. If the app needs one, place it right before the personal result, when users have invested the most. Most consumer apps are better off with no sign-in at all.",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "If you have an account registration page in your onboarding, you're going to experience at least a 5% drop off just from having that screen. He placed his right before the personalized tone, and now advises no sign-in at all.",
+          "source": 1
+        }
+      ],
+      "data": [
+        "At least 5% drop-off from one sign-in screen (Santiago-Callin, 2026-11-27)"
+      ],
+      "conflicts": []
+    },
+    {
+      "slug": "paywalls-by-traffic-source",
+      "title": "Paywalls by traffic source: paid users and organic users differ",
+      "position": "Users from paid ads and users from organic videos convert best at different prices and trial setups. Send paid traffic to paywalls with fewer free trials and organic traffic to lower prices, sometimes with a trial, and test each group on its own.",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "With paid users, I try and send users to paywalls with less free trials. Users who come organically will get shown different paywalls, maybe with free trials or different pricing, usually lower.",
+          "source": 1
+        }
+      ],
+      "data": [],
+      "conflicts": []
+    },
+    {
+      "slug": "higher-price-lower-conversion-more-revenue",
+      "title": "A higher price can convert less and still earn more per user",
+      "position": "Judge price tests on revenue per user, not conversion. A higher annual price often loses a little conversion and earns far more, which also lets paid ads pay back on day 1. Weekly plans just under a coffee's price get cancelled less than ones at $10.",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "$35 a year and $9 a week converted best at 8.6%. $40 and $10 converted at 7.6% but earned more per user. $60 a year and $20 a month converts lower again with a much higher revenue per user, so his return on ad spend rises even at $20 to $25 per subscriber. Weekly prices of $6 to $7 stay under the threshold where people rush to cancel.",
+          "source": 1
+        }
+      ],
+      "data": [
+        "$35/yr + $9/wk: 8.6% conversion; $40/yr + $10/wk: 7.6% conversion, higher revenue per user (Santiago-Callin, 2026-11-27)"
+      ],
+      "conflicts": []
+    },
+    {
+      "slug": "bottom-sheet-paywall-beat-full-screen",
+      "title": "A bottom-sheet paywall with 2 plans beat full-screen paywalls",
+      "position": "A clean bottom sheet with an annual plan and a weekly or monthly plan converted a little better than full-screen paywalls packed with content.",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "I kind of found out the bottom sheet usually just ends up working a little bit better. He stopped running his full-screen paywalls.",
+          "source": 1
+        }
+      ],
+      "data": [],
+      "conflicts": []
+    },
+    {
+      "slug": "app-converts-better-than-website",
+      "title": "The mobile app converts far better than the website",
+      "position": "The same product sold as a website gets more visits but a fraction of the paying subscribers it gets as an App Store app. Being on the store adds trust.",
+      "evidence": [
+        {
+          "date": "2026-11-27",
+          "author": "Kyan Santiago-Callin",
+          "text": "I will get so many more visits to the website, like a fraction of the paying subscribers than I would get from the app. Since launching the app he stopped marketing the website.",
+          "source": 1
+        }
+      ],
+      "data": [],
+      "conflicts": []
+    },
+    {
+      "slug": "app-growth-iceberg",
+      "title": "The app growth iceberg: 6 levels of growth moves",
+      "position": "Growth moves stack in 6 levels, and the deeper the level, the fewer apps use it. Level 1, everyone knows: App Store screenshots, keywords in the title, a free trial, posting on TikTok. Level 2, most apps do: paywall after onboarding, a yearly plan, asking for ratings, Apple Search Ads, onboarding questions. Level 3, fewer apps do: ask their goal then why, a plan built from their answers, a trial reminder before billing, a rating prompt after a win. Level 4, apps that test: testing the paywall, a discount only on exit, win-back offers, testing screenshots, prices set per country. Level 5, few builders know: a custom product page per ad, web checkout in the US, referrals with offer codes, App Store in-app events. Level 6, from Pep AI's own data: sign-in as a pop-up, a paywall note from the team, a first win by day 3, a welcome screen that shows the app, tracking revenue per download.",
+      "evidence": [
+        {
+          "date": "2026-11-29",
+          "author": "Adrian Partain",
+          "text": "The app growth iceberg: the deeper you go, the fewer apps do it. Level 6 comes from Pep AI's own tests and data.",
+          "source": 2
+        }
+      ],
+      "data": [],
+      "conflicts": []
+    },
+    {
+      "slug": "custom-product-pages-as-a-conversion-lever",
+      "evidence": [
+        {
+          "date": "2026-11-29",
+          "author": "Adrian Partain",
+          "text": "A custom product page per ad sits at level 5 of the app growth iceberg: few builders use it.",
+          "source": 2
+        }
+      ],
+      "data": []
+    },
+    {
+      "slug": "referral-code-granting-premium-days-as-vi-p2s7n6",
+      "evidence": [
+        {
+          "date": "2026-11-29",
+          "author": "Adrian Partain",
+          "text": "Referrals with offer codes sit at level 5 of the app growth iceberg: few builders use them.",
+          "source": 2
+        }
+      ],
+      "data": []
+    },
+    {
+      "slug": "google-play-adaptive-quality-foldables-2027",
+      "title": "Google Play adaptive quality rules for foldables and tablets",
+      "position": "From April 2027, new apps and updates on Google Play must meet Tier 3, adaptive ready: fill the screen with no letterboxing, keep state through rotate, fold and resize, and work in multi-window. Apps below it cannot publish or update and may lose visibility; apps not updated stay downloadable. Tier 2 (multi-pane layouts, keyboard, mouse and stylus) and Tier 1 (tabletop and book postures, camera continuity, picture-in-picture, multi-instance) earn a large-screen badge and merchandising. Listings need 3 foldable screenshots: 1:1 unfolded, 4:3 unfolded and 10:16 folded. From August 2027, apps target API 37 and can no longer opt out of resizing on large screens. Games follow separate rules.",
+      "evidence": [
+        {
+          "date": "2026-11-18",
+          "author": "Mekka Okereke, Google Play",
+          "text": "Google Play introduced adaptive quality requirements effective April 2027: meet Tier 3 and publish foldable screenshots. The ecosystem holds over 580 million large-screen devices. Foldable screenshots can be uploaded now in Play Console, under Grow, Store presence, Store listings, and emulator screenshots count.",
+          "source": 3
+        }
+      ],
+      "data": [
+        "Over 580 million large-screen Android devices (Google Play, 2026-11-18)",
+        "Tier 3 required from April 2027; API 37 from August 2027 (Google Play, 2026-11-18)"
+      ],
+      "conflicts": []
+    },
+    {
+      "slug": "seasonal-store-screenshots",
+      "title": "Seasonal store screenshots for events like Christmas and Valentine's Day",
+      "position": "Change your App Store and Google Play screenshots for seasonal moments such as Christmas, Valentine's Day or New Year, so the store page matches what people want that week. Swap the first screenshot and its caption to the occasion, then switch back after. Pair it with an App Store in-app event when the app has something to offer for the date.",
+      "evidence": [
+        {
+          "date": "2026-11-29",
+          "author": "Jeremy Lasne",
+          "text": "Change store screenshots for events like Christmas and Valentine's Day.",
+          "source": 4
+        }
+      ],
+      "data": [],
       "conflicts": []
     }
   ]
