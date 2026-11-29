@@ -1,0 +1,180 @@
+{
+  "name": "Connor",
+  "handle": "BusDownBonnor",
+  "asof": "2026-11-29",
+  "one": "Bootstraps subscription apps with AI coding, launches them fast and sells them. Runs a small app studio.",
+  "teaser": "4 app launches in a row past $20K MRR in 3 months or less. One app does $100K a month with no backend.",
+  "best": {
+    "value": "$100K",
+    "what": "a month on his local storage app",
+    "date": "2026-03-21",
+    "url": "https://x.com/BusDownBonnor/status/2035470955208921194"
+  },
+  "stats": [],
+  "apps": [
+    {
+      "name": "Local storage app",
+      "category": "Productivity",
+      "status": "live",
+      "revenue": "$100K a month",
+      "date": "2026-03-21",
+      "url": "https://x.com/BusDownBonnor/status/2035470955208921194"
+    },
+    {
+      "name": "Shipaton app",
+      "category": "AI",
+      "status": "live",
+      "revenue": "$50K MRR",
+      "date": "2025-11-23",
+      "url": "https://x.com/BusDownBonnor/status/1992506753657995724"
+    },
+    {
+      "name": "New app",
+      "category": "",
+      "status": "live",
+      "revenue": "$20K MRR in 3 months",
+      "date": "2026-04-26",
+      "url": "https://x.com/BusDownBonnor/status/2048420838135796046"
+    },
+    {
+      "name": "AI-built app",
+      "category": "AI",
+      "status": "live",
+      "revenue": "$10K MRR",
+      "date": "2025-09-07",
+      "url": "https://x.com/BusDownBonnor/status/1964787497214562370"
+    },
+    {
+      "name": "First app",
+      "category": "",
+      "status": "sold",
+      "revenue": "",
+      "date": "2025-11-28",
+      "url": "https://x.com/BusDownBonnor/status/1994530339193225685"
+    }
+  ],
+  "products": [
+    {
+      "name": "FunnelMob",
+      "kind": "tool",
+      "note": "tracks the data that brings sales",
+      "status": "live",
+      "revenue": "",
+      "date": "2025-12-27",
+      "url": "https://x.com/BusDownBonnor/status/2004794998953275460"
+    },
+    {
+      "name": "AppCart",
+      "kind": "tool",
+      "note": "to sell apps",
+      "status": "live",
+      "revenue": "",
+      "date": "2026-11-25",
+      "url": "https://x.com/BusDownBonnor/status/2125682417948319972"
+    }
+  ],
+  "climb_title": "the climb",
+  "climb": [],
+  "start": {
+    "summary": "Started with less than $10 in the bank, learned to build apps with AI and won a RevenueCat hackathon. Posted on X to grow an audience while the first subscriptions came in.",
+    "urls": [
+      "https://x.com/BusDownBonnor/status/1997847461814247716",
+      "https://x.com/BusDownBonnor/status/1980672748788802006"
+    ]
+  },
+  "now": {
+    "summary": "Grows apps with influencer equity deals, creator videos reused as paid ads and Apple Search Ads, across fitness, finance and education. Builds tools for app makers: FunnelMob and AppCart.",
+    "urls": [
+      "https://x.com/BusDownBonnor/status/2009524726750957609",
+      "https://x.com/BusDownBonnor/status/2048420838135796046",
+      "https://x.com/BusDownBonnor/status/2001449729989980208"
+    ]
+  },
+  "experiments": [
+    {
+      "change": "Offered a free trial on the annual plan",
+      "result": "His highest refund rate ever",
+      "key": "",
+      "topic": "paywall",
+      "quote": "My refund rate has never been higher than when i offered a free trial on an annual subscription",
+      "date": "2026-11-27",
+      "url": "https://x.com/BusDownBonnor/status/2126116581591962074"
+    },
+    {
+      "change": "Measured how many users pay at the end of onboarding",
+      "result": "8.69% onboarding conversion, with $70 lifetime value per paying user",
+      "key": "8.69%",
+      "topic": "onboarding",
+      "quote": "8.69% onboarding conversion rate\n\nThats with a $70 LTV per paid user",
+      "date": "2026-01-08",
+      "url": "https://x.com/BusDownBonnor/status/2009362825513455655"
+    },
+    {
+      "change": "Built an app with local storage only, no backend, while learning to code",
+      "result": "$100K a month",
+      "key": "$100K",
+      "topic": "building",
+      "app": "Local storage app",
+      "quote": "I have an app that I don’t often talk about doing $100,000/Month only using local storage.\n\nI built it when I was learning to code and didn’t even know how to build a backend.",
+      "date": "2026-03-21",
+      "url": "https://x.com/BusDownBonnor/status/2035470955208921194"
+    },
+    {
+      "change": "Built an app in 14 days entirely with AI, writing no code by hand",
+      "result": "$10K MRR",
+      "key": "$10K",
+      "topic": "building",
+      "app": "AI-built app",
+      "quote": "$10K MRR from an entirely AI generated app, built in 14 days, not one line of code written by hand.",
+      "date": "2025-09-07",
+      "url": "https://x.com/BusDownBonnor/status/1964787497214562370"
+    },
+    {
+      "change": "Launched 4 apps in a row with the same playbook",
+      "result": "Each passed $20K MRR in 3 months or less",
+      "key": "$20K",
+      "topic": "building",
+      "quote": "My new app just hit 20K MRR in 3 months\n\nThat's now 4 app launches in a row hitting 20K in 3 months or less.",
+      "date": "2026-04-26",
+      "url": "https://x.com/BusDownBonnor/status/2048420838135796046"
+    },
+    {
+      "change": "Scaled an app with influencer-led advertising",
+      "result": "From 0 to $1M ARR in 4 months",
+      "key": "$1M",
+      "topic": "ads",
+      "quote": "An in-depth breakdown of influencer lead advertising and what actually worked for me and many others to scale an app from 0 to $1M ARR only 4 months.",
+      "date": "2025-12-18",
+      "url": "https://x.com/BusDownBonnor/status/2001449729989980208"
+    },
+    {
+      "change": "Tracked only the data that leads to sales across his app studio",
+      "result": "From $0 to $160K MRR, in his words",
+      "key": "$160K",
+      "topic": "building",
+      "quote": "“Exactly what it takes” = tracking the correct data that actually brings sales.",
+      "date": "2025-12-31",
+      "url": "https://x.com/BusDownBonnor/status/2006431365152317854"
+    }
+  ],
+  "tools": [
+    {
+      "name": "RevenueCat",
+      "category": "payments",
+      "quote": "",
+      "url": "https://x.com/BusDownBonnor/status/1992506753657995724"
+    },
+    {
+      "name": "Superwall",
+      "category": "payments",
+      "quote": "",
+      "url": "https://x.com/BusDownBonnor/status/1997847461814247716"
+    },
+    {
+      "name": "Cursor",
+      "category": "AI",
+      "quote": "",
+      "url": "https://x.com/BusDownBonnor/status/2009524726750957609"
+    }
+  ]
+}

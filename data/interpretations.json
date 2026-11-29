@@ -2042,5 +2042,96 @@
    "Track installs per video and total creator spend, then check whether bonuses are paying off."
   ],
   "model": "anthropic/claude-sonnet-5.5"
+ },
+ "9af5e07b55ac": {
+  "advice": "Track paywall conversion at the end of onboarding, and pair it with lifetime value per payer.",
+  "why": "Conversion alone hides whether the users you win are worth much. Connor saw 8.69% convert, with $70 lifetime value per paying user, so both numbers together show what each onboarding visitor is worth.",
+  "do": "Do log how many users reach the end of onboarding and how many of them pay, then track revenue per payer next to it.",
+  "dont": "Don't copy the 8.69% or $70 as a target, since they come from Connor's app and audience only.",
+  "try_if": "Try it if your onboarding ends in a paywall and you only watch installs or trial starts today.",
+  "steps": [
+   "Add an event that fires when a user finishes onboarding and another when they pay.",
+   "Divide payers by users who finished onboarding to get your onboarding conversion rate.",
+   "Add up revenue per paying user over time and multiply it by your conversion to value each finisher."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "322fb65d4935": {
+  "advice": "Ship a local-storage-only version first and skip the backend until users demand it.",
+  "why": "Without a backend there is less to build, host and maintain, so you reach a working product sooner. Connor's app still reached $100,000 a month, which suggests the backend was not what users were paying for.",
+  "do": "Do keep the first version to the core feature and store user data on the device.",
+  "dont": "Don't assume this fits apps that need accounts, syncing or sharing between users, since the experiment does not cover those.",
+  "try_if": "Try it if your app is a single-user tool where the data only needs to live on one phone.",
+  "steps": [
+   "List the one feature users would pay for and cut everything that needs a server.",
+   "Save user data on the device with the local storage options your platform provides.",
+   "Release it, then watch which user requests, such as sync or backup, come up repeatedly."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "56ca72aa8726": {
+  "advice": "Write your launch process down, then reuse it on every new app.",
+  "why": "Connor ran the same playbook on 4 apps and each passed $20K MRR in 3 months or less. Repeating a process cuts guesswork. The playbook details were not shared.",
+  "do": "Do record each step of your best launch so you can rerun it on the next app.",
+  "dont": "Don't assume his exact results will carry over, since the steps behind his playbook were not shared.",
+  "try_if": "Try it if you have shipped one app that worked and plan to build another.",
+  "steps": [
+   "List every step you took from idea to launch on your best app.",
+   "Mark which steps you think drove results and which were guesses.",
+   "Run the same list on your next app and note what changes."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "b3eec1e5bc2f": {
+  "advice": "Track only the data that leads to sales, and ignore the rest.",
+  "why": "When you measure only what brings in revenue, your attention and build time go to the actions that grow it. Extra metrics add noise and pull focus away from sales.",
+  "do": "Do pick the few numbers that tie directly to a sale and review them on a fixed schedule.",
+  "dont": "Don't copy the $160K MRR result as a promise, since Connor's own words only credit tracking the correct data.",
+  "try_if": "Try it if your dashboard has many metrics but you can't say which ones lead to paying users.",
+  "steps": [
+   "List every metric you track now and mark which ones connect directly to a sale.",
+   "Remove or hide the metrics that don't connect, so your dashboard shows only sales-linked data.",
+   "Review the remaining numbers each week and pick one change to make based on them."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "e10b4743572e": {
+  "advice": "Use AI to ship a working first version fast, then let paying users guide what you build next.",
+  "why": "AI cuts the time between idea and live product, so you can test demand sooner. Connor reached $10K MRR from an app built in 14 days.",
+  "do": "Do set a short build deadline, like Connor's 14 days, and get a real version in front of users.",
+  "dont": "Don't assume AI-generated code alone creates revenue; the experiment doesn't say how Connor found users or what he charged.",
+  "try_if": "Try it if you have a clear app idea and have been delaying it because coding felt slow.",
+  "steps": [
+   "Write a one-page spec of the single core feature your app must deliver.",
+   "Prompt an AI tool to build that feature and test it on your own phone.",
+   "Ship it to a small group of users and watch whether they pay or return."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "eba23b75cf35": {
+  "advice": "Watch refund rates closely before putting a free trial on your annual plan.",
+  "why": "A free trial followed by a large annual charge can surprise people who forgot to cancel. They feel billed for something they never really chose, so they ask for their money back.",
+  "do": "Do track refund requests next to trial starts, so you see the cost of the trial and not only the conversions.",
+  "dont": "Don't judge a trial only by how many people start paying, because refunds can cancel out that gain.",
+  "try_if": "Try it if your annual plan is already selling and you can test the trial on a small share of new users.",
+  "steps": [
+   "Pull your current refund rate for the annual plan so you have a baseline.",
+   "Show the trial to a small group of new users and keep the rest unchanged.",
+   "Compare refunds and net revenue between both groups before rolling the trial out to everyone."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "816404ff1796": {
+  "advice": "Test influencer-led ads as a paid channel and measure revenue from each creator.",
+  "why": "Connor reports reaching $1M ARR from 0 in 4 months with influencer-led advertising. The likely lever is borrowed attention and trust from a creator's existing audience.",
+  "do": "Do track each creator's cost against the paying users and revenue they bring in.",
+  "dont": "Don't judge a creator by views or installs alone, since those may not turn into revenue.",
+  "try_if": "Try it if your app has a clear demo-able benefit and you can already earn revenue from new users.",
+  "steps": [
+   "Pick a few creators whose audience matches the people who would pay for your app.",
+   "Give each creator a unique link or code so you can trace installs and revenue.",
+   "Compare cost per paying user across creators, then put more budget behind the best performers."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
  }
 }
