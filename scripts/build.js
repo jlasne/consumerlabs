@@ -12,7 +12,7 @@ import { loadKnowledge } from '../lib/knowledge.js';
 import { loadResources, resourcePath } from '../lib/resources.js';
 import { posterOnly } from '../lib/render-resources.js';
 import { loadSkills, skillPath } from '../lib/skills.js';
-import { skillsPage, skillPage, skillCard, coverOnly } from '../lib/render-skills.js';
+import { skillsPage, skillPage, skillCard, coverOnly, howToPage } from '../lib/render-skills.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public');
@@ -66,11 +66,11 @@ const skills = loadSkills(db);
 write('/', homePage(db, assets, { knowledge, res, skills, skillCard }));
 // The skill library: a page per skill, the SKILL.md to download, and a bare cover for the image script.
 write('/skills', skillsPage(db, skills, assets));
+write('/how-to-use-a-skill', howToPage(db, skills, assets));
 mkdirSync(join(OUT, 'skills'), { recursive: true });
 mkdirSync(join(OUT, 'cover'), { recursive: true });
 for (const s of skills) {
   write(skillPath(s), skillPage(db, skills, s, assets));
-  writeFileSync(join(OUT, 'skills', `${s.slug}.md`), s.md + '\n');
   writeFileSync(join(OUT, 'cover', `${s.slug}.html`), coverOnly(s, assets));
 }
 // One-pager posters stay as images for the skills that hold one.

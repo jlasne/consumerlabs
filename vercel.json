@@ -21,6 +21,31 @@
   ],
   "redirects": [
     {
+      "source": "/skills/:slug.md",
+      "destination": "https://github.com/jlasne/consumerlabs/tree/main/skills/:slug",
+      "permanent": false
+    },
+    {
+      "source": "/skills/email-benchmarks",
+      "destination": "/skills",
+      "permanent": false
+    },
+    {
+      "source": "/skills/email-templates",
+      "destination": "/skills",
+      "permanent": false
+    },
+    {
+      "source": "/skills/email-list-playbook",
+      "destination": "/skills",
+      "permanent": false
+    },
+    {
+      "source": "/skills/paywall-ab-tests",
+      "destination": "/skills",
+      "permanent": false
+    },
+    {
       "source": "/resources",
       "destination": "/skills",
       "permanent": true
@@ -32,22 +57,22 @@
     },
     {
       "source": "/resources/paywall-playbook",
-      "destination": "/skills/paywall-ab-tests",
+      "destination": "/skills",
       "permanent": true
     },
     {
       "source": "/resources/email-template-:rest",
-      "destination": "/skills/email-templates",
+      "destination": "/skills",
       "permanent": true
     },
     {
       "source": "/resources/email-benchmarks",
-      "destination": "/skills/email-benchmarks",
+      "destination": "/skills",
       "permanent": true
     },
     {
       "source": "/resources/email-definitions",
-      "destination": "/skills/email-benchmarks",
+      "destination": "/skills",
       "permanent": true
     },
     {
@@ -57,7 +82,7 @@
     },
     {
       "source": "/resources/:path*",
-      "destination": "/skills/email-list-playbook",
+      "destination": "/skills",
       "permanent": true
     },
     {
