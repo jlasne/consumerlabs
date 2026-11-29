@@ -8,7 +8,9 @@ import { TOPICS, TOOL_CATEGORIES } from '../lib/topics.js';
 import { searchExperiments, getBuilder, listTopics, listTools } from '../lib/search.js';
 import { auditPrompt } from '../lib/audit.js';
 import { askResearch, listResearchSources } from '../lib/knowledge.js';
-import { listSkills, getSkill } from '../lib/skills.js';
+import { listSkills, getSkill, loadSkills } from '../lib/skills.js';
+import { agentsPage } from '../lib/render.js';
+import { loadKnowledge } from '../lib/knowledge.js';
 import { readBody, sendJson } from '../lib/http.js';
 
 let cache;
@@ -121,12 +123,14 @@ export default async function handler(req, res) {
     return res.end();
   }
 
-  // Browsers go to the setup page.
+  // Browsers get the setup page on the same address they paste into their AI.
   if ((req.method === 'GET' || req.method === 'HEAD') && accept.includes('text/html') && !accept.includes('text/event-stream')) {
-    res.statusCode = 307;
-    res.setHeader('Location', '/ai');
+    const html = agentsPage(db(), {}, { knowledge: loadKnowledge(), skills: loadSkills(db()) });
+    res.statusCode = 200;
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
     res.setHeader('Vary', 'Accept');
-    return res.end();
+    res.setHeader('Cache-Control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400');
+    return res.end(req.method === 'HEAD' ? undefined : html);
   }
 
   // Stateless server: no standalone SSE stream and no sessions to close.

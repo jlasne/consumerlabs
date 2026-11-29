@@ -1204,3 +1204,5 @@ a.op-chip:hover { border-color:#141413; }
 .ht-tool .code { margin:8px 0; font-size:12px; overflow-x:auto; background:#141413; color:#e8e8e3; padding:10px 12px; border-radius:10px; white-space:pre; }
 .ht-tool.fast { border:1.5px solid var(--ink); box-shadow:6px 7px 0 var(--mark); margin-bottom:22px; }
 @media (max-width:760px) { .ht-grid { grid-template-columns:1fr; } }
+.mcp-count { margin-top:4px; max-width:none; }
+@media (min-width:761px) { .mcp-count { white-space:nowrap; } }

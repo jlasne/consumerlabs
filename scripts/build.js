@@ -88,7 +88,8 @@ for (const b of db.builders) {
   }
 }
 write('/tools', toolsPage(db, assets));
-write('/ai', agentsPage(db, assets));
+// /mcp is served by api/mcp.js: the setup page for browsers, the MCP server for AI clients.
+pages.push({ path: '/mcp', lastmod: db.updated });
 write('/404', notFoundPage(db, assets), { sitemap: false });
 // Hidden: no link, no sitemap, noindex.
 write('/map', mapPage(db, mapData(db, loadKnowledge()), assets), { sitemap: false });

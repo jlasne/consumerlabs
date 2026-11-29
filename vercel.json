@@ -6,7 +6,7 @@
   "trailingSlash": false,
   "functions": {
     "api/mcp.js": {
-      "includeFiles": "data/**",
+      "includeFiles": "{data/**,skills/**}",
       "maxDuration": 15
     },
     "api/subscribe.js": {
@@ -20,6 +20,16 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/ai",
+      "destination": "/mcp",
+      "permanent": true
+    },
+    {
+      "source": "/agents",
+      "destination": "/mcp",
+      "permanent": true
+    },
     {
       "source": "/skills/:slug.md",
       "destination": "https://github.com/jlasne/consumerlabs/tree/main/skills/:slug",
@@ -89,11 +99,6 @@
       "source": "/experiments",
       "destination": "/",
       "permanent": false
-    },
-    {
-      "source": "/agents",
-      "destination": "/ai",
-      "permanent": true
     },
     {
       "source": "/bench",
