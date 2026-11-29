@@ -1,0 +1,163 @@
+{
+  "slug": "pick-an-app-idea-poster",
+  "category": "content",
+  "order": 3,
+  "kicker": "My app idea playbook",
+  "from": "demand, the 1 change, the buyer, the test and kill rules",
+  "title": "How to pick an app <em>idea.</em>",
+  "one": "The app idea skill on 1 page: find demand, change 1 thing, name the buyer, test it and set kill rules.",
+  "lede": "Pick an idea people already pay for and change 1 thing. Prove someone pays before you write the app.",
+  "stats": [
+    {
+      "big": "17.3%",
+      "label": "New apps at $1K a month",
+      "sub": "Within 2 years. 4.6% reach $10K",
+      "who": "RevenueCat, 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    },
+    {
+      "big": "$0",
+      "label": "From a $12K/mo AI forecast",
+      "sub": "Quote Rescue, built from ChatGPT",
+      "who": "Adam Lyttle",
+      "url": "https://www.youtube.com/watch?v=yKi3SV8KlxI"
+    },
+    {
+      "big": "3 weeks",
+      "label": "To a first version",
+      "sub": "240+ users, $26K+ in sales",
+      "who": "Arthur",
+      "url": "https://x.com/arthuryuzbashev/status/2011881839838052852"
+    },
+    {
+      "big": "1",
+      "label": "Change from what works",
+      "sub": "Copy the category, never the app"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Find demand",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Keywords first.",
+          "p": "No traction after release means drop it.",
+          "who": "Adam Lyttle",
+          "url": "https://x.com/adamlyttleapps/status/1959186860326216018"
+        },
+        {
+          "b": "Check keyword cost.",
+          "p": "A game built without it made $0.",
+          "who": "Adam Lyttle",
+          "url": "https://x.com/adamlyttleapps/status/2080067253845082312"
+        },
+        {
+          "b": "Read competitor reviews.",
+          "p": "The top complaint can become your promise.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2068346460563743050"
+        },
+        {
+          "b": "Watch real users.",
+          "p": "Kids' silly noises took IMIC from $1K to $7K a month.",
+          "who": "Adam Lyttle",
+          "url": "https://www.youtube.com/watch?v=yKi3SV8KlxI"
+        }
+      ]
+    },
+    {
+      "title": "Shape and test it",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Change 1 thing.",
+          "p": "Break the leader's hidden assumption.",
+          "who": "Tim Gabe",
+          "url": "https://www.youtube.com/watch?v=zH0SVLzLBpU"
+        },
+        {
+          "b": "Name who pays.",
+          "p": "Parents pay for Piano Pals. Teens won't.",
+          "who": "Adam Lyttle",
+          "url": "https://x.com/adamlyttleapps/status/2080068771352551451"
+        },
+        {
+          "b": "Run a fake funnel.",
+          "p": "Ad, landing page, price. Sales from day 1.",
+          "who": "Adam Lyttle",
+          "url": "https://x.com/adamlyttleapps/status/2069069177134936457"
+        },
+        {
+          "b": "Ship in 3 weeks.",
+          "p": "1 core job and a basic paywall."
+        },
+        {
+          "b": "Set a review date.",
+          "p": "Write the kill rules before launch."
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "An AI-powered platform for your wellness journey",
+          "after": "Strava, but for sleep.",
+          "rule": "Pitch"
+        },
+        {
+          "before": "Everyone who wants to learn piano",
+          "after": "Parents of kids aged 5 to 9",
+          "rule": "Buyer"
+        },
+        {
+          "before": "ChatGPT says $12K a month",
+          "after": "20 pre-orders from 500 visits",
+          "rule": "Proof"
+        },
+        {
+          "before": "Kill it, sales are slow",
+          "after": "Review date set. Second country tested.",
+          "rule": "Kill rule"
+        }
+      ]
+    },
+    {
+      "title": "What builders measured",
+      "kind": "list",
+      "items": [
+        {
+          "b": "$0 for 8 months.",
+          "p": "Then $9K a month. A review date beat panic.",
+          "who": "Arthur",
+          "url": "https://x.com/arthuryuzbashev/status/2096523258631770268"
+        },
+        {
+          "b": "~32k users in 1 week.",
+          "p": "From 1 sentence: Pokémon Go, but for real life.",
+          "who": "Jurre",
+          "url": "https://x.com/jurree/status/2082059924721619091"
+        },
+        {
+          "b": "50 clones, 1 notice.",
+          "p": "Cloned apps drew a termination notice.",
+          "who": "Adam Lyttle",
+          "url": "https://www.youtube.com/watch?v=hqdU_wmUuz0"
+        },
+        {
+          "b": "13 ideas in 3 years.",
+          "p": "Then a winner.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2068346460563743050"
+        }
+      ]
+    }
+  ],
+  "sign": "Proof first. Code second.",
+  "x": "My rules for picking an app idea, on 1 page.\n\nFind what already sells. Change 1 thing. Prove someone pays before you build.\n\nGive it to your AI and it picks your next idea this way:"
+}

@@ -1,0 +1,161 @@
+{
+  "slug": "founder-led-content-poster",
+  "category": "content",
+  "order": 3,
+  "kicker": "My founder content playbook",
+  "from": "short videos, slideshows, accounts and posts into ads",
+  "title": "How to grow with <em>your own content.</em>",
+  "one": "The founder-led content skill on 1 page: film the app in 3 seconds, pick face or faceless, post daily and judge every post on downloads.",
+  "lede": "Your own posts cost no ad spend. Make the app the main character, post every day and put ad money behind the posts that bring installs.",
+  "stats": [
+    {
+      "big": "$12K",
+      "label": "A month from his own videos",
+      "sub": "Starting from 150 followers",
+      "who": "Kyan Santiago-Callin",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "big": "~$100K",
+      "label": "This year from 1 short",
+      "sub": "Posted 11 months earlier",
+      "who": "Jake Silverstein",
+      "url": "https://x.com/lazyjakee/status/2123648974976696655"
+    },
+    {
+      "big": "3 of 20+",
+      "label": "Accounts bring most installs",
+      "sub": "No way to tell on day 1",
+      "who": "Nadia Zueva",
+      "url": "https://x.com/nestymee/status/2122272045958656275"
+    },
+    {
+      "big": "75%",
+      "label": "Of winning ads were organic posts",
+      "sub": "Tested on Meta every week",
+      "who": "Kyan Santiago-Callin",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Set it up",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Film it in 3 seconds.",
+          "p": "Or no budget saves it.",
+          "who": "Jake Castillo",
+          "url": "https://x.com/jakecastilloooo/status/2124228856064385222"
+        },
+        {
+          "b": "Pitch it in 1 sentence.",
+          "p": "\"Pokémon Go, but for real life\" drew 32K users in 1 week.",
+          "who": "Jurre",
+          "url": "https://x.com/jurree/status/2082059924721619091"
+        },
+        {
+          "b": "Post where buyers scroll.",
+          "p": "Only 5% of paid users came from a dev audience on X and YouTube.",
+          "who": "Chris Raroque",
+          "url": "https://x.com/raroque/status/2123422730590581085"
+        },
+        {
+          "b": "Pick face or faceless.",
+          "p": "The one you can post daily for 3 months."
+        },
+        {
+          "b": "Start with 1 account.",
+          "p": "Add accounts once 1 format brings installs."
+        }
+      ]
+    },
+    {
+      "title": "Post and judge",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Hook, then demo.",
+          "p": "Without it, 20 to 30% fewer downloads.",
+          "who": "Superwall",
+          "url": "https://youtu.be/D7eaHcznLZU?is=OMjel-jyCDsn4V4p"
+        },
+        {
+          "b": "Copy a viral format.",
+          "p": "From your niche, with your app as the main character.",
+          "who": "Jake Silverstein",
+          "url": "https://x.com/lazyjakee/status/2122115694263468224"
+        },
+        {
+          "b": "Post 3 times a day.",
+          "p": "Each post tests 1 angle.",
+          "who": "Benji",
+          "url": "https://www.youtube.com/watch?v=AKA2uYgwUyI"
+        },
+        {
+          "b": "Judge on downloads.",
+          "p": "200K influencer views brought 0 sales.",
+          "who": "George Lampropoulos",
+          "url": "https://x.com/GeorgeLampro20/status/2121033609389756670"
+        },
+        {
+          "b": "Keep every post up.",
+          "p": "Check old posts each month for installs."
+        }
+      ]
+    },
+    {
+      "title": "Face or faceless",
+      "kind": "table",
+      "cols": ["Style", "What builders shared"],
+      "rows": [
+        {
+          "cells": ["Your face, showing the app", "About $12K a month from 150 followers"],
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "cells": ["Cofounder films every ad", "$50K a month in under 4 months"],
+          "url": "https://x.com/GeorgeLampro20/status/2123361319407550536"
+        },
+        {
+          "cells": ["40+ faceless accounts", "Saves $30K+ a month on creator fees"],
+          "url": "https://x.com/alexcooldev/status/2120564252679524687"
+        },
+        {
+          "cells": ["Automated slideshows", "Passive income, amount not shared"],
+          "url": "https://x.com/frederickjames/status/2123394913731833871"
+        }
+      ]
+    },
+    {
+      "title": "Turn winners into ads",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Test weekly",
+          "p": "A batch of posts in 1 ad set at $100 to $300 a day.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "h": "Reuse on Android",
+          "p": "iOS winners as the first Android ads: $25K in 5 weeks.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://x.com/kyanbuilds/status/2121382170912571637"
+        },
+        {
+          "h": "Keep the app in frame",
+          "p": "Prank videos got 30M views and were not the best converting.",
+          "who": "Superwall",
+          "url": "https://www.youtube.com/watch?v=Qh314MypshM",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Film it. Post daily. Count downloads.",
+  "x": "My founder content playbook, on 1 page.\n\nFilm the app in 3 seconds. Post every day. Judge each post on downloads.\n\nGive it to your AI and it plans your posts this way:"
+}

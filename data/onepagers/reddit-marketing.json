@@ -1,0 +1,142 @@
+{
+  "slug": "reddit-marketing-poster",
+  "category": "content",
+  "order": 3,
+  "kicker": "My Reddit playbook",
+  "from": "warm-up, subreddit rules, story posts and links",
+  "title": "How to grow on <em>Reddit.</em>",
+  "one": "The Reddit marketing skill on 1 page: warm the account, read every rule, post first-person stories and let the app come up in the comments.",
+  "lede": "Reddit bans fresh accounts that drop links. Earn karma for 2 weeks, tell a real story with no link and answer when people ask for the app.",
+  "stats": [
+    {
+      "big": "50 to 150K",
+      "label": "Views per story post",
+      "sub": "Comments ask for the app name",
+      "who": "Arthur",
+      "url": "https://x.com/arthuryuzbashev/status/2115583962009481357"
+    },
+    {
+      "big": "80%",
+      "label": "Of 1,200 users came from Reddit",
+      "sub": "And $50 MRR: track who pays",
+      "who": "Arthur",
+      "url": "https://x.com/arthuryuzbashev/status/2093799665431150801"
+    },
+    {
+      "big": "20 to 30",
+      "label": "Karma before any link",
+      "sub": "After 2 weeks of warm-up",
+      "who": "Arthur",
+      "url": "https://x.com/arthuryuzbashev/status/2122300734121062483"
+    },
+    {
+      "big": "74%",
+      "label": "Of AI Overviews cite social or forums",
+      "sub": "Facebook, YouTube, Reddit or a local forum",
+      "who": "Ilias Ism",
+      "url": "https://x.com/illyism/status/2126996120014647556"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Before you post",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Check the fit.",
+          "p": "People ask about your problem there every week."
+        },
+        {
+          "b": "Read Reddit's rules.",
+          "p": "Rule 2: no spam, no content manipulation. Rule 5: be authentic.",
+          "who": "Reddit",
+          "url": "https://redditinc.com/policies/reddit-rules"
+        },
+        {
+          "b": "Write a rules sheet.",
+          "p": "Copy each subreddit rule word for word. Gaps stay \"not stated\"."
+        },
+        {
+          "b": "Warm the account.",
+          "p": "2 weeks of helpful comments. Most bans come from a fresh account dropping a link.",
+          "who": "Arthur",
+          "url": "https://x.com/arthuryuzbashev/status/2122300734121062483"
+        },
+        {
+          "b": "Pick 3 to 5 subreddits.",
+          "p": "Problem subreddits beat app subreddits."
+        }
+      ]
+    },
+    {
+      "title": "Post and reply",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Tell a story in \"I\".",
+          "p": "\"I quit X for 90 days, here's what changed.\"",
+          "who": "Arthur",
+          "url": "https://x.com/arthuryuzbashev/status/2115583962009481357"
+        },
+        {
+          "b": "No app in the post.",
+          "p": "No name, no link. Real numbers from your own use."
+        },
+        {
+          "b": "Answer when asked.",
+          "p": "Reply with the name and \"I built it\"."
+        },
+        {
+          "b": "Help in comments.",
+          "p": "The full answer first. The app only where it fits."
+        },
+        {
+          "b": "Climb the link ladder.",
+          "p": "A link only where the rules sheet allows one."
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "I quit sugar with SugarFree, the #1 app! Download here.",
+          "after": "I quit added sugar for 90 days. Week 1 was the worst.",
+          "rule": "Story"
+        },
+        {
+          "before": "Check out my app, it fixes this! [link]",
+          "after": "2 things helped me: no screens after 10 pm and 1 wake time. I built an app for it, happy to share.",
+          "rule": "Comment"
+        }
+      ]
+    },
+    {
+      "title": "Measure what pays",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Threads rank on Google",
+          "p": "Reddit showed up on 26% of 450 commercial searches.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2126996120014647556"
+        },
+        {
+          "h": "Ask who pays",
+          "p": "\"Where did you hear about us?\" in onboarding, with Reddit as a choice."
+        },
+        {
+          "h": "Judge after 4 to 6 posts",
+          "p": "Keep subreddits that bring paying users. Drop the ones that bring only upvotes.",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Warm up. Tell it. Answer.",
+  "x": "My Reddit playbook, on 1 page.\n\nWarm the account for 2 weeks. Post a real story with no link. Answer when people ask for the app.\n\nGive it to your AI and it runs your Reddit plan this way:"
+}

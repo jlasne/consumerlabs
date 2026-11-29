@@ -1,0 +1,159 @@
+{
+  "slug": "referrals-and-viral-loops-poster",
+  "category": "content",
+  "order": 3,
+  "kicker": "My referral and viral loop playbook",
+  "from": "referral rewards, invite asks, shareable output and the K-factor",
+  "title": "How to build a viral <em>loop.</em>",
+  "one": "The referrals skill on 1 page: the loop in the core action, the reward, where to ask and what to count.",
+  "lede": "Build the share into the action users already take. Reward invites with premium days and count every one.",
+  "stats": [
+    {
+      "big": "150M",
+      "label": "NGL monthly active users",
+      "sub": "Built on Instagram's link-in-bio",
+      "who": "Hunter Isacson",
+      "url": "https://www.youtube.com/watch?v=DTree0unT_0"
+    },
+    {
+      "big": "25 to 50%",
+      "label": "Revenue from word of mouth",
+      "sub": "Wrestle AI, in January",
+      "who": "Superwall",
+      "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE"
+    },
+    {
+      "big": "2 to 3",
+      "label": "Downloads per ad download",
+      "sub": "When the app is worth sharing",
+      "who": "Adam Lyttle",
+      "url": "https://www.youtube.com/watch?v=BF9dO06C8wQ"
+    },
+    {
+      "big": "~32k",
+      "label": "New users in 1 week",
+      "sub": "A 1-sentence pitch, $0 spent",
+      "who": "Jurre",
+      "url": "https://x.com/jurree/status/2082059924721619091"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Build the loop",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Retention first.",
+          "p": "A viral spike before the app could keep users brought crazy churn.",
+          "who": "Nadia Zueva",
+          "url": "https://x.com/nestymee/status/2107855278326886670"
+        },
+        {
+          "b": "The action is the loop.",
+          "p": "Apps where users scan or swipe can be reused as content.",
+          "who": "Superwall",
+          "url": "https://youtu.be/D7eaHcznLZU?is=OMjel-jyCDsn4V4p"
+        },
+        {
+          "b": "Ride a bigger network.",
+          "p": "Make the core action produce something that lives where users post."
+        },
+        {
+          "b": "Be seen in use.",
+          "p": "Teammates saw each other use Wrestle AI during the season.",
+          "who": "Superwall",
+          "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE"
+        }
+      ]
+    },
+    {
+      "title": "The offer and the ask",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Reward with the product.",
+          "p": "Premium days for the inviter. A longer trial for the friend."
+        },
+        {
+          "b": "Pay on a real action.",
+          "p": "A trial start or a finished onboarding, never install alone."
+        },
+        {
+          "b": "Ask after a win.",
+          "p": "Or at the free limit, or in the profile. 1 ask per moment."
+        },
+        {
+          "b": "Never reward ratings.",
+          "p": "Apple bans rewards for positive reviews.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "b": "Count 4 numbers.",
+          "p": "Invites per user, invite conversion, K-factor, referred share."
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "Invite friends",
+          "after": "Give a friend 7 free days. You get 7 too.",
+          "rule": "Profile row"
+        },
+        {
+          "before": "Share",
+          "after": "Send your score to your team",
+          "rule": "Result screen"
+        },
+        {
+          "before": "Upgrade to continue",
+          "after": "Invite 1 friend for 3 more days, or go Premium",
+          "rule": "Free limit"
+        },
+        {
+          "before": "Check out this app!",
+          "after": "I matched my tone in 2 minutes. Here is 7 days free.",
+          "rule": "Invite message"
+        }
+      ]
+    },
+    {
+      "title": "What builders measured",
+      "kind": "list",
+      "items": [
+        {
+          "b": "30M views, weak downloads.",
+          "p": "Prank videos that hid the app's use.",
+          "who": "Superwall",
+          "url": "https://www.youtube.com/watch?v=Qh314MypshM"
+        },
+        {
+          "b": "-25% CAC for a month.",
+          "p": "After a launch video got 10M views on X.",
+          "who": "Superwall",
+          "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE"
+        },
+        {
+          "b": "$600+ MRR in 3 months.",
+          "p": "A free, playable web version people can send.",
+          "who": "Adam Lyttle",
+          "url": "https://www.youtube.com/watch?v=BF9dO06C8wQ"
+        },
+        {
+          "b": "3 to 4 taps.",
+          "p": "A share menu install that stays put.",
+          "who": "Hunter Isacson",
+          "url": "https://www.youtube.com/watch?v=DTree0unT_0"
+        }
+      ]
+    }
+  ],
+  "sign": "Share the result. Count the invite.",
+  "x": "My referral and viral loop rules, on 1 page.\n\nPut the share in the core action. Reward invites with premium days. Count invites per user.\n\nGive it to your AI and it builds your loop this way:"
+}
