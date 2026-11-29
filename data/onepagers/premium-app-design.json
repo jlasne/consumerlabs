@@ -1,0 +1,163 @@
+{
+  "slug": "premium-app-design-poster",
+  "category": "onboarding",
+  "order": 3,
+  "kicker": "My premium app design playbook",
+  "from": "direction, haptics, motion, states, art, icons and type",
+  "title": "How to make an app feel <em>premium.</em>",
+  "one": "The premium app design skill on 1 page: the direction, haptics, motion, every state, art, icons and what to polish first.",
+  "lede": "Premium is felt more than seen. Write a direction, then stack small details on every tap, state and screen.",
+  "stats": [
+    {
+      "big": "< 1 hr",
+      "label": "Page transition with Claude Code",
+      "sub": "5 days by hand",
+      "who": "Chris Raroque",
+      "url": "https://www.youtube.com/watch?v=8mMH6Pq8qnE"
+    },
+    {
+      "big": "6 hrs",
+      "label": "To refine 1 animation",
+      "sub": "50+ prompts, 30+ colors tested",
+      "who": "Chris Raroque",
+      "url": "https://www.youtube.com/watch?v=8mMH6Pq8qnE"
+    },
+    {
+      "big": "30+",
+      "label": "Prompts per good illustration",
+      "sub": "1 to 2 prompts look generic",
+      "who": "Chris Raroque",
+      "url": "https://www.youtube.com/watch?v=8mMH6Pq8qnE"
+    },
+    {
+      "big": "933",
+      "label": "Updates from 30 onboarding calls",
+      "sub": "Done in 2 weeks",
+      "who": "Chris Raroque",
+      "url": "https://x.com/raroque/status/2120267991514337332"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Set the bar",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Score 3 axes.",
+          "p": "Point of view, consistency, execution. Level 4 scores 15/15.",
+          "who": "Tim Gabe",
+          "url": "https://www.youtube.com/watch?v=YS7uOXjmJTA"
+        },
+        {
+          "b": "Write the direction.",
+          "p": "Specific direction beat the models with the best taste.",
+          "who": "Tim Gabe",
+          "url": "https://www.youtube.com/watch?v=YS7uOXjmJTA"
+        },
+        {
+          "b": "1 icon family.",
+          "p": "Mixed styles feel disjointed. Consistency beats the set you pick.",
+          "who": "Chris Raroque",
+          "url": "https://www.youtube.com/watch?v=8mMH6Pq8qnE"
+        },
+        {
+          "b": "Fix every state.",
+          "p": "Turn off the Wi-Fi, fail a payment, empty every list.",
+          "who": "Tim Gabe",
+          "url": "https://www.youtube.com/watch?v=8EAYZe6y3I8"
+        }
+      ]
+    },
+    {
+      "title": "Touch and motion",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Haptics by frequency.",
+          "p": "Light on frequent taps, heavier on rare ones.",
+          "who": "Chris Raroque",
+          "url": "https://www.youtube.com/watch?v=8mMH6Pq8qnE"
+        },
+        {
+          "b": "Slide, don't snap.",
+          "p": "Tab and page changes slide in from the last page."
+        },
+        {
+          "b": "Prompt each part.",
+          "p": "Split a complex animation into parts, 1 prompt each."
+        },
+        {
+          "b": "1 signature moment.",
+          "p": "Confetti plus haptic on the recap users come back for.",
+          "who": "Tim Gabe",
+          "url": "https://www.youtube.com/watch?v=YA3QpYIKqNI"
+        },
+        {
+          "b": "Respect Reduce Motion.",
+          "p": "Swap large motion for a fade."
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "\"No items\" in gray text",
+          "after": "A mascot pose and 1 button to the next step",
+          "rule": "Empty state"
+        },
+        {
+          "before": "A passive spinner",
+          "after": "Status text that changes, or a skeleton",
+          "rule": "Loading"
+        },
+        {
+          "before": "Something went wrong",
+          "after": "Password needs 8 characters",
+          "rule": "Error"
+        },
+        {
+          "before": "One-shot AI art",
+          "after": "An artist's base mascot, AI poses per state",
+          "rule": "Art"
+        }
+      ]
+    },
+    {
+      "title": "What builders measured",
+      "kind": "list",
+      "items": [
+        {
+          "b": "+41% revenue.",
+          "p": "After 6 weeks fixing onboarding and pricing in an older app.",
+          "who": "Chris Raroque",
+          "url": "https://x.com/raroque/status/2122746378560454988"
+        },
+        {
+          "b": "152 photos redone.",
+          "p": "Users close the app the moment they see AI slop.",
+          "who": "Nadia Zueva",
+          "url": "https://x.com/nestymee/status/2123618141666455675"
+        },
+        {
+          "b": "$1,300 MRR.",
+          "p": "A motion-heavy app, with no marketing.",
+          "who": "Adrian",
+          "url": "https://x.com/adrianabelarde/status/2100169765163851805"
+        },
+        {
+          "b": "5 to 10 uses.",
+          "p": "Users miss a smooth inline camera in other apps after that.",
+          "who": "Chris Raroque",
+          "url": "https://www.youtube.com/watch?v=8mMH6Pq8qnE"
+        }
+      ]
+    }
+  ],
+  "sign": "Felt more than seen.",
+  "x": "My premium app design rules, on 1 page.\n\nWrite the direction first. Haptics by frequency. Fix every state. 1 icon family.\n\nGive it to your AI and it polishes your app this way:"
+}

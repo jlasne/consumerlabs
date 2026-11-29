@@ -1,0 +1,161 @@
+{
+  "slug": "pass-app-review-poster",
+  "category": "app-store",
+  "order": 3,
+  "kicker": "My App Review playbook",
+  "from": "the pre-submit check, review notes and rejections",
+  "title": "How to pass <em>App Review.</em>",
+  "one": "The pass App Review skill on 1 page: the 12 common rejections, the check by area, the review notes and what to do after a no.",
+  "lede": "Give Apple zero reasons to say no and make the reviewer's job easy. Tie every rule to its guideline number.",
+  "stats": [
+    {
+      "big": "90%",
+      "label": "Reviewed in under 48 hours",
+      "sub": "At least 50% in under 24 hours",
+      "who": "Apple",
+      "url": "https://developer.apple.com/distribute/app-review/"
+    },
+    {
+      "big": "12",
+      "label": "Common rejection reasons",
+      "sub": "From \"12 reasons Apple rejects your vibe-coded app\"",
+      "who": "pierredelcourr"
+    },
+    {
+      "big": "3 to 5",
+      "label": "Business days for a call",
+      "sub": "Request it in the Reply to App Review window",
+      "who": "Apple",
+      "url": "https://developer.apple.com/help/app-review/after-submitting-for-review/contact-app-review"
+    },
+    {
+      "big": "~50",
+      "label": "Cloned apps in 1 week",
+      "sub": "Drew a termination notice",
+      "who": "consumerlabs.app",
+      "url": "https://www.consumerlabs.app/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Before you submit",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Payments.",
+          "p": "Digital unlocks use in-app purchase. Restore works. Paid features show the price. Guideline 3.1.1.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/app-store/review/guidelines/"
+        },
+        {
+          "b": "Accounts.",
+          "p": "A working demo login. Deletion inside the app. Guidelines 2.1(a) and 5.1.1(v).",
+          "who": "Apple",
+          "url": "https://developer.apple.com/app-store/review/guidelines/"
+        },
+        {
+          "b": "Content.",
+          "p": "User content gets filter, report and block. Tracking asks first. Guidelines 1.2 and 5.1.2.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/app-store/review/guidelines/"
+        },
+        {
+          "b": "Metadata.",
+          "p": "Screenshots show the real app in use. Guideline 2.3.3.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/app-store/review/guidelines/"
+        },
+        {
+          "b": "Design and links.",
+          "p": "No placeholders. More than a website. Support and privacy URLs load.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/app-store/review/guidelines/"
+        }
+      ]
+    },
+    {
+      "title": "After a rejection",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Read the guideline.",
+          "p": "Find the number and the exact step that failed."
+        },
+        {
+          "b": "Reply with evidence.",
+          "p": "The guideline, the steps and a video. Stay clear and honest.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2086419927548809285"
+        },
+        {
+          "b": "Request a call.",
+          "p": "Give your time zone and language in the same Reply window.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/help/app-review/after-submitting-for-review/contact-app-review"
+        },
+        {
+          "b": "Appeal last.",
+          "p": "Cite the guideline and answer it point by point. 1 appeal per app.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board"
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "Test the app. Login below.",
+          "after": "Sign in with the demo account. Tap Plans, then Restore. A 2nd account has an expired subscription.",
+          "rule": "Notes"
+        },
+        {
+          "before": "Pro unlocks with a Stripe checkout.",
+          "after": "Pro unlocks with in-app purchase. Restore sits in Settings.",
+          "rule": "Pay"
+        },
+        {
+          "before": "This rejection is unfair. Please approve.",
+          "after": "The rejection cites 5.1.1(v). Deletion sits in Profile. Video of the 3 taps: [link].",
+          "rule": "Reply"
+        }
+      ]
+    },
+    {
+      "title": "What builders found",
+      "kind": "list",
+      "items": [
+        {
+          "b": "Offers need a heads-up.",
+          "p": "Extra paywalls and abandon offers go in review notes and need Apple's approval.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "b": "$2,700 from abandon offers.",
+          "p": "The same tactic Adam Lyttle dropped as not worth the review risk.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2104522475761455536"
+        },
+        {
+          "b": "Notes from a beginner.",
+          "p": "Write them for a total beginner, with no AI-written text.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2086419927548809285"
+        },
+        {
+          "b": "Ship fewer apps.",
+          "p": "Each submission brings the whole portfolio to Apple's attention.",
+          "who": "Adam Lyttle",
+          "url": "https://www.youtube.com/watch?v=hqdU_wmUuz0"
+        }
+      ]
+    }
+  ],
+  "sign": "Cite the guideline. Every time.",
+  "x": "My App Review rules, on 1 page.\n\nThe 12 common rejections, a check by area with guideline numbers, review notes and a reply plan for a no.\n\nGive it to your AI and it checks your app before you submit:"
+}
