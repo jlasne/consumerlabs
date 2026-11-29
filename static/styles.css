@@ -740,16 +740,6 @@ a.op-chip:hover { border-color:#141413; }
 
 /* ===== skills ===== */
 .sk-home { margin:0 0 clamp(44px,6vw,64px); }
-.sk-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:14px; }
-.sk-grid.small { grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); }
-.sk-card { display:grid; grid-template-rows:auto 1fr; background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; text-decoration:none; box-shadow:var(--shadow); transition:transform .2s, border-color .2s; }
-.sk-card:hover { transform:translateY(-3px); border-color:var(--ink); }
-.sk-img { display:block; aspect-ratio:1200 / 630; overflow:hidden; border-bottom:1px solid var(--line); background:#fff; }
-.sk-img img { width:100%; height:100%; object-fit:cover; display:block; }
-.sk-body { display:grid; gap:6px; padding:14px 16px 16px; align-content:start; }
-.sk-body b { font-size:17px; letter-spacing:-.02em; }
-.sk-body small { font-size:13.5px; line-height:1.45; color:var(--ink2); }
-.sk-go { font-size:13px; font-weight:600; margin-top:4px; }
 .kind.k-skill { background:var(--mark); color:#111; }
 .sk-page .crumb { margin-bottom:6px; }
 .sk-hero { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; padding:18px 0 30px; }
@@ -787,11 +777,6 @@ a.op-chip:hover { border-color:#141413; }
 .cover-foot { margin-top:auto; display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:16px; color:#6b6b67; }
 .cover-foot .op-brand { font-family:Inter, sans-serif; font-size:22px; color:#141413; }
 .cover-foot .op-brand .logo { width:34px; height:34px; }
-@media (max-width:600px) {
-  .sk-home .sk-grid { grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:80%; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -20px; padding:4px 20px 10px; scrollbar-width:none; }
-  .sk-home .sk-grid::-webkit-scrollbar { display:none; }
-  .sk-home .sk-card { scroll-snap-align:start; }
-}
 /* builders: 4 copies so the line always fills the screen; same speed */
 :is(.home,.mcp-page) .bubbles { animation-duration:160s; }
 @media (max-width:600px) { :is(.home,.mcp-page) .bubbles { animation-duration:120s; } }
@@ -810,17 +795,9 @@ a.op-chip:hover { border-color:#141413; }
 @media (min-width:761px) { .mcp-count { white-space:nowrap; } }
 /* latest skills on the home page: the newest one wide */
 .sk-latest { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
-.sk-latest .sk-card.wide { grid-column:1 / -1; grid-template-columns:1.2fr 1fr; grid-template-rows:none; align-items:center; }
-.sk-latest .sk-card.wide .sk-img { border-bottom:0; border-right:1px solid var(--line); height:100%; }
-.sk-latest .sk-card.wide .sk-body { padding:24px 26px; gap:10px; }
-.sk-latest .sk-card.wide .sk-body b { font-size:clamp(22px,2.6vw,28px); letter-spacing:-.03em; }
-.sk-latest .sk-card.wide .sk-body small { font-size:15.5px; }
-.sk-latest .sk-card.wide .kind { width:fit-content; }
 .mcp-count b { color:var(--ink); font-weight:800; background:var(--marker) left center / 100% 100% no-repeat; padding:0 .15em; }
 @media (max-width:700px) {
   .sk-latest { grid-template-columns:1fr; }
-  .sk-latest .sk-card.wide { grid-template-columns:1fr; }
-  .sk-latest .sk-card.wide .sk-img { border-right:0; border-bottom:1px solid var(--line); }
 }
 /* latest skills: 3 equal slots, the cover says it all; empty slots wait for the next skill */
 .sk-latest { grid-template-columns:repeat(3, minmax(0,1fr)); }
@@ -832,8 +809,10 @@ a.sk-slot:hover { transform:translateY(-3px); border-color:var(--ink); }
 .sk-slot.empty b { font-size:24px; color:var(--ink2); }
 .sk-slot.empty span { padding:0; font-size:12.5px; font-weight:500; color:var(--ink2); }
 @media (max-width:700px) {
-  .sk-latest { grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:72%; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -20px; padding:4px 20px 10px; scrollbar-width:none; }
-  .sk-latest::-webkit-scrollbar { display:none; }
+  .sk-home .sk-latest { grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:72%; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -20px; padding:4px 20px 10px; scrollbar-width:none; }
+  .sk-home .sk-latest::-webkit-scrollbar { display:none; }
+  main:not(.home) .sk-latest { grid-template-columns:1fr; }
+  main:not(.home) .sk-slot.empty { display:none; }
   .sk-slot { scroll-snap-align:start; }
 }
 /* the builders line under the count on /mcp */
@@ -841,3 +820,30 @@ a.sk-slot:hover { transform:translateY(-3px); border-color:var(--ink); }
 /* after signup: the next 2 steps */
 .done-box .done { margin-top:26px; }
 .done-next { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin:16px 0 0; }
+/* skill search: 1 slim row, filters fold out only when used */
+.js-only { display:none; }
+.js .js-only { display:block; }
+.sk-search { margin:0 0 18px; }
+.sk-bar { display:flex; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line); border-radius:999px; padding:4px 5px 4px 14px; transition:border-color .2s, box-shadow .2s; }
+.sk-bar:focus-within { border-color:var(--ink); box-shadow:3px 4px 0 var(--mark); }
+.sk-bar svg { width:17px; height:17px; flex:0 0 auto; fill:none; stroke:var(--ink2); stroke-width:2.2; stroke-linecap:round; }
+.sk-bar input { flex:1 1 auto; min-width:0; border:0; background:transparent; font:inherit; font-size:15px; padding:8px 0; outline:none; color:var(--ink); }
+.sk-active { display:flex; gap:6px; flex:0 1 auto; min-width:0; overflow:hidden; }
+.sk-active button { border:0; background:var(--mark); color:#111; font:inherit; font-size:12.5px; font-weight:600; padding:5px 10px; border-radius:999px; cursor:pointer; white-space:nowrap; }
+.sk-ftoggle { flex:0 0 auto; border:1px solid var(--line); background:transparent; font:inherit; font-size:13px; font-weight:600; padding:7px 13px; border-radius:999px; cursor:pointer; color:var(--ink); }
+.sk-ftoggle[aria-expanded="true"] { background:var(--ink); color:#fff; border-color:var(--ink); }
+.sk-filters { display:grid; grid-template-rows:0fr; transition:grid-template-rows .25s ease; }
+.sk-filters.open { grid-template-rows:1fr; }
+.sk-filters > div { overflow:hidden; display:flex; flex-wrap:wrap; gap:7px; padding:0 4px; }
+.sk-filters.open > div { padding:10px 4px 2px; }
+.sk-chip { border:1px solid var(--line); background:var(--card); font:inherit; font-size:13px; font-weight:500; padding:6px 11px; border-radius:999px; cursor:pointer; color:var(--ink); }
+.sk-chip small { color:var(--ink2); font-size:11px; margin-left:2px; }
+.sk-chip[aria-pressed="true"] { background:var(--ink); color:#fff; border-color:var(--ink); }
+.sk-chip[aria-pressed="true"] small { color:#cfcfca; }
+.sk-chip.dim { opacity:.4; }
+.sk-slot[hidden] { display:none; }
+.sk-none { font-size:15px; color:var(--ink2); margin:6px 0 18px; }
+.sk-none a { color:var(--ink); font-weight:600; }
+@media (max-width:600px) { .sk-active { display:none; } }
+@media (prefers-reduced-motion: reduce) { .sk-filters { transition:none; } }
+#sk-list { margin-bottom:22px; }

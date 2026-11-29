@@ -100,4 +100,78 @@
       setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
     });
   });
+  // ----- skill search: words, synonyms and tag filters, all live -----
+  const box = $('#sk-search');
+  if (box) {
+    const input = $('#sk-q', box);
+    const panel = $('#sk-filters', box);
+    const toggle = $('.sk-ftoggle', box);
+    const activeEl = $('#sk-active', box);
+    const chips = $$('.sk-chip', box);
+    const cards = $$('#sk-list .sk-slot:not(.empty)');
+    const empties = $$('#sk-list .sk-slot.empty');
+    const none = $('#sk-none');
+    const ask = $('#sk-ask');
+    const askBase = ask ? ask.href : '';
+    // Words people type, mapped to the words the skills use.
+    const SYN = {
+      subject: ['subject', 'email'], title: ['subject', 'title', 'headline', 'copy'], headline: ['headline', 'subject', 'copy'],
+      newsletter: ['newsletter', 'email'], mail: ['email'], emails: ['email'], inbox: ['email'], open: ['open', 'subject'],
+      aso: ['app store'], store: ['app store', 'google play'], screenshot: ['app store', 'store'], play: ['google play', 'app store'],
+      tweet: ['post', 'social'], twitter: ['post', 'social'], x: ['post', 'social'], linkedin: ['post', 'social'], thread: ['thread', 'post'],
+      onboarding: ['onboarding', 'app screens'], paywall: ['paywall', 'app screens'], screen: ['app screens', 'screen'],
+      landing: ['landing page'], website: ['landing page'], ad: ['ads', 'ad'], ugc: ['ads', 'script'], video: ['script', 'ads'],
+      write: ['writ', 'copy'], writing: ['writ', 'copy'], copy: ['copy', 'writ'], words: ['copy', 'phrases'], ai: ['ai wrote', 'human']
+    };
+    const norm = (t) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' ').trim();
+    const picked = new Set();
+    const read = new URLSearchParams(location.search);
+    if (read.get('q')) input.value = read.get('q');
+    (read.get('tag') || '').split(',').filter(Boolean).forEach((t) => picked.add(t));
+    const hasTag = (card, t) => card.dataset.tags.split('|').includes(t);
+    const match = (card, words) => {
+      const q = card.dataset.q;
+      if ([...picked].some((t) => !hasTag(card, t))) return false;
+      return words.every((w) => [w, ...(SYN[w] || [])].some((a) => q.includes(a) || (w.length > 3 && w.endsWith('s') && q.includes(w.slice(0, -1)))));
+    };
+    const open = (yes) => { panel.classList.toggle('open', yes); toggle.setAttribute('aria-expanded', String(yes)); };
+    const run = () => {
+      const words = norm(input.value).split(/\s+/).filter(Boolean);
+      let shown = 0;
+      cards.forEach((c) => { const ok = match(c, words); c.hidden = !ok; if (ok) shown++; });
+      const busy = words.length || picked.size;
+      empties.forEach((e) => { e.hidden = !!busy; });
+      chips.forEach((ch) => {
+        const t = ch.dataset.tag;
+        const on = picked.has(t);
+        ch.setAttribute('aria-pressed', String(on));
+        // A chip that would leave 0 skills fades out.
+        ch.classList.toggle('dim', !on && !cards.some((c) => hasTag(c, t) && match(c, words)));
+      });
+      activeEl.textContent = '';
+      picked.forEach((t) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = `${t} ×`;
+        b.addEventListener('click', () => { picked.delete(t); run(); });
+        activeEl.append(b);
+      });
+      toggle.textContent = picked.size ? `Filters ${picked.size}` : 'Filters';
+      if (none) { none.hidden = shown > 0; $('b', none).textContent = input.value.trim() || [...picked].join(', '); }
+      if (ask) ask.href = askBase + encodeURIComponent(input.value.trim());
+      const url = new URLSearchParams();
+      if (input.value.trim()) url.set('q', input.value.trim());
+      if (picked.size) url.set('tag', [...picked].join(','));
+      history.replaceState(null, '', location.pathname + (url.toString() ? `?${url}` : ''));
+    };
+    input.addEventListener('input', run);
+    input.addEventListener('focus', () => open(true));
+    toggle.addEventListener('click', () => open(!panel.classList.contains('open')));
+    chips.forEach((ch) => ch.addEventListener('click', () => { const t = ch.dataset.tag; if (picked.has(t)) picked.delete(t); else picked.add(t); run(); }));
+    // Fold the filters back when the reader leaves the bar without using them.
+    document.addEventListener('click', (e) => { if (!box.contains(e.target) && !picked.size) open(false); });
+    input.addEventListener('keydown', (e) => { if (e.key === 'Escape') { input.value = ''; picked.clear(); run(); open(false); input.blur(); } });
+    if (picked.size) open(true);
+    run();
+  }
 })();
