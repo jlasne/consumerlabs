@@ -1,0 +1,85 @@
+{
+  "slug": "app-growth-iceberg",
+  "category": "building",
+  "order": 2,
+  "kicker": "The app growth iceberg",
+  "from": "an idea by Adrian Partain, Pep AI",
+  "title": "The app growth <em>iceberg.</em>",
+  "one": "27 growth moves in 6 levels, from what every app does to what few builders know. Green dots link to builders who tested it.",
+  "lede": "The deeper you go, the fewer apps do it. Most apps stop at level 2. Each green dot links to a builder on consumerlabs who tested that move.",
+  "cite": "Iceberg by Adrian Partain. Level 6 comes from Pep AI's own tests and data. Green dots link to experiments on consumerlabs.",
+  "stats": [],
+  "sections": [
+    {
+      "title": "Level 1: everyone knows",
+      "kind": "chips",
+      "depth": 1,
+      "items": [
+        { "b": "App Store screenshots", "url": "/experiments/redid-his-app-store-screenshots" },
+        { "b": "Keywords in your title" },
+        { "b": "A free trial" },
+        { "b": "Posting on TikTok", "url": "/experiments/ran-20-tiktok-accounts-for-one-app-warmed" }
+      ]
+    },
+    {
+      "title": "Level 2: most apps do",
+      "kind": "chips",
+      "depth": 2,
+      "items": [
+        { "b": "Paywall after onboarding" },
+        { "b": "A yearly plan", "url": "/experiments/optimized-for-annual-subscriptions-at-39-99" },
+        { "b": "Asking for ratings" },
+        { "b": "Apple Search Ads", "url": "/experiments/ran-apple-search-ads-from-day-one-on" },
+        { "b": "Onboarding questions" }
+      ]
+    },
+    {
+      "title": "Level 3: fewer apps do",
+      "kind": "chips",
+      "depth": 3,
+      "items": [
+        { "b": "Ask their goal, then why" },
+        { "b": "A plan built from their answers" },
+        { "b": "Trial reminder before billing" },
+        { "b": "Rating prompt after a win", "url": "/experiments/asked-for-a-rating-during-onboarding-and-tweaked" }
+      ]
+    },
+    {
+      "title": "Level 4: apps that test",
+      "kind": "chips",
+      "depth": 4,
+      "items": [
+        { "b": "Testing your paywall", "url": "/resources/paywall-playbook" },
+        { "b": "Discount only on exit", "url": "/experiments/showed-an-exit-offer-like-a-lifetime-plan" },
+        { "b": "Win-back offers" },
+        { "b": "Testing your screenshots" },
+        { "b": "Prices set per country", "url": "/experiments/localized-pricing-screenshots-and-store-info-then-added" }
+      ]
+    },
+    {
+      "title": "Level 5: few builders know",
+      "kind": "chips",
+      "depth": 5,
+      "items": [
+        { "b": "Custom product page per ad" },
+        { "b": "Web checkout in the US" },
+        { "b": "Referrals with offer codes" },
+        { "b": "App Store in-app events" }
+      ]
+    },
+    {
+      "title": "Level 6: from Pep AI's own data",
+      "kind": "chips",
+      "depth": 6,
+      "items": [
+        { "b": "Sign-in as a pop-up", "url": "/experiments/put-sign-in-right-before-the-personalized-result-after" },
+        { "b": "Paywall note from the team" },
+        { "b": "First win by day 3" },
+        { "b": "Welcome screen shows the app" },
+        { "b": "Track revenue per download" }
+      ]
+    }
+  ],
+  "sign": "Go one level deeper.",
+  "x": "The app growth iceberg, by Adrian Partain.\n\nLevel 1: screenshots, a free trial, TikTok.\nLevel 6: sign-in as a pop-up, first win by day 3, revenue per download.\n\nThe moves builders tested, linked on 1 page:"
+}
