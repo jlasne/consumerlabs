@@ -15,6 +15,10 @@ claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
 
 | Skill | What it does |
 |---|---|
+| [`reddit-marketing`](skills/reddit-marketing/SKILL.md) | Get users from Reddit with story posts and helpful comments, without getting banned. |
+| [`founder-led-content`](skills/founder-led-content/SKILL.md) | Post your own videos that bring downloads, then turn the winners into ads. |
+| [`referrals-and-viral-loops`](skills/referrals-and-viral-loops/SKILL.md) | Users who bring users, with a reward, an ask and a K-factor you track. |
+| [`pick-an-app-idea`](skills/pick-an-app-idea/SKILL.md) | An app idea with proof people pay, tested before you write the code. |
 | [`ratings-and-reviews`](skills/ratings-and-reviews/SKILL.md) | More 5-star ratings, asked at the win moment, inside Apple's and Google's rules. |
 | [`meta-ads`](skills/meta-ads/SKILL.md) | Meta ads that pay back: weekly creative tests, judged on purchases, scaled in steps. |
 | [`localization`](skills/localization/SKILL.md) | New countries picked from your data, with local pages, prices and paywalls. |

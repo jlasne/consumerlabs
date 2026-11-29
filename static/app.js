@@ -126,7 +126,8 @@
       test: ['test', 'a/b'], ab: ['a/b', 'test'], abtest: ['a/b', 'test'], push: ['push', 'notification'], notifications: ['notification', 'push'],
       support: ['support', 'chat'], chat: ['chat', 'support'], posthog: ['posthog', 'usage', 'flag'], analytics: ['analytics', 'posthog'],
       segment: ['segment', 'group'], list: ['list', 'email'], automation: ['automat', 'sequence'], sequence: ['sequence', 'automat'], welcome: ['welcome', 'automat'],
-      creator: ['creator', 'ugc'], creators: ['creator', 'ugc'], influencer: ['creator', 'ugc'], tiktok: ['tiktok', 'creator', 'ugc'], asa: ['apple', 'search ads'], search: ['search', 'seo'], google: ['google', 'seo'], backlinks: ['backlink', 'seo'], personalize: ['personali', 'know your users'], personalization: ['personali', 'know your users'], users: ['user'],
+      creator: ['creator', 'ugc'], creators: ['creator', 'ugc'], influencer: ['creator', 'ugc'], tiktok: ['tiktok', 'video', 'your own content', 'creator'], reels: ['video', 'your own content'], shorts: ['video', 'your own content'], organic: ['organic', 'your own content', 'reddit'], founder: ['founder', 'your own content'],
+      viral: ['viral', 'referral', 'share'], referral: ['referral', 'invite', 'viral'], invite: ['invite', 'referral'], idea: ['idea', 'niche'], niche: ['niche', 'idea'], validate: ['valid', 'idea', 'fake funnel'], forum: ['reddit', 'forum'], community: ['reddit', 'community'], asa: ['apple', 'search ads'], search: ['search', 'seo'], google: ['google', 'seo'], backlinks: ['backlink', 'seo'], personalize: ['personali', 'know your users'], personalization: ['personali', 'know your users'], users: ['user'],
       write: ['writ', 'copy'], writing: ['writ', 'copy'], copy: ['copy', 'writ'], words: ['copy', 'phrases'], ai: ['ai wrote', 'human']
     };
     const norm = (t) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' ').trim();
