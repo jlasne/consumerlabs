@@ -10,7 +10,9 @@ import { homePage, experimentPage, buildersPage, builderPage, agentsPage, notFou
 import { mapData } from '../lib/map.js';
 import { loadKnowledge } from '../lib/knowledge.js';
 import { loadResources, resourcePath } from '../lib/resources.js';
-import { resourcesPage, resourcePage, onePagerCard, posterOnly } from '../lib/render-resources.js';
+import { posterOnly } from '../lib/render-resources.js';
+import { loadSkills, skillPath } from '../lib/skills.js';
+import { skillsPage, skillPage, skillCard, coverOnly } from '../lib/render-skills.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'public');
@@ -60,15 +62,20 @@ const write = (path, html, { sitemap = true, lastmod = db.updated } = {}) => {
 // Home, experiments (one page each), builders, AI agents. /mcp is the MCP endpoint (api/mcp.js).
 const knowledge = loadKnowledge();
 const res = loadResources(db);
-write('/', homePage(db, assets, { knowledge, res, onePagerCard }));
-write('/resources', resourcesPage(db, res, assets));
-for (const r of res.items) {
-  write(resourcePath(r), resourcePage(db, res, r, assets));
-  if (r.kind === 'one-pager') {
-    mkdirSync(join(OUT, 'poster'), { recursive: true });
-    writeFileSync(join(OUT, 'poster', `${r.slug}.html`), posterOnly(r, assets));
-  }
+const skills = loadSkills(db);
+write('/', homePage(db, assets, { knowledge, res, skills, skillCard }));
+// The skill library: a page per skill, the SKILL.md to download, and a bare cover for the image script.
+write('/skills', skillsPage(db, skills, assets));
+mkdirSync(join(OUT, 'skills'), { recursive: true });
+mkdirSync(join(OUT, 'cover'), { recursive: true });
+for (const s of skills) {
+  write(skillPath(s), skillPage(db, skills, s, assets));
+  writeFileSync(join(OUT, 'skills', `${s.slug}.md`), s.md + '\n');
+  writeFileSync(join(OUT, 'cover', `${s.slug}.html`), coverOnly(s, assets));
 }
+// One-pager posters stay as images for the skills that hold one.
+mkdirSync(join(OUT, 'poster'), { recursive: true });
+for (const r of res.onePagers) writeFileSync(join(OUT, 'poster', `${r.slug}.html`), posterOnly(r, assets));
 for (const x of db.experiments) write(xpPath(x), experimentPage(db, x, assets), { lastmod: x.date });
 write('/builders', buildersPage(db, assets));
 for (const b of db.builders) {

@@ -38,5 +38,17 @@ for (const slug of slugs) {
   await page.close();
   console.log(`✓ static/onepagers/${slug}.png and .pdf`);
 }
+// Skill covers: 1200 x 630, for the cards, the skill pages and social cards.
+const covers = existsSync(join(PUB, 'cover')) ? readdirSync(join(PUB, 'cover')).map((f) => f.replace(/\.html$/, '')) : [];
+const COVERS = join(ROOT, 'static', 'skills');
+mkdirSync(COVERS, { recursive: true });
+for (const slug of covers) {
+  const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
+  await page.goto(`http://127.0.0.1:4499/cover/${slug}`, { waitUntil: 'networkidle' });
+  await page.evaluate(() => document.fonts.ready);
+  await page.locator('#cover').screenshot({ path: join(COVERS, `${slug}.png`) });
+  await page.close();
+  console.log(`✓ static/skills/${slug}.png`);
+}
 await browser.close();
 server.close();

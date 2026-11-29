@@ -1117,3 +1117,76 @@ a.op-chip:hover { border-color:#141413; }
 .bubble.maker .av { border-color:var(--mark); box-shadow:0 0 0 2px var(--ink), 0 8px 22px -12px rgba(0,0,0,.45); }
 .bubble.maker em { position:absolute; top:-8px; left:50%; transform:translateX(-50%) rotate(-6deg); font:700 15px/1 var(--hand); font-style:normal; color:var(--ink); background:var(--mark); padding:2px 6px 3px; border-radius:6px; white-space:nowrap; }
 @media (min-width:601px) { .home .bubbles { max-width:620px; row-gap:18px; } }
+
+/* ===== home v5: builders drift in one line, left to right ===== */
+.home .bubbles-sec { width:100vw; margin:6px 0 clamp(36px,5vw,56px) calc(50% - 50vw); overflow:hidden; padding:14px 0 6px;
+  -webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.home .bubbles, .home .hero-lab .bubbles { flex-wrap:nowrap; justify-content:flex-start; align-items:flex-start; width:max-content; max-width:none; gap:22px; padding:6px 0; margin:0; animation:drift 80s linear infinite; }
+.home .bubbles:hover { animation-play-state:paused; }
+.home .bubble { width:64px; margin-top:0; animation:float var(--t,6s) ease-in-out var(--d,0s) infinite; }
+.home .bubble.dup { display:grid; }
+.home .bubble:nth-child(4n+1) { margin-top:2px !important; }
+.home .bubble:nth-child(4n+2) { margin-top:22px !important; }
+.home .bubble:nth-child(4n+3) { margin-top:8px !important; }
+.home .bubble:nth-child(4n) { margin-top:30px !important; }
+.home .bubble .av { width:54px; height:54px; }
+@keyframes drift { from { transform:translateX(-50%); } to { transform:translateX(0); } }
+@media (min-width:601px) { .home .bubbles { max-width:none; row-gap:0; } }
+@media (max-width:600px) { .home .bubbles { gap:14px; animation-duration:60s; } .home .bubble { width:56px; } .home .bubble .av { width:46px; height:46px; } }
+@media (prefers-reduced-motion: reduce) { .home .bubbles { animation:none; } .home .bubble { animation:none; } }
+
+/* ===== skills ===== */
+.sk-home { margin:0 0 clamp(44px,6vw,64px); }
+.sk-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:14px; }
+.sk-grid.small { grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); }
+.sk-card { display:grid; grid-template-rows:auto 1fr; background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; text-decoration:none; box-shadow:var(--shadow); transition:transform .2s, border-color .2s; }
+.sk-card:hover { transform:translateY(-3px); border-color:var(--ink); }
+.sk-img { display:block; aspect-ratio:1200 / 630; overflow:hidden; border-bottom:1px solid var(--line); background:#fff; }
+.sk-img img { width:100%; height:100%; object-fit:cover; display:block; }
+.sk-body { display:grid; gap:6px; padding:14px 16px 16px; align-content:start; }
+.sk-body b { font-size:17px; letter-spacing:-.02em; }
+.sk-body small { font-size:13.5px; line-height:1.45; color:var(--ink2); }
+.sk-go { font-size:13px; font-weight:600; margin-top:4px; }
+.steps-sub { margin:-8px auto 22px; max-width:560px; font-size:16px; color:var(--ink2); }
+.kind.k-skill { background:var(--mark); color:#111; }
+.sk-page .crumb { margin-bottom:6px; }
+.sk-hero { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; padding:18px 0 30px; }
+.sk-hero h1 { font-size:clamp(34px,5vw,54px); line-height:1.02; letter-spacing:-.045em; margin:10px 0 12px; }
+.sk-hero-img { width:100%; height:auto; border-radius:16px; border:1px solid var(--line); box-shadow:10px 12px 0 var(--mark); transform:rotate(1deg); }
+.sk-actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
+.sk-explain { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; margin:0 0 36px; }
+.sk-box { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px 20px; }
+.sk-box h2 { margin:0 0 8px; font-size:17px; letter-spacing:-.02em; }
+.sk-box p, .sk-box li { font-size:14.5px; line-height:1.55; color:var(--ink2); }
+.sk-box p { margin:0; }
+.sk-box ul { margin:0; padding-left:18px; }
+.sk-box code { font-size:12.5px; background:#efefea; padding:1px 5px; border-radius:5px; }
+.sk-prompts { list-style:none; padding:0 !important; }
+.sk-prompts li { padding:6px 0; border-top:1px solid var(--line); }
+.sk-prompts li:first-child { border-top:0; }
+.sk-inside { margin:0 0 40px; }
+.sk-parts { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 18px; }
+.sk-parts span { font-size:13.5px; font-weight:600; padding:6px 12px; border:1px solid var(--line); border-radius:999px; background:var(--card); }
+.sk-poster .op { margin-bottom:22px; }
+.sk-full { padding:6px 20px; }
+.sk-full summary { cursor:pointer; padding:12px 0; font-weight:700; }
+.sk-full .prose { margin:6px 0 18px; }
+@media (max-width:760px) { .sk-hero, .sk-explain { grid-template-columns:1fr; } .sk-hero-img { transform:none; box-shadow:6px 7px 0 var(--mark); } }
+
+/* skill cover, 1200 x 630 */
+.cover { width:1200px; height:630px; box-sizing:border-box; padding:56px 64px; background:#f7f7f5; background-image:radial-gradient(circle at 1px 1px, var(--dot) 1px, transparent 1.5px); background-size:22px 22px; display:flex; flex-direction:column; color:#141413; }
+.cover-top { display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:16px; color:#6b6b67; }
+.cover-badge { background:#141413; color:var(--mark); font-weight:600; letter-spacing:.14em; padding:6px 12px; border-radius:8px; }
+.cover-title { font-size:96px; font-weight:800; letter-spacing:-.055em; line-height:.98; margin:44px 0 18px; }
+.cover-title mark { animation:none; }
+.cover-one { font-size:28px; line-height:1.35; color:#2c2c2a; margin:0 0 22px; max-width:960px; }
+.cover-list { list-style:none; margin:0; padding:0; display:flex; gap:10px; flex-wrap:wrap; }
+.cover-list li { font-size:18px; font-weight:600; padding:8px 14px; background:#fff; border:1.5px solid #141413; border-radius:10px; }
+.cover-foot { margin-top:auto; display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:16px; color:#6b6b67; }
+.cover-foot .op-brand { font-family:Inter, sans-serif; font-size:22px; color:#141413; }
+.cover-foot .op-brand .logo { width:34px; height:34px; }
+@media (max-width:600px) {
+  .sk-home .sk-grid { grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:80%; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -20px; padding:4px 20px 10px; scrollbar-width:none; }
+  .sk-home .sk-grid::-webkit-scrollbar { display:none; }
+  .sk-home .sk-card { scroll-snap-align:start; }
+}

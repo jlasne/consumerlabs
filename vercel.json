@@ -21,6 +21,46 @@
   ],
   "redirects": [
     {
+      "source": "/resources",
+      "destination": "/skills",
+      "permanent": true
+    },
+    {
+      "source": "/resources/copywriting-rules",
+      "destination": "/skills/copywriting-rules",
+      "permanent": true
+    },
+    {
+      "source": "/resources/paywall-playbook",
+      "destination": "/skills/paywall-ab-tests",
+      "permanent": true
+    },
+    {
+      "source": "/resources/email-template-:rest",
+      "destination": "/skills/email-templates",
+      "permanent": true
+    },
+    {
+      "source": "/resources/email-benchmarks",
+      "destination": "/skills/email-benchmarks",
+      "permanent": true
+    },
+    {
+      "source": "/resources/email-definitions",
+      "destination": "/skills/email-benchmarks",
+      "permanent": true
+    },
+    {
+      "source": "/resources/email-copy-rules",
+      "destination": "/skills/copywriting-rules",
+      "permanent": true
+    },
+    {
+      "source": "/resources/:path*",
+      "destination": "/skills/email-list-playbook",
+      "permanent": true
+    },
+    {
       "source": "/experiments",
       "destination": "/",
       "permanent": false

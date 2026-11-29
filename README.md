@@ -13,8 +13,8 @@ Every email box says "Get Lab Notes": free, every Sunday. One signup on a browse
 | Page | Job |
 |---|---|
 | `/` | The Lab: explain it, then lead to the MCP. One-pagers, builders, Lab Notes below |
-| `/resources` | Every resource by category: one-pagers, the email list method, numbers, templates |
-| `/resources/<slug>` | One guide, template or sheet (markdown), or one one-pager (a poster to share on X) |
+| `/skills` | The skill library: each skill with its cover, explanation and SKILL.md download |
+| `/skills/<slug>` | One skill: what it does, when to use it, prompts, install, what's inside, the full SKILL.md (`/skills/<slug>.md`) |
 | `/experiments` | Find what works: search plus compact dropdowns (topic with live counts, builder, sort) and "with a number". Filters live in the URL, so a filtered list is a link |
 | `/experiments/<slug>` | One experiment for search engines: change, result, quote, builder, source, related. Set `"slug"` in the builder file to fix a URL |
 | `/builders` | Every builder |
@@ -64,7 +64,9 @@ npm run check      # build and fail on any warning (run before publishing)
 | `scripts/make-images.js` | Re-renders `static/og.png` and the touch icon |
 | `data/resources/<category>/*.md` | Guides, templates and sheets. Frontmatter: title, category, kind, group, order, one |
 | `data/onepagers/*.json` | One-pagers: stats, sections (cards, table, list, kill, steps, score, tools), sources on every item |
-| `lib/resources.js` | Loads resources, and answers `list_resources` and `get_resource` in the MCP |
+| `lib/resources.js` | Loads the resource files that skills are built from |
+| `lib/skills.js` | The skill library: which resources each skill bundles, its SKILL.md, and `list_skills` / `get_skill` in the MCP |
+| `data/knowledge-added.json` | Knowledge added in this repo on top of the octopus copy. It survives every pull |
 | `scripts/make-onepagers.js` | Renders each one-pager to `static/onepagers/<slug>.png` (needs Playwright, run locally) |
 | `scripts/export-drop.js` | Writes `drop/`: 1 file per builder plus the email playbook, to drop in the Knowledge folder |
 | `scripts/pull-knowledge.js` | Copies the Knowledge folder `consumerlabs` into `data/knowledge.json` |
