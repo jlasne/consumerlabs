@@ -838,3 +838,6 @@ a.sk-slot:hover { transform:translateY(-3px); border-color:var(--ink); }
 }
 /* the builders line under the count on /mcp */
 .mcp-page .bubbles-sec { margin-top:0; margin-bottom:clamp(24px,4vw,40px); }
+/* after signup: the next 2 steps */
+.done-box .done { margin-top:26px; }
+.done-next { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin:16px 0 0; }
