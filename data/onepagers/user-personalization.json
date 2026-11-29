@@ -1,0 +1,149 @@
+{
+  "slug": "user-personalization-poster",
+  "category": "onboarding",
+  "order": 3,
+  "kicker": "My know-your-users playbook",
+  "from": "onboarding questions, result screens, paywalls and user groups",
+  "title": "How to know <em>your users.</em>",
+  "one": "The personalization skill on 1 page: 4 onboarding questions, every answer used back, and groups for pushes, emails and offers.",
+  "lede": "Ask 4 questions in onboarding. Then every later screen, the paywall and every push and email use the answers.",
+  "stats": [
+    {
+      "big": "4",
+      "label": "Questions to ask",
+      "sub": "Goal, level, pain, source"
+    },
+    {
+      "big": "2",
+      "label": "Places each answer comes back",
+      "sub": "At least"
+    },
+    {
+      "big": "5%",
+      "label": "Users lost to a sign-in screen",
+      "sub": "At least, from that screen alone",
+      "who": "Kyan Santiago-Callin",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "big": "85%+",
+      "label": "Finished a 13-step onboarding",
+      "sub": "After measuring every step",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2068346460563743050"
+    }
+  ],
+  "sections": [
+    {
+      "title": "The 4 questions",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Goal.",
+          "p": "\"What do you want first?\" It drives the plan and the paywall headline."
+        },
+        {
+          "b": "Why.",
+          "p": "\"Why does it matter to you?\" It feeds the gap screen."
+        },
+        {
+          "b": "Level.",
+          "p": "\"Where are you today?\" It sets where the plan starts."
+        },
+        {
+          "b": "Source.",
+          "p": "\"How did you hear about us?\" It picks the paywall version."
+        },
+        {
+          "b": "4 options max.",
+          "p": "Quizzes with 4 options, aiming for 75%+ completion.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2091503229146194334"
+        }
+      ]
+    },
+    {
+      "title": "Use every answer back",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Echo it.",
+          "p": "The next screen repeats the answer."
+        },
+        {
+          "b": "Use the name.",
+          "p": "\"Personalise everything to the user.\"",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "b": "Show the gap.",
+          "p": "Their gear against the song's gear, then the fix.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "b": "Name the goal on the paywall.",
+          "p": "First name and plan in the copy lift conversion.",
+          "who": "RevenueCat",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "b": "Split by source.",
+          "p": "Paid-ad users get fewer free trials.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.consumerlabs.app/kyanbuilds"
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "Tell us about your fitness level.",
+          "after": "Where are you today? I can't run 1 km yet / I run 5 km.",
+          "rule": "Question"
+        },
+        {
+          "before": "Your personalized plan is ready!",
+          "after": "Sam, you run 2 km today. In 8 weeks you run 5 km.",
+          "rule": "Result"
+        },
+        {
+          "before": "Go Premium. Unlock all features.",
+          "after": "Sam, run your first 5 km by March 30.",
+          "rule": "Paywall"
+        }
+      ]
+    },
+    {
+      "title": "Use the groups later",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Group by goal",
+          "p": "3 to 5 groups, each named by what they want."
+        },
+        {
+          "h": "Email by group",
+          "p": "Interest segments lifted clicks 74.53% with 25.65% fewer unsubscribes.",
+          "who": "MailerLite, via consumerlabs.app",
+          "url": "https://www.consumerlabs.app/"
+        },
+        {
+          "h": "Watch users go through it",
+          "p": "30 onboarding calls in 2 weeks led to 933 updates.",
+          "who": "Chris Raroque",
+          "url": "https://x.com/raroque/status/2120267991514337332",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "4 questions. Every answer used.",
+  "x": "My know-your-users playbook, on 1 page.\n\n4 onboarding questions. Every answer comes back on the paywall and in every push.\n\nGive it to your AI and it plans your onboarding this way:"
+}

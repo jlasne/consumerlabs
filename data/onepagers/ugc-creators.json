@@ -1,0 +1,156 @@
+{
+  "slug": "ugc-creators-poster",
+  "category": "content",
+  "order": 3,
+  "kicker": "My UGC creator playbook",
+  "from": "finding, paying, briefing and scaling creators",
+  "title": "How to grow with <em>UGC creators.</em>",
+  "one": "The UGC creators skill on 1 page: prove 1 format yourself, vet on 2 numbers, pay for results and judge every video on downloads.",
+  "lede": "Creators scale a format that already works. Prove it with your own videos and hand it to small creators who post daily. Pay for downloads.",
+  "stats": [
+    {
+      "big": "$84K",
+      "label": "A month with about 10 creators",
+      "sub": "From $12K on his own videos",
+      "who": "Kyan Santiago-Callin",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "big": "75%",
+      "label": "Of winning ads were organic posts",
+      "sub": "Creator videos tested on Meta",
+      "who": "Kyan Santiago-Callin",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "big": "30%",
+      "label": "Reply rate in 48 hours",
+      "sub": "Outreach in the creator's language, for $30",
+      "who": "Nadia Zueva",
+      "url": "https://x.com/nestymee/status/2093226760984998191"
+    },
+    {
+      "big": "3 sec",
+      "label": "To show the core feature",
+      "sub": "Or no creator budget saves it",
+      "who": "Jake Castillo",
+      "url": "https://x.com/jakecastilloooo/status/2124228856064385222"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Find and sign",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Prove 1 format yourself.",
+          "p": "Kyan posted from 150 followers before hiring anyone."
+        },
+        {
+          "b": "Vet on 2 numbers.",
+          "p": "Median views and niche share. Ignore the best video.",
+          "who": "Marco",
+          "url": "https://x.com/maxzrco/status/2122791384294006985"
+        },
+        {
+          "b": "Go small and many.",
+          "p": "100 creators at 1 to 2K views beat 1 big influencer.",
+          "who": "Adrian Partain, Nov 2026"
+        },
+        {
+          "b": "Send volume.",
+          "p": "100+ DMs a day. Open with \"Paid promo?\"",
+          "who": "Adrian Partain, Nov 2026"
+        },
+        {
+          "b": "Sign the first 50 yourself.",
+          "p": "No head of growth before $50K a month.",
+          "who": "Jake Castillo",
+          "url": "https://x.com/jakecastilloooo/status/2123157636698853868"
+        }
+      ]
+    },
+    {
+      "title": "Brief and judge",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "9 formats, 3 examples each.",
+          "p": "Creators copy the examples as closely as possible.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "b": "Hook, then demo.",
+          "p": "Without it, 20 to 30% fewer downloads.",
+          "who": "Superwall",
+          "url": "https://youtu.be/D7eaHcznLZU?is=OMjel-jyCDsn4V4p"
+        },
+        {
+          "b": "Post daily.",
+          "p": "1 to 3 videos a day per creator."
+        },
+        {
+          "b": "Judge on downloads.",
+          "p": "200K influencer views brought 0 sales for George Lampropoulos.",
+          "who": "George Lampropoulos",
+          "url": "https://x.com/GeorgeLampro20/status/2121033609389756670"
+        },
+        {
+          "b": "Track each creator.",
+          "p": "A creator code in onboarding. Revenue per 1,000 views."
+        }
+      ]
+    },
+    {
+      "title": "Pay deals that held up",
+      "kind": "table",
+      "cols": ["Deal", "Terms"],
+      "rows": [
+        {
+          "cells": ["Base plus view bonuses", "$500 to $850 a month for about 30 videos, $50 at 50K views up to $600 at 1M"],
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "cells": ["Retainer plus views", "$200 a month for 30 videos plus $2 per 1,000 views, capped"],
+          "url": "https://www.youtube.com/watch?v=AKA2uYgwUyI"
+        },
+        {
+          "cells": ["Per video plus milestones", "$10 to $25 a video with a 500 to 1,000 view floor"],
+          "url": "https://www.youtube.com/watch?v=N2oWiwbBnmQ"
+        },
+        {
+          "cells": ["Fee plus commission", "A fee plus 15% commission, tracked by creator code"]
+        }
+      ]
+    },
+    {
+      "title": "Scale the winners",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Test posts as ads",
+          "p": "Every video in 1 shared folder. A weekly ad set at $100 to $300 a day.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "h": "Keep the app in frame",
+          "p": "Prank videos got 30M views and were not the best converting.",
+          "who": "Superwall",
+          "url": "https://www.youtube.com/watch?v=Qh314MypshM"
+        },
+        {
+          "h": "Grow in steps",
+          "p": "You, then 3 creators, then 10. Keep the ones with the best revenue per 1,000 views.",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "1 format. Many creators. Downloads.",
+  "x": "My UGC creator playbook, on 1 page.\n\nProve 1 format yourself. Vet on median views. Pay for downloads.\n\nGive it to your AI and it runs your creator program this way:"
+}

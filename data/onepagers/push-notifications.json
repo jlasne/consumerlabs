@@ -1,0 +1,141 @@
+{
+  "slug": "push-notifications-poster",
+  "category": "retention",
+  "order": 3,
+  "kicker": "My push notification rules",
+  "from": "what to send, when, the permission ask and streaks",
+  "title": "How to send <em>push notifications.</em>",
+  "one": "The push skill on 1 page: a no-push test, 4 push types, the permission ask, caps, streaks and what to measure.",
+  "lede": "Send fewer pushes, each tied to something the user did. Prove every push against a group that gets none.",
+  "stats": [
+    {
+      "big": "2x",
+      "label": "Retention with no pushes",
+      "sub": "Test it in your own app",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2068346460563743050"
+    },
+    {
+      "big": "1 to 2",
+      "label": "Marketing pushes a week",
+      "sub": "Opted in, with an opt-out in the app",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2114347402819690646"
+    },
+    {
+      "big": "2 days",
+      "label": "Trial reminder before the charge",
+      "sub": "As Duolingo does",
+      "who": "Mobbin",
+      "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+    },
+    {
+      "big": "+0.38%",
+      "label": "Daily learners from 2 streak freezes",
+      "sub": "Duolingo, up from 1 freeze",
+      "who": "Tim Gabe",
+      "url": "https://www.youtube.com/watch?v=IKrLPhaFcp4"
+    }
+  ],
+  "sections": [
+    {
+      "title": "What to send",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Action reminder.",
+          "p": "Tied to their own routine, like \"go on a run\".",
+          "who": "Wrestle AI, Superwall",
+          "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE"
+        },
+        {
+          "b": "Trial reminder.",
+          "p": "Let users pick the day. It builds trust.",
+          "who": "RevenueCat",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "b": "Unfinished step.",
+          "p": "5 minutes after close, then 4 days later.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "b": "Result ready.",
+          "p": "A recap or a score they can open."
+        }
+      ]
+    },
+    {
+      "title": "The permission ask",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Wait for the first win.",
+          "p": "A plan built or a first log saved."
+        },
+        {
+          "b": "Show your own pre-prompt.",
+          "p": "What you send, when and how to turn it off."
+        },
+        {
+          "b": "2 buttons.",
+          "p": "\"Yes, remind me\" or \"Not now\"."
+        },
+        {
+          "b": "Then the system dialog.",
+          "p": "Only after a yes. iOS shows it once."
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "Allow notifications to get the most out of the app!",
+          "after": "Want 1 reminder on run days? We send it at 7 pm.",
+          "rule": "Ask"
+        },
+        {
+          "before": "Don't lose your streak!!!",
+          "after": "Day 12. 1 run keeps it going. 1 freeze left.",
+          "rule": "Streak"
+        },
+        {
+          "before": "Hey! Come back and check out what's new!",
+          "after": "Your 5 km plan: week 3 starts today. 20 minutes.",
+          "rule": "Reminder"
+        }
+      ]
+    },
+    {
+      "title": "Rules that held up",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Forgive a missed day",
+          "p": "Streak freezes and vacation mode keep users who slip once.",
+          "who": "Tim Gabe",
+          "url": "https://www.youtube.com/watch?v=IKrLPhaFcp4"
+        },
+        {
+          "h": "Tag every push",
+          "p": "Log send, open and action per push ID. Cut the weakest each month."
+        },
+        {
+          "h": "Keep a no-push group",
+          "p": "Push cannot save a product that does not deliver results.",
+          "who": "RevenueCat",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Fewer pushes. Each one earned.",
+  "x": "My push notification rules, on 1 page.\n\nA no-push test first. 4 push types. The permission ask after the first win.\n\nGive it to your AI and it plans every push this way:"
+}

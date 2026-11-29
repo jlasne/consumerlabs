@@ -1,0 +1,87 @@
+{
+  "slug": "in-app-chat-support-poster",
+  "category": "retention",
+  "order": 3,
+  "kicker": "My in-app chat playbook",
+  "from": "support chat, cancel saves and review asks",
+  "title": "How to keep users with <em>in-app chat.</em>",
+  "one": "The in-app chat skill on 1 page: where the chat button goes, 3 proactive messages, save replies and the weekly fix loop.",
+  "lede": "A person 1 tap away fixes problems before they become cancels. Every chat ends with 1 outcome: a fix, a saved plan, a logged bug or a review ask.",
+  "stats": [
+    {
+      "big": "$30",
+      "label": "Refund worth paying",
+      "sub": "To cut churn by 10%",
+      "who": "George Lampropoulos",
+      "url": "https://x.com/GeorgeLampro20/status/2123728017084371126"
+    },
+    {
+      "big": "70%",
+      "label": "Of apps ignore exit surveys",
+      "sub": "A chat acts on the answer that day",
+      "who": "Mobbin",
+      "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+    },
+    {
+      "big": "3 weeks",
+      "label": "Before users churn",
+      "sub": "Check in before day 21",
+      "who": "Adam Lyttle",
+      "url": "https://x.com/adamlyttleapps/status/2024827979541708939"
+    },
+    {
+      "big": "1",
+      "label": "Outcome per chat",
+      "sub": "A fix, a save, a bug or a review"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where the chat goes",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        { "b": "Settings, top row.", "p": "\"Chat with [first name]\" if you are solo." },
+        { "b": "Error screens.", "p": "\"Tell us what happened\" opens the chat with the error." },
+        { "b": "The cancel path.", "p": "Next to cancel. Netflix cancels in 2 steps, ClassPass in 8.", "who": "Mobbin", "url": "https://www.youtube.com/watch?v=MQOfPYSYr70" },
+        { "b": "The paywall.", "p": "\"Questions? Ask us\" under the plans." },
+        { "b": "End of onboarding.", "p": "1 line from the founder who reads every message." }
+      ]
+    },
+    {
+      "title": "3 messages you send first",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        { "b": "After a failed action.", "p": "Name what failed, offer the fix, ask 1 question." },
+        { "b": "Before a cancel.", "p": "Wait 30 seconds after the cancel event, then ask why.", "who": "Frederick James", "url": "https://x.com/frederickjames/status/2114347402819690646" },
+        { "b": "After a key moment.", "p": "Name the result. Happy users get the review card." },
+        { "b": "Keep a holdout.", "p": "No notifications doubled 1 app's retention.", "who": "Frederick James", "url": "https://x.com/frederickjames/status/2068346460563743050" }
+      ]
+    },
+    {
+      "title": "Match the reply to the reason",
+      "kind": "table",
+      "cols": ["Reason", "Reply", "Offer"],
+      "rows": [
+        { "cells": ["Price", "Repeat their words", "A discount or a cheaper plan"], "url": "https://www.youtube.com/watch?v=MQOfPYSYr70" },
+        { "cells": ["Not using it", "Ask what got in the way", "A pause with an end date"], "url": "https://www.youtube.com/watch?v=MQOfPYSYr70" },
+        { "cells": ["Missing feature", "Ask what they want to do", "Log it, give a date"] },
+        { "cells": ["Bug", "Ask for a screenshot", "Fix it, add free days"] }
+      ]
+    },
+    {
+      "title": "Turn chats into fixes",
+      "kind": "cards",
+      "items": [
+        { "h": "Tag every chat", "p": "1 reason per chat, from a list of 6 to 8 tags." },
+        { "h": "Fix the top tag weekly", "p": "30 user calls led to 933 shipped updates.", "who": "Chris Raroque", "url": "https://x.com/raroque/status/2120267991514337332" },
+        { "h": "Price test = support test", "p": "A failed price test brought more tickets than ever.", "who": "Arthur", "url": "https://x.com/arthuryuzbashev/status/2124303372148986345" },
+        { "h": "Compare refunds", "p": "Median refund rate: 3.4% in North America.", "who": "RevenueCat", "url": "https://www.revenuecat.com/state-of-subscription-apps/", "dark": true }
+      ]
+    }
+  ],
+  "sign": "1 tap. 1 person. 1 fix.",
+  "x": "My in-app chat playbook, on 1 page.\n\nWhere the chat goes. 3 messages you send first. Replies that save a cancel.\n\nGive it to your AI and it plans your support chat this way:"
+}

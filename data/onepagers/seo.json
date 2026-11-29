@@ -1,0 +1,153 @@
+{
+  "slug": "seo-poster",
+  "category": "seo",
+  "order": 3,
+  "kicker": "My SEO playbook",
+  "from": "technical checks, commercial pages, backlinks and AI search",
+  "title": "How to do <em>SEO.</em>",
+  "one": "The SEO skill on 1 page: technical checks first, the content gap, commercial pages, backlinks from pages that rank and AI search citations.",
+  "lede": "SEO is a data game. Fix what blocks Google and ship the pages buyers search for. Then get listed where Google and ChatGPT look.",
+  "stats": [
+    {
+      "big": "10%",
+      "label": "Of SEO work is writing",
+      "sub": "The rest is data",
+      "who": "Ilias Ism",
+      "url": "https://x.com/illyism/status/2126328265862525366"
+    },
+    {
+      "big": "8",
+      "label": "US visits a month at DR 60",
+      "sub": "1 robots.txt line blocked Googlebot",
+      "who": "Ilias Ism",
+      "url": "https://x.com/illyism/status/2126672198429491354"
+    },
+    {
+      "big": "11.5 to 7.1",
+      "label": "Average position in 4 days",
+      "sub": "New titles plus 8 DR 50+ links",
+      "who": "Ilias Ism",
+      "url": "https://x.com/illyism/status/2119363700788248943"
+    },
+    {
+      "big": "38.7%",
+      "label": "Of traffic from AI citations",
+      "sub": "ChatGPT and Perplexity, 3,122 visitors",
+      "who": "Ilias Ism",
+      "url": "https://x.com/illyism/status/2119363700788248943"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Before you write",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Read robots.txt.",
+          "p": "Googlebot must load scripts, styles and images."
+        },
+        {
+          "b": "Check the firewall.",
+          "p": "Ilias's own firewall blocked AI crawlers for 6 months.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2124549798682611817"
+        },
+        {
+          "b": "Run the content gap.",
+          "p": "Ahrefs, against your top 3 competitors.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2126332319938289934"
+        },
+        {
+          "b": "Keep commercial intent.",
+          "p": "Low difficulty, close to what you sell."
+        },
+        {
+          "b": "Ship 5 or 6 pages.",
+          "p": "Before any generic blog post."
+        }
+      ]
+    },
+    {
+      "title": "Get found",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Write \"best X\" lists.",
+          "p": "1 list at position 7 brought 25 paying customers.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2119363700788248943"
+        },
+        {
+          "b": "Get on lists that skip you.",
+          "p": "Pitch the \"best X\" pages that name your competitors."
+        },
+        {
+          "b": "Link from sites above you.",
+          "p": "Sites linking to 2+ pages that outrank you.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2107998169653289234"
+        },
+        {
+          "b": "Run your buyers' prompts.",
+          "p": "Save every page ChatGPT cites. Get added to it."
+        },
+        {
+          "b": "Answer in forums.",
+          "p": "74% of AI Overviews checked cited Facebook, YouTube, Reddit or a forum.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2126996120014647556"
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "Our Blog | Habit Tips and More",
+          "after": "7 best habit tracker apps in 2026, tested",
+          "rule": "Title"
+        },
+        {
+          "before": "1,000 templated pages, 1 per keyword",
+          "after": "5 commercial pages, each written from real data",
+          "rule": "Pages"
+        },
+        {
+          "before": "Impressions up 15x, time to celebrate",
+          "after": "638,000 of them came from 1 bot. Check the queries.",
+          "rule": "Search Console"
+        }
+      ]
+    },
+    {
+      "title": "Push pages close to page 1",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Refresh pages ranked 8 to 20",
+          "p": "Answer every query they rank for. Update numbers and the year.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2120418039963509183"
+        },
+        {
+          "h": "Rewrite low click-through titles",
+          "p": "Searched phrase first, 1 number, who it is for."
+        },
+        {
+          "h": "Let agents do the on-page work",
+          "p": "30 days of agents: impressions up 96%, organic revenue up 79%.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2122901014613217626",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Data first. Pages that sell.",
+  "x": "My SEO playbook, on 1 page.\n\nTechnical checks first. Commercial pages before blog posts. Get on the lists that skip you.\n\nGive it to your AI and it plans your SEO this way:"
+}

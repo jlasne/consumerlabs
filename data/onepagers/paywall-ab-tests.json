@@ -1,0 +1,212 @@
+{
+  "slug": "paywall-ab-tests-poster",
+  "category": "paywall",
+  "order": 3,
+  "kicker": "My paywall testing playbook",
+  "from": "what to test, how to run it and how to read it",
+  "title": "How to test a <em>paywall.</em>",
+  "one": "The paywall testing skill on 1 page: 8 tests in order, the rules of a clean test and how to pick a winner.",
+  "lede": "Run 1 test at a time with the biggest lever first. Keep the side that earns more per install.",
+  "stats": [
+    {
+      "big": "1",
+      "label": "Change per test",
+      "sub": "2 changes hide the winner"
+    },
+    {
+      "big": "RPI",
+      "label": "Decides every test",
+      "sub": "Revenue per install, not conversion"
+    },
+    {
+      "big": "3+",
+      "label": "Tests a month",
+      "sub": "Up from 1 every 3 months",
+      "who": "Tim Gabe",
+      "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0"
+    },
+    {
+      "big": "25.7%",
+      "label": "Conversions on days 4 to 7",
+      "sub": "Let 7-day trials end",
+      "who": "RevenueCat, 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "8 tests, biggest lever first",
+      "kind": "table",
+      "cols": [
+        "Test",
+        "A",
+        "B",
+        "Seen"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Plan order",
+            "Monthly first",
+            "Yearly first",
+            "Yearly pick: 60% to 75%+"
+          ],
+          "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0"
+        },
+        {
+          "cells": [
+            "Extras",
+            "With credit packs",
+            "Subscription only",
+            "+14% subscription revenue"
+          ],
+          "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0"
+        },
+        {
+          "cells": [
+            "Trial or discount",
+            "Discounted month",
+            "Free trial",
+            "+140% revenue"
+          ],
+          "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0"
+        },
+        {
+          "cells": [
+            "Traffic source",
+            "1 paywall for all",
+            "Paid: fewer trials",
+            "Each group did better"
+          ],
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "cells": [
+            "Exit offer",
+            "Nothing",
+            "Lifetime on exit",
+            "$2,700 recovered"
+          ],
+          "url": "https://x.com/frederickjames/status/2104522475761455536"
+        },
+        {
+          "cells": [
+            "Plans",
+            "Weekly + yearly",
+            "Add monthly",
+            "Conversion up"
+          ],
+          "url": "https://x.com/frederickjames/status/2068346460563743050"
+        },
+        {
+          "cells": [
+            "Style",
+            "Full screen",
+            "Bottom sheet, 2 plans",
+            "A little better"
+          ],
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "cells": [
+            "Price",
+            "Current",
+            "Clearly higher, no trial",
+            "Less conversion, more per user"
+          ],
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        }
+      ]
+    },
+    {
+      "title": "Run a clean test",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Change 1 thing.",
+          "p": "A new price plus a new trial is 2 changes."
+        },
+        {
+          "b": "Split evenly.",
+          "p": "Both sides in the same days."
+        },
+        {
+          "b": "No trial on price tests.",
+          "p": "So price is the only change.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "b": "Split paid and organic.",
+          "p": "Test each group on its own."
+        },
+        {
+          "b": "Run 7 days plus the trial.",
+          "p": "Every trial in the test gets to end."
+        }
+      ]
+    },
+    {
+      "title": "Read the result",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Revenue per install first.",
+          "p": "The higher side leads."
+        },
+        {
+          "b": "Then conversion.",
+          "p": "Lower conversion with more revenue still wins."
+        },
+        {
+          "b": "Then refunds and tickets.",
+          "p": "A new price brought more support tickets than ever.",
+          "who": "Arthur",
+          "url": "https://x.com/arthuryuzbashev/status/2124303372148986345"
+        },
+        {
+          "b": "Then by country.",
+          "p": "A paywall won 20% in Japan and flopped in the US.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "b": "Recheck at 3 and 6 months.",
+          "p": "Refunds and chargebacks can erase a win.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        }
+      ]
+    },
+    {
+      "title": "Don't call it early",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "40 users",
+          "p": "Trusting a test this small is a founder mistake.",
+          "who": "Nadia Zueva",
+          "url": "https://x.com/nestymee/status/2110717746241826904"
+        },
+        {
+          "h": "200 users",
+          "p": "Too small a sample to draw a conclusion.",
+          "who": "Benji",
+          "url": "https://www.youtube.com/watch?v=Vtr3owjmyjc"
+        },
+        {
+          "h": "Week 6",
+          "p": "Freemium lands 22.9% of its conversions in week 6 or later.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "1 change. Revenue per install.",
+  "x": "My paywall testing rules, on 1 page.\n\n8 tests, biggest lever first. 1 change per test. Revenue per install picks the winner.\n\nGive it to your AI and it plans your next test:"
+}

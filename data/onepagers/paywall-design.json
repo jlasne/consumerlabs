@@ -1,0 +1,157 @@
+{
+  "slug": "paywall-design-poster",
+  "category": "paywall",
+  "order": 3,
+  "kicker": "My paywall design playbook",
+  "from": "placement, layout, headline, plans and trial terms",
+  "title": "How to design a <em>paywall.</em>",
+  "one": "The paywall design skill on 1 page: where it sits, the layout, the headline, the plans and the trial line.",
+  "lede": "Show the paywall right after the user sees their result. Name that result in the headline and ask for 1 tap.",
+  "stats": [
+    {
+      "big": "10.7%",
+      "label": "Hard paywall download-to-paid",
+      "sub": "Freemium: 2.1% by day 35",
+      "who": "RevenueCat, 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    },
+    {
+      "big": "75%+",
+      "label": "Pick yearly when it sits first",
+      "sub": "Up from 60%, monthly 1 tap away",
+      "who": "Tim Gabe",
+      "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0"
+    },
+    {
+      "big": "+14%",
+      "label": "New subscription revenue",
+      "sub": "After hiding credit packs",
+      "who": "Tim Gabe",
+      "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0"
+    },
+    {
+      "big": "2",
+      "label": "Plans on the sheet",
+      "sub": "Yearly plus 1 short plan"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where it sits",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "After the result.",
+          "p": "The user sees their own result, then the paywall."
+        },
+        {
+          "b": "Show the gap first.",
+          "p": "ToneAdapt shows the song's gear next to the user's gear, then the fix.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "b": "Name the buyer.",
+          "p": "Piano Pals sells to parents. Teens won't pay.",
+          "who": "Adam Lyttle",
+          "url": "https://x.com/adamlyttleapps/status/2080068771352551451"
+        },
+        {
+          "b": "Start hard.",
+          "p": "A hard paywall brings close to double the revenue per payer of freemium.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        }
+      ]
+    },
+    {
+      "title": "The screen",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Bottom sheet, 2 plans.",
+          "p": "It beat full-screen paywalls by a little.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "b": "Yearly first.",
+          "p": "Pre-selected. Monthly 1 tap away."
+        },
+        {
+          "b": "Hide the extras.",
+          "p": "Packs and lifetime stay off the main screen."
+        },
+        {
+          "b": "Headline: their result.",
+          "p": "Under 8 words, in their own terms."
+        },
+        {
+          "b": "1 trial line.",
+          "p": "Length, first charge date, price after, how to cancel."
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "Go Premium",
+          "after": "Your plan to run 5K in 8 weeks is ready.",
+          "rule": "Headline"
+        },
+        {
+          "before": "Pro, Pro+, Ultimate, Lifetime, Credits",
+          "after": "Yearly (pre-selected) and Weekly",
+          "rule": "Plans"
+        },
+        {
+          "before": "Unlock now!!!",
+          "after": "Start my 7-day free trial",
+          "rule": "Button"
+        },
+        {
+          "before": "*Terms apply",
+          "after": "Free for 7 days, then billed yearly. Cancel anytime.",
+          "rule": "Trial line"
+        }
+      ]
+    },
+    {
+      "title": "What builders measured",
+      "kind": "list",
+      "items": [
+        {
+          "b": "$10,578 in 62 days.",
+          "p": "A 5-section paywall built from 100+ paywalls, at about 10% conversion.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "b": "+20% in Japan.",
+          "p": "A long, detail-rich paywall. The same design flopped in the US.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "b": "15% of new revenue.",
+          "p": "A paywall on app open, once a week, for free users.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "b": "0.4% to 4.5%.",
+          "p": "Freemium conversion after a reverse trial on paywall close.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        }
+      ]
+    }
+  ],
+  "sign": "After the result. 1 tap.",
+  "x": "My paywall design rules, on 1 page.\n\nShow it after the result. Name the result in the headline. 2 plans, yearly first.\n\nGive it to your AI and it designs your paywall this way:"
+}

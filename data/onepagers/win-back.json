@@ -1,0 +1,169 @@
+{
+  "slug": "win-back-poster",
+  "category": "retention",
+  "order": 3,
+  "kicker": "My win-back playbook",
+  "from": "lapsed users, cancel flows, offers and timing",
+  "title": "How to bring <em>users back.</em>",
+  "one": "The win-back skill on 1 page: 4 groups of leavers, the save moment, the timeline by channel and the offer per reason.",
+  "lede": "Find who stopped or cancelled. Send each 1 message on the right channel, with an offer matched to why they left.",
+  "stats": [
+    {
+      "big": "20%",
+      "label": "Monthly churners who come back",
+      "sub": "Weekly 9%, annual 5%",
+      "who": "RevenueCat",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    },
+    {
+      "big": "31%",
+      "label": "Google Play cancels from failed billing",
+      "sub": "App Store: 14%",
+      "who": "RevenueCat",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    },
+    {
+      "big": "70%",
+      "label": "Apps that ignore exit survey answers",
+      "sub": "Read them and match the offer",
+      "who": "Mobbin",
+      "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+    },
+    {
+      "big": "30 sec",
+      "label": "After cancel, the discount push",
+      "sub": "For users who kept the app",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2114347402819690646"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Spot them: 4 groups",
+      "kind": "table",
+      "cols": [
+        "Group",
+        "Signal",
+        "First move"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Billing failed",
+            "The store reports a failed renewal",
+            "Fix the payment first"
+          ]
+        },
+        {
+          "cells": [
+            "Cancelled, still paid up",
+            "Auto-renew off",
+            "Save offer and what they lose"
+          ]
+        },
+        {
+          "cells": [
+            "Expired",
+            "Trial or plan ended",
+            "Offer at the next moment of need"
+          ]
+        },
+        {
+          "cells": [
+            "Quiet",
+            "No app open for a set number of days",
+            "In-app nudge before they cancel"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The save moment",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "1 question, no \"other\".",
+          "p": "2 in 3 apps with a survey include \"other\".",
+          "who": "Mobbin",
+          "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+        },
+        {
+          "b": "Match the offer.",
+          "p": "Budget gets a discount. Low use gets a pause.",
+          "who": "Mobbin",
+          "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+        },
+        {
+          "b": "Pause before cancel.",
+          "p": "Never ask to re-enter payment details.",
+          "who": "RevenueCat",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "b": "Personal goodbye.",
+          "p": "Name, end date, 1-tap restart.",
+          "who": "Mobbin",
+          "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+        }
+      ]
+    },
+    {
+      "title": "The timeline",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "30 seconds after cancel.",
+          "p": "A discount push.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "b": "Day access ends.",
+          "p": "A push to users whose plan expired.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "b": "Day 0, 4 and 10.",
+          "p": "3 emails, 1 action each.",
+          "who": "consumerlabs.app",
+          "url": "https://www.consumerlabs.app/"
+        },
+        {
+          "b": "Next moment of need.",
+          "p": "Return follows the need, not the campaign date.",
+          "who": "RevenueCat",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        }
+      ]
+    },
+    {
+      "title": "Offers that held up",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Discounts keep people",
+          "p": "Takers stay about 5 months longer. 1 in 10 still pay after a year.",
+          "who": "Mobbin",
+          "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+        },
+        {
+          "h": "Start small",
+          "p": "Open with 10% off, then test up."
+        },
+        {
+          "h": "Recheck at 3 and 6 months",
+          "p": "Refunds and re-cancels can turn a win net negative.",
+          "who": "RevenueCat",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Right group. Right time. 1 offer.",
+  "x": "My win-back playbook, on 1 page.\n\n4 groups of leavers. The save moment. 1 offer matched to why they left.\n\nGive it to your AI and it plans your win-backs this way:"
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "apple-ads-poster",
+  "category": "ads",
+  "order": 3,
+  "kicker": "My Apple Search Ads playbook",
+  "from": "campaign structure, keyword metrics, budget and cuts",
+  "title": "How to run <em>Apple Search Ads.</em>",
+  "one": "The Apple Search Ads skill on 1 page: check costs first, 4 campaign types, 1 exact ad group per paying keyword and every number read per keyword.",
+  "lede": "A handful of exact keywords bring the money. Find them and give each its own ad group. Raise the budget only when the numbers earn it.",
+  "stats": [
+    {
+      "big": "82%",
+      "label": "Spend on hidden search terms",
+      "sub": "Open the Search Terms report",
+      "who": "Adrià Martinez, Nov 2026"
+    },
+    {
+      "big": "22 to 32",
+      "label": "Installs per 1,000 impressions",
+      "sub": "Generic keywords. Brand ran at 175 to 390",
+      "who": "Adrià Martinez, Nov 2026"
+    },
+    {
+      "big": "$1K/mo",
+      "label": "In 25 days on a $100 credit",
+      "sub": "Country tiers and competitor keywords",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2091503229146194334"
+    },
+    {
+      "big": "1",
+      "label": "Exact ad group per paying keyword",
+      "sub": "With its own custom product page"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Set it up",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Check the cost first.",
+          "p": "Suggested bid against what 1 user pays. Adam Lyttle skipped this and made $0.",
+          "who": "Adam Lyttle",
+          "url": "https://x.com/adamlyttleapps/status/2080067253845082312"
+        },
+        {
+          "b": "Run 4 campaigns.",
+          "p": "Brand, category, competitor and discovery, each judged on its own number."
+        },
+        {
+          "b": "Split countries into tiers.",
+          "p": "US first, then AU, UK and JP, then the rest.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2091503229146194334"
+        },
+        {
+          "b": "Start on competitor names.",
+          "p": "3 to 5 direct rivals, capped daily spend."
+        },
+        {
+          "b": "Keep discovery small.",
+          "p": "Low bid, paying keywords as negatives."
+        }
+      ]
+    },
+    {
+      "title": "Read it per keyword",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Installs per 1,000 impressions.",
+          "p": "Tap-through rate x conversion rate x 1,000. Low scores cost more."
+        },
+        {
+          "b": "Brand apart.",
+          "p": "Brand is defense. Profit comes from generic keywords."
+        },
+        {
+          "b": "Payments, not taps.",
+          "p": "A 19% click rate ad made 0 purchases on Meta. A 1.5% one hit 4x.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://x.com/kyanbuilds/status/2125341490121499003"
+        },
+        {
+          "b": "Hidden terms.",
+          "p": "Read the Search Terms report every week. Add negatives."
+        },
+        {
+          "b": "Impression share.",
+          "p": "0 to 6% on paying keywords means budget leaks elsewhere.",
+          "who": "Adrià Martinez, Nov 2026"
+        }
+      ]
+    },
+    {
+      "title": "Cut or raise",
+      "kind": "table",
+      "cols": ["Keyword", "Action"],
+      "rows": [
+        { "cells": ["Pays back, low impression share", "Own exact ad group, raise the bid"] },
+        { "cells": ["Pays back, high impression share", "Raise the budget 20% at a time"] },
+        { "cells": ["Installs, 0 payments", "Remove it"] },
+        { "cells": ["High tap-through, low conversion", "New custom product page"] },
+        { "cells": ["Search Match at 7 per 1,000", "Pause it, as Adrià Martinez did"] }
+      ]
+    },
+    {
+      "title": "Budget",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "$20 to $50 a day",
+          "p": "Frederick James's start on competitor keywords, after $100 of free credits.",
+          "who": "Frederick James",
+          "url": "https://www.consumerlabs.app/"
+        },
+        {
+          "h": "$40 a day",
+          "p": "Adrian Partain's Search Ads budget instead of App Store search alone.",
+          "who": "Adrian Partain, Nov 2026"
+        },
+        {
+          "h": "Raise after the score",
+          "p": "No budget increase until installs per 1,000 impressions go up.",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Exact keywords. Real payments.",
+  "x": "My Apple Search Ads playbook, on 1 page.\n\nCheck costs first. 1 exact ad group per paying keyword. Read every number per keyword.\n\nGive it to your AI and it plans your campaigns this way:"
+}

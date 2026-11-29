@@ -1,0 +1,185 @@
+{
+  "slug": "pricing-and-trials-poster",
+  "category": "paywall",
+  "order": 3,
+  "kicker": "My pricing playbook",
+  "from": "plans, prices, trials and exit offers",
+  "title": "How to price a <em>subscription.</em>",
+  "one": "The pricing skill on 1 page: which plans, what each costs, trial or no trial and when to offer a discount.",
+  "lede": "Lead with a yearly plan that pays back on day 1. Price on revenue per user, and add a trial only where it earns more.",
+  "stats": [
+    {
+      "big": "5x",
+      "label": "Yearly revenue per install vs weekly",
+      "sub": "About 2x monthly",
+      "who": "RevenueCat, 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    },
+    {
+      "big": "+140%",
+      "label": "Revenue from a free trial",
+      "sub": "Against a discounted first month",
+      "who": "Tim Gabe",
+      "url": "https://www.youtube.com/watch?v=qJ4qYhTqAz0"
+    },
+    {
+      "big": "3x",
+      "label": "Yearly price vs weekly",
+      "sub": "Users stay about 3 weeks",
+      "who": "Adam Lyttle",
+      "url": "https://x.com/adamlyttleapps/status/2024827979541708939"
+    },
+    {
+      "big": "$2,700",
+      "label": "From an exit offer",
+      "sub": "Lifetime plan on abandoned checkout",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2104522475761455536"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Prices builders tested",
+      "kind": "table",
+      "cols": [
+        "Builder",
+        "Prices",
+        "Result"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Kyan Santiago-Callin",
+            "$35/yr + $9/wk",
+            "Best conversion, 8.6%"
+          ],
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "cells": [
+            "Kyan Santiago-Callin",
+            "$40/yr + $10/wk",
+            "7.6%, more revenue per user"
+          ],
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "cells": [
+            "Kyan Santiago-Callin",
+            "$29.99 vs $39.99",
+            "$29.99 won"
+          ],
+          "url": "https://x.com/kyanbuilds/status/2094433229763957047"
+        },
+        {
+          "cells": [
+            "Frederick James",
+            "$7.99/wk + $49.99/yr",
+            "Adding $14.99/mo raised conversion"
+          ],
+          "url": "https://x.com/frederickjames/status/2068346460563743050"
+        },
+        {
+          "cells": [
+            "Adam Lyttle",
+            "Yearly only",
+            "Adding weekly cut proceeds per user"
+          ],
+          "url": "https://x.com/adamlyttleapps/status/2024827979541708939"
+        }
+      ]
+    },
+    {
+      "title": "Pick the plans",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Yearly first.",
+          "p": "It pays back the cost of a buyer on day 1."
+        },
+        {
+          "b": "Add 1 short plan.",
+          "p": "Weekly or monthly. Judge it on revenue per user."
+        },
+        {
+          "b": "Weekly under $7.",
+          "p": "Above that, people rush to cancel.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "b": "Yearly from retention.",
+          "p": "Price it above what a weekly payer brings in."
+        },
+        {
+          "b": "Lifetime on exit.",
+          "p": "Shown only when they leave checkout."
+        }
+      ]
+    },
+    {
+      "title": "Trial or no trial",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "New app: no trial.",
+          "p": "Hard paywall, yearly plus 1 short plan.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2091503229146194334"
+        },
+        {
+          "b": "Watch refunds.",
+          "p": "A trial on a yearly plan brought his highest refund rate.",
+          "who": "Connor",
+          "url": "https://x.com/BusDownBonnor/status/2126116581591962074"
+        },
+        {
+          "b": "Longer converts better.",
+          "p": "17 to 32 days: 42.5%. 4 days or less: 25.5%.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "b": "Split by source.",
+          "p": "Paid users get fewer trials. Organic users get trials or lower prices.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "b": "Decide on revenue.",
+          "p": "Revenue per install after refunds."
+        }
+      ]
+    },
+    {
+      "title": "Rules that held up",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Cheaper brings complaints",
+          "p": "Price cuts on MediaFast brought louder complaints, quick quits and refunds.",
+          "who": "Arthur",
+          "url": "https://x.com/arthuryuzbashev/status/2124418354899460485"
+        },
+        {
+          "h": "Price by country",
+          "p": "A $10 US price becomes $4 in the Philippines.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "h": "Test higher first",
+          "p": "Lose It! doubled yearly from $40 to $80 to fund paid ads.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Yearly first. Price on revenue.",
+  "x": "My subscription pricing rules, on 1 page.\n\nYearly first. 1 short plan. A trial only where it earns more.\n\nGive it to your AI and it sets your prices this way:"
+}
