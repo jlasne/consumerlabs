@@ -9,8 +9,11 @@ import { loadResources } from '../lib/resources.js';
 
 const OUT = new URL('../drop/', import.meta.url);
 const db = loadDb();
+// Keep the list of files still waiting to be dropped.
+const pending = (() => { try { return readFileSync(new URL('PENDING.md', OUT), 'utf8'); } catch { return ''; } })();
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
+if (pending) writeFileSync(new URL('PENDING.md', OUT), pending);
 
 const topic = (s) => (TOPIC_BY_SLUG[s] || {}).name || s || 'Other';
 

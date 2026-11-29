@@ -6,6 +6,7 @@ Compiled by consumerlabs.app on 2026-11-29. Part 1: experiments from 14 app buil
 
 - Connor (@BusDownBonnor): experiments in consumer apps
 - George Lampropoulos (@GeorgeLampro20): experiments in consumer apps
+- Waiting to be dropped into Knowledge (octopus, consumerlabs folder)
 - Adam Lyttle (@adamlyttleapps): experiments in consumer apps
 - Adrian (adi) (@adrianabelarde): experiments in consumer apps
 - Alex Nguyen (@alexcooldev): experiments in consumer apps
@@ -242,6 +243,14 @@ Apps: AbMaxx ($50k/month, in under 4 months, 2026-11-19)
 - 3 steps: 1. Collect this week's cancel and refund requests in one sheet, with the reason each person gave. 2. Message each person with one short question asking what made them leave. 3. Group the answers, fix the most repeated reason, and compare cancellations over the next few weeks.
 
 Profile: https://www.consumerlabs.app/GeorgeLampro20
+
+---
+
+## Waiting to be dropped into Knowledge (octopus, consumerlabs folder)
+
+Drop these with the next builder, then delete the line.
+
+- BusDownBonnor.md (Connor, added 2026-11-29)
 
 ---
 
