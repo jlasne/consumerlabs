@@ -41,11 +41,34 @@
       "kind": "steps",
       "half": true,
       "items": [
-        { "b": "List 5 to 10 candidates.", "p": "Things users do, tied to the result they pay for." },
-        { "b": "1 cohort each.", "p": "\"Completed event or action\" in PostHog.", "url": "https://posthog.com/docs/data/cohorts" },
-        { "b": "Break down retention.", "p": "By candidate cohort. Pick the widest gap.", "url": "https://posthog.com/docs/product-analytics/retention" },
-        { "b": "Ask why.", "p": "30 calls led to 933 updates.", "who": "Chris Raroque", "url": "https://x.com/raroque/status/2120267991514337332" },
-        { "b": "Prove it.", "p": "Split new users with a feature flag.", "url": "https://posthog.com/docs/feature-flags/creating-feature-flags" }
+        {
+          "b": "List 5 to 10 candidates.",
+          "p": "Things users do, tied to the result they pay for."
+        },
+        {
+          "b": "1 cohort each.",
+          "p": "\"Completed event or action\" in PostHog.",
+          "url": "https://posthog.com/docs/data/cohorts",
+          "who": "PostHog docs"
+        },
+        {
+          "b": "Break down retention.",
+          "p": "By candidate cohort. Pick the widest gap.",
+          "url": "https://posthog.com/docs/product-analytics/retention",
+          "who": "PostHog docs"
+        },
+        {
+          "b": "Ask why.",
+          "p": "30 calls led to 933 updates.",
+          "who": "Chris Raroque",
+          "url": "https://x.com/raroque/status/2120267991514337332"
+        },
+        {
+          "b": "Prove it.",
+          "p": "Split new users with a feature flag.",
+          "url": "https://posthog.com/docs/feature-flags/creating-feature-flags",
+          "who": "PostHog docs"
+        }
       ]
     },
     {
@@ -54,32 +77,101 @@
       "half": true,
       "start": 6,
       "items": [
-        { "b": "New.", "p": "Signed up, no aha yet." },
-        { "b": "Healthy.", "p": "Did the aha N times in the window." },
-        { "b": "At risk.", "p": "Healthy last window, quiet now." },
-        { "b": "Back.", "p": "Quiet last window, healthy now." },
-        { "b": "Send with a property.", "p": "Behavioral cohorts can't filter destinations.", "url": "https://posthog.com/docs/data/cohorts" }
+        {
+          "b": "New.",
+          "p": "Signed up, no aha yet."
+        },
+        {
+          "b": "Healthy.",
+          "p": "Did the aha N times in the window."
+        },
+        {
+          "b": "At risk.",
+          "p": "Healthy last window, quiet now."
+        },
+        {
+          "b": "Back.",
+          "p": "Quiet last window, healthy now."
+        },
+        {
+          "b": "Send with a property.",
+          "p": "Behavioral cohorts can't filter destinations.",
+          "url": "https://posthog.com/docs/data/cohorts",
+          "who": "PostHog docs"
+        }
       ]
     },
     {
       "title": "Send the right message",
       "kind": "table",
-      "cols": ["State change", "Message", "When"],
+      "cols": [
+        "State change",
+        "Message",
+        "When"
+      ],
       "rows": [
-        { "cells": ["Healthy to at risk", "Last result plus 1 tap back", "The day it flips"] },
-        { "cells": ["At risk for a window", "Ask why, offer a pause", "1 window later"], "url": "https://www.youtube.com/watch?v=MQOfPYSYr70" },
-        { "cells": ["Trial user at risk", "Recap plus trial end date", "2 days before the end"], "url": "https://www.youtube.com/watch?v=MQOfPYSYr70" },
-        { "cells": ["Cancelled", "1 offer for their reason", "30 seconds after"], "url": "https://x.com/frederickjames/status/2114347402819690646" }
+        {
+          "cells": [
+            "Healthy to at risk",
+            "Last result plus 1 tap back",
+            "The day it flips"
+          ]
+        },
+        {
+          "cells": [
+            "At risk for a window",
+            "Ask why, offer a pause",
+            "1 window later"
+          ],
+          "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+        },
+        {
+          "cells": [
+            "Trial user at risk",
+            "Recap plus trial end date",
+            "2 days before the end"
+          ],
+          "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+        },
+        {
+          "cells": [
+            "Cancelled",
+            "1 offer for their reason",
+            "30 seconds after"
+          ],
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        }
       ]
     },
     {
       "title": "Watch the cohort",
       "kind": "cards",
       "items": [
-        { "h": "Keep a holdout", "p": "No notifications doubled 1 app's retention.", "who": "Frederick James", "url": "https://x.com/frederickjames/status/2068346460563743050" },
-        { "h": "Forgive a missed day", "p": "A 2nd streak freeze lifted daily learners 0.38%.", "who": "Tim Gabe", "url": "https://www.youtube.com/watch?v=IKrLPhaFcp4" },
-        { "h": "Win back by plan", "p": "Monthly churners return at 20%, annual at 5%.", "who": "RevenueCat", "url": "https://www.revenuecat.com/state-of-subscription-apps/" },
-        { "h": "Recheck at 3 and 6 months", "p": "A win can turn net negative later.", "who": "RevenueCat", "url": "https://www.revenuecat.com/state-of-subscription-apps/", "dark": true }
+        {
+          "h": "Keep a holdout",
+          "p": "No notifications doubled 1 app's retention.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2068346460563743050"
+        },
+        {
+          "h": "Forgive a missed day",
+          "p": "A 2nd streak freeze lifted daily learners 0.38%.",
+          "who": "Tim Gabe",
+          "url": "https://www.youtube.com/watch?v=IKrLPhaFcp4"
+        },
+        {
+          "h": "Win back by plan",
+          "p": "Monthly churners return at 20%, annual at 5%.",
+          "who": "RevenueCat",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "h": "Recheck at 3 and 6 months",
+          "p": "A win can turn net negative later.",
+          "who": "RevenueCat",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/",
+          "dark": true
+        }
       ]
     }
   ],
