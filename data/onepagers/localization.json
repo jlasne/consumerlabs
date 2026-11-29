@@ -1,0 +1,157 @@
+{
+  "slug": "localization-poster",
+  "category": "app-store",
+  "order": 3,
+  "kicker": "My localization playbook",
+  "from": "countries, translation order, local prices and paywalls",
+  "title": "How to take your app <em>global.</em>",
+  "one": "The localization skill on 1 page: which countries first, what to translate first, local prices and what to measure per country.",
+  "lede": "Get the US working, then pick countries from your own data. Translate the parts that sell first and measure each country on its own.",
+  "stats": [
+    {
+      "big": "+30%",
+      "label": "Revenue after localizing",
+      "sub": "Prices, screenshots and store info, plus a lifetime plan",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2121630458240962794"
+    },
+    {
+      "big": "+20%",
+      "label": "Revenue in Japan",
+      "sub": "A long paywall that flopped in the US",
+      "who": "RevenueCat, 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    },
+    {
+      "big": "7.1%",
+      "label": "North America download to trial",
+      "sub": "Western Europe 5.0% by day 30",
+      "who": "RevenueCat, 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    },
+    {
+      "big": "40+",
+      "label": "Store page languages",
+      "sub": "Done with Claude and the App Store Connect CLI",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2122145624439308762"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Which countries",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "US first.",
+          "p": "Months of ads in Germany failed. The same creatives made money in the US.",
+          "who": "Marco",
+          "url": "https://x.com/maxzrco/status/2124181795948331503"
+        },
+        {
+          "b": "Then by tier.",
+          "p": "Australia, the UK and Japan. Then Thailand, Germany and others.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2091503229146194334"
+        },
+        {
+          "b": "Follow your data.",
+          "p": "Organic downloads with no translation point to the next country."
+        },
+        {
+          "b": "Test the region first.",
+          "p": "A fake funnel found the best region. Sales came from day 1.",
+          "who": "Adam Lyttle",
+          "url": "https://x.com/adamlyttleapps/status/2069069177134936457"
+        }
+      ]
+    },
+    {
+      "title": "What to translate",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Store page text.",
+          "p": "Title, subtitle, description and keywords per language."
+        },
+        {
+          "b": "Screenshots.",
+          "p": "Captions on the first 3. Google shows default ones without them.",
+          "who": "Google Play",
+          "url": "https://support.google.com/googleplay/android-developer/answer/9844778"
+        },
+        {
+          "b": "Paywall.",
+          "p": "Store prices in local currency. Trial line in the local language."
+        },
+        {
+          "b": "Onboarding.",
+          "p": "Questions, result screen and local units."
+        },
+        {
+          "b": "Native check.",
+          "p": "A native speaker reads your top markets."
+        }
+      ]
+    },
+    {
+      "title": "Local prices",
+      "kind": "list",
+      "items": [
+        {
+          "b": "1 US ladder.",
+          "p": "$6.99 a week, $14.99 a month, $49.99 a year.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2121640550311022929"
+        },
+        {
+          "b": "Scale by spending power.",
+          "p": "$10 in the US becomes $4 in the Philippines.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "b": "175 storefronts.",
+          "p": "Apple's comparable prices follow taxes and exchange rates. Override them.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/manage-pricing-for-auto-renewable-subscriptions"
+        },
+        {
+          "b": "$32 vs $14.",
+          "p": "Year-1 value per payer, North America vs India and Southeast Asia.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        }
+      ]
+    },
+    {
+      "title": "Measure per country",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Page conversion.",
+          "p": "Downloads / product page views, against a control country."
+        },
+        {
+          "h": "Download to trial and paid.",
+          "p": "North America: 2.8% to paid by day 35. India and Southeast Asia: 0.7%.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "h": "Revenue per install.",
+          "p": "The number that decides each country and each ad tier."
+        },
+        {
+          "h": "1 change at a time.",
+          "p": "The 30% lift came from 3 changes at once. None gets the credit alone."
+        }
+      ]
+    }
+  ],
+  "sign": "1 country at a time.",
+  "x": "My localization rules, on 1 page.\n\nUS first, then pick countries from your data. Translate the store page, screenshots and paywall first. Measure each country.\n\nGive it to your AI and it plans your next countries this way:"
+}

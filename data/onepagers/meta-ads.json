@@ -1,0 +1,147 @@
+{
+  "slug": "meta-ads-poster",
+  "category": "ads",
+  "order": 3,
+  "kicker": "My Meta ads playbook",
+  "from": "setup, creative testing, budget, what to judge and when to scale",
+  "title": "How to run <em>Meta ads.</em>",
+  "one": "The Meta ads skill on 1 page: a funnel check, a weekly creative test, purchases over clicks and budgets raised in steps.",
+  "lede": "The video picks the buyer. Test new creator posts every week, judge each ad on purchases and raise spend only on proof.",
+  "stats": [
+    {
+      "big": "75%",
+      "label": "Winning ads from creator posts",
+      "sub": "Organic videos tested as Meta ads",
+      "who": "Kyan Santiago-Callin",
+      "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+    },
+    {
+      "big": "19%",
+      "label": "Click rate, 0 purchases",
+      "sub": "A 1.5% click rate ad returned 4x",
+      "who": "Kyan Santiago-Callin",
+      "url": "https://x.com/kyanbuilds/status/2125341490121499003"
+    },
+    {
+      "big": "$50",
+      "label": "Per creative before judging",
+      "sub": "0 conversions after that: stop it",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2091503229146194334"
+    },
+    {
+      "big": "~$2K",
+      "label": "Learning burn, first 2 weeks",
+      "sub": "Plan the cash before you start",
+      "who": "Superwall's guest",
+      "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Set it up",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Check the funnel first.",
+          "p": "Organic users already pay. Revenue per install is known."
+        },
+        {
+          "b": "Send purchase events.",
+          "p": "Meta SDK for installs. RevenueCat sends trials and renewals through the Conversions API.",
+          "who": "RevenueCat docs",
+          "url": "https://www.revenuecat.com/docs/integrations/attribution/meta-ads"
+        },
+        {
+          "b": "App promotion objective.",
+          "p": "1 testing campaign, 1 scaling campaign."
+        },
+        {
+          "b": "Broad audience.",
+          "p": "The creative is the targeting."
+        },
+        {
+          "b": "The US first.",
+          "p": "Same app, same videos: Germany lost money, the US made money.",
+          "who": "Marco",
+          "url": "https://x.com/maxzrco/status/2124181795948331503"
+        }
+      ]
+    },
+    {
+      "title": "Test every week",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Collect creator posts.",
+          "p": "Every organic video goes into 1 shared folder."
+        },
+        {
+          "b": "1 ad set a week.",
+          "p": "A batch of new videos at $100 to $300 a day. Meta picks.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "b": "Content over polish.",
+          "p": "Polished visuals made zero revenue at a high cost.",
+          "who": "Superwall's guest",
+          "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE"
+        },
+        {
+          "b": "5 concepts x 5 hooks.",
+          "p": "Cut losers, raise winners.",
+          "who": "Adrian Partain, Nov 2026"
+        },
+        {
+          "b": "Reuse winners.",
+          "p": "iOS winners as first Android ads: $25K in 5 weeks.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://x.com/kyanbuilds/status/2121382170912571637"
+        }
+      ]
+    },
+    {
+      "title": "Cut or scale",
+      "kind": "table",
+      "cols": ["Ad", "Action"],
+      "rows": [
+        { "cells": ["$50 spent, 0 conversions", "Stop it, move the money"] },
+        { "cells": ["High click rate, 0 purchases", "Pause it"] },
+        { "cells": ["Pays back", "Raise 20 to 30% every few days"], "url": "https://x.com/frederickjames/status/2091503229146194334" },
+        { "cells": ["Winner tiring", "Replace with this week's test winner"] },
+        { "cells": ["Account loses money", "Check the funnel, then test a second country"] }
+      ]
+    },
+    {
+      "title": "What to judge",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Profit, not revenue",
+          "p": "€897 spent, 397 installs, 26 subs, $889 back: not worth it yet.",
+          "who": "Marco",
+          "url": "https://x.com/maxzrco/status/2123817394950782987"
+        },
+        {
+          "h": "$24 per acquisition",
+          "p": "Close to 2x return on Meta, for 1 app.",
+          "who": "Superwall's guest",
+          "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE"
+        },
+        {
+          "h": "Read past day 7",
+          "p": "Freemium keeps converting into week 6. Day-7 return undercounts.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Real creatives. Real purchases.",
+  "x": "My Meta ads playbook, on 1 page.\n\nTest creator posts every week. Judge every ad on purchases. Scale in 20% steps.\n\nGive it to your AI and it plans your Meta ads this way:"
+}

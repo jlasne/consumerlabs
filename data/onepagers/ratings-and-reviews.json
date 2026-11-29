@@ -1,0 +1,150 @@
+{
+  "slug": "ratings-and-reviews-poster",
+  "category": "app-store",
+  "order": 3,
+  "kicker": "My ratings playbook",
+  "from": "the win moment, the native prompt, replies and fixes",
+  "title": "How to earn <em>5-star ratings.</em>",
+  "one": "The ratings and reviews skill on 1 page: when to ask, the store rules, how to reply and how to fix what bad reviews name.",
+  "lede": "Ask right after the user wins, with the native prompt only. Then answer every review and ship the fix it names.",
+  "stats": [
+    {
+      "big": "3",
+      "label": "iOS prompts per user a year",
+      "sub": "The system cap, in 365 days",
+      "who": "Apple",
+      "url": "https://developer.apple.com/documentation/storekit/requesting-app-store-reviews"
+    },
+    {
+      "big": "4.8",
+      "label": "Habit Kit on iOS",
+      "sub": "Over 7,400 ratings, built over years",
+      "who": "Starter Story Build",
+      "url": "https://www.youtube.com/watch?v=I2GG0lyb_RI"
+    },
+    {
+      "big": "20",
+      "label": "Asks for 1 feature",
+      "sub": "A strong signal to build it",
+      "who": "Starter Story Build",
+      "url": "https://www.youtube.com/watch?v=I2GG0lyb_RI"
+    },
+    {
+      "big": "0",
+      "label": "Questions before the prompt",
+      "sub": "No \"Do you like the app?\"",
+      "who": "Android Developers",
+      "url": "https://developer.android.com/guide/playcore/in-app-review"
+    }
+  ],
+  "sections": [
+    {
+      "title": "When to ask",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Name the win.",
+          "p": "\"The user has ___.\" A workout done, a habit checked, a level cleared."
+        },
+        {
+          "b": "Show it first.",
+          "p": "A success screen with their number, then a pause of a few seconds."
+        },
+        {
+          "b": "Ask after the task.",
+          "p": "Never at launch. Never as the result of a tap.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/documentation/storekit/requesting-app-store-reviews"
+        },
+        {
+          "b": "Gate it.",
+          "p": "Skip the first session, errors and open tickets. Wait after a dismissal."
+        }
+      ]
+    },
+    {
+      "title": "The rules",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Native prompt only.",
+          "p": "Apple disallows custom review prompts.",
+          "who": "Apple guideline 5.6.1",
+          "url": "https://developer.apple.com/app-store/review/guidelines/"
+        },
+        {
+          "b": "Space Android calls.",
+          "p": "A 2nd call in under a month might show nothing.",
+          "who": "Android Developers",
+          "url": "https://developer.android.com/guide/playcore/in-app-review"
+        },
+        {
+          "b": "Buttons go to the store.",
+          "p": "A \"Rate us\" button opens the store page, never the API."
+        },
+        {
+          "b": "No rewards, no filters.",
+          "p": "Paid, incentivized, filtered or fake reviews can get you expelled.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/app-store/review/guidelines/"
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "Do you love our app? Rate us 5 stars!",
+          "after": "Workout 3 of 3 done this week. Native prompt 3 seconds later.",
+          "rule": "The ask"
+        },
+        {
+          "before": "We're sorry for any inconvenience. Please contact support.",
+          "after": "The export crash is fixed in version 2.4, out today. Update and try again. Sam",
+          "rule": "Reply"
+        },
+        {
+          "before": "Ignore the 1-star wave.",
+          "after": "Tag each review, fix the top reason, reply with the version number.",
+          "rule": "Fix"
+        }
+      ]
+    },
+    {
+      "title": "What builders found",
+      "kind": "list",
+      "items": [
+        {
+          "b": "Bad ratings stay short term.",
+          "p": "When you listen and respond to users, in his words.",
+          "who": "Adrian (adi)",
+          "url": "https://x.com/adrianabelarde/status/2118372331500474571"
+        },
+        {
+          "b": "Reviews rank 2nd.",
+          "p": "Store page order: screenshots, reviews, name, icon.",
+          "who": "Frederick James",
+          "url": "https://x.com/_frederickjames/status/2076351086043033841"
+        },
+        {
+          "b": "Support asks work.",
+          "p": "In-app support asks happy customers for reviews.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2114347402819690646"
+        },
+        {
+          "b": "UK and Germany top 10 in 6 months.",
+          "p": "Habit Kit worked on keywords, screenshots and reviews from launch.",
+          "who": "Starter Story Build",
+          "url": "https://www.youtube.com/watch?v=I2GG0lyb_RI"
+        }
+      ]
+    }
+  ],
+  "sign": "Ask after the win.",
+  "x": "My ratings and reviews rules, on 1 page.\n\nAsk right after the win. Native prompt only. Reply to every bad review and ship the fix.\n\nGive it to your AI and it plans your rating asks this way:"
+}
