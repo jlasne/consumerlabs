@@ -1,0 +1,179 @@
+{
+  "slug": "email-segmentation-poster",
+  "category": "email",
+  "order": 3,
+  "kicker": "My email segmentation playbook",
+  "from": "activity tiers, buyers, sources and sunset rules",
+  "title": "How to segment an <em>email list.</em>",
+  "one": "The email segmentation skill on 1 page: 4 activity tiers, buyer and source tags, a send matrix and sunset rules.",
+  "lede": "Score readers on clicks, replies and purchases. Then pitch the readers who show intent and give quiet readers a light lane.",
+  "stats": [
+    {
+      "big": "4",
+      "label": "Activity tiers",
+      "sub": "Hot, warm, cooling and cold"
+    },
+    {
+      "big": "+100.95%",
+      "label": "Clicks on segmented sends",
+      "sub": "Against unsegmented ones",
+      "who": "Mailchimp, 2017",
+      "url": "https://mailchimp.com/resources/effects-of-list-segmentation-on-email-marketing-stats/"
+    },
+    {
+      "big": "7x",
+      "label": "Drop in opens after 30 quiet days",
+      "sub": "8.2% down to 1.1% on one day",
+      "who": "Twilio SendGrid, 2020",
+      "url": "https://www.twilio.com/en-us/blog/insights/email-sunset-policy"
+    },
+    {
+      "big": "< 0.1%",
+      "label": "Spam complaints",
+      "sub": "Shrink the segment above it",
+      "who": "Google, 2024",
+      "url": "https://support.google.com/a/answer/14229414"
+    }
+  ],
+  "sections": [
+    {
+      "title": "The 4 tiers",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Hot.",
+          "p": "Clicked, replied or bought in the last 30 days."
+        },
+        {
+          "b": "Warm.",
+          "p": "Opened in 30 days, or clicked 31 to 60 days ago."
+        },
+        {
+          "b": "Cooling.",
+          "p": "No click or reply for 61 to 90 days."
+        },
+        {
+          "b": "Cold.",
+          "p": "No click or reply for 91 days or more."
+        }
+      ]
+    },
+    {
+      "title": "The tags",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Intent.",
+          "p": "Offer click, sales question or sales page visit in 60 days."
+        },
+        {
+          "b": "Buyer.",
+          "p": "Bought X. Leaves the launch emails for X."
+        },
+        {
+          "b": "Repeat buyer.",
+          "p": "2 purchases or 1 renewal. Gets early access."
+        },
+        {
+          "b": "Source.",
+          "p": "1 form or link per signup spot. Kept forever."
+        },
+        {
+          "b": "Interest.",
+          "p": "1 click in a preference email. 74.53% more clicks.",
+          "who": "Mailchimp, 2017",
+          "url": "https://mailchimp.com/resources/effects-of-list-segmentation-on-email-marketing-stats/"
+        }
+      ]
+    },
+    {
+      "title": "Who gets what",
+      "kind": "table",
+      "cols": [
+        "Group",
+        "Gets",
+        "How often"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Hot or warm with intent",
+            "The full launch sequence",
+            "Launch window"
+          ]
+        },
+        {
+          "cells": [
+            "Hot, no intent",
+            "1 offer email plus regular issues",
+            "Main cadence"
+          ]
+        },
+        {
+          "cells": [
+            "Warm, no intent",
+            "Regular issues",
+            "Main cadence"
+          ]
+        },
+        {
+          "cells": [
+            "Cooling",
+            "3 recovery emails",
+            "Day 0, 4 and 10"
+          ]
+        },
+        {
+          "cells": [
+            "Quiet lane",
+            "1 best-of with \"keep me in\"",
+            "Monthly"
+          ]
+        },
+        {
+          "cells": [
+            "Lapsed monthly subscriber",
+            "1 win-back offer. 20% of monthly churners come back.",
+            "Per flow"
+          ],
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        }
+      ]
+    },
+    {
+      "title": "Sunset rules",
+      "kind": "list",
+      "items": [
+        {
+          "b": "Hard bounce.",
+          "p": "Remove the same day."
+        },
+        {
+          "b": "Stop.",
+          "p": "Remove within 2 days of an unsubscribe or stop reply.",
+          "who": "Google, 2024",
+          "url": "https://support.google.com/a/answer/14229414"
+        },
+        {
+          "b": "Day 61.",
+          "p": "Start recovery: 3 emails over 10 days."
+        },
+        {
+          "b": "No answer.",
+          "p": "Move to the quiet lane, 1 email a month."
+        },
+        {
+          "b": "Final cut.",
+          "p": "Send 1 reconfirm email, then remove at the owner's cutoff.",
+          "who": "Yahoo, 2024",
+          "url": "https://senders.yahooinc.com/best-practices/"
+        }
+      ]
+    }
+  ],
+  "sign": "Sell to the hand that's raised.",
+  "x": "My email segmentation playbook, on 1 page.\n\n4 tiers scored on clicks. Tags for buyers and sources. A sunset rule for quiet readers.\n\nGive it to your AI and it sorts your list this way:"
+}

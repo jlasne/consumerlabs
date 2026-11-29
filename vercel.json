@@ -48,11 +48,6 @@
       "permanent": false
     },
     {
-      "source": "/skills/paywall-ab-tests",
-      "destination": "/skills",
-      "permanent": false
-    },
-    {
       "source": "/resources",
       "destination": "/skills",
       "permanent": true
@@ -64,7 +59,7 @@
     },
     {
       "source": "/resources/paywall-playbook",
-      "destination": "/skills",
+      "destination": "/skills/paywall-ab-tests",
       "permanent": true
     },
     {

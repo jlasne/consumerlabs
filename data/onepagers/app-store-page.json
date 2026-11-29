@@ -1,0 +1,176 @@
+{
+  "slug": "app-store-page-poster",
+  "category": "app-store",
+  "order": 3,
+  "kicker": "My App Store page playbook",
+  "from": "screenshots, title, keywords, ratings and tests",
+  "title": "How to build an <em>App Store page.</em>",
+  "one": "The App Store page skill on 1 page: the first screenshot, title and subtitle, keywords, ratings and the tests that prove each change.",
+  "lede": "Visitors decide in 3 to 5 seconds. Sell the best real screen first, put the keyword people search in the title and test 1 change at a time.",
+  "stats": [
+    {
+      "big": "+7%",
+      "label": "Download conversion",
+      "sub": "From new screenshots alone",
+      "who": "Chris Raroque",
+      "url": "https://x.com/raroque/status/2123301848798961837"
+    },
+    {
+      "big": "+61%",
+      "label": "Downloads from a screenshot test",
+      "sub": "With no keyword change",
+      "who": "App Masters, 2026",
+      "url": "https://www.youtube.com/watch?v=4RpS1BMJEaw"
+    },
+    {
+      "big": "98%",
+      "label": "Habit Kit users from store search",
+      "sub": "No other marketing",
+      "who": "Starter Story Build, 2026",
+      "url": "https://www.youtube.com/watch?v=I2GG0lyb_RI"
+    },
+    {
+      "big": "~30%",
+      "label": "Revenue after localizing",
+      "sub": "Plus a lifetime plan, shipped together",
+      "who": "Frederick James",
+      "url": "https://x.com/frederickjames/status/2121630458240962794"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Work in this order",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Screenshots.",
+          "p": "The first 3 do the selling.",
+          "who": "Frederick James",
+          "url": "https://x.com/_frederickjames/status/2076351086043033841"
+        },
+        {
+          "b": "Reviews.",
+          "p": "Ask after a win. Reply to every bad one."
+        },
+        {
+          "b": "Name and subtitle.",
+          "p": "Main keyword first. No repeated words."
+        },
+        {
+          "b": "Icon.",
+          "p": "Change it last and test it."
+        }
+      ]
+    },
+    {
+      "title": "The first 3 screenshots",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Best real screen first.",
+          "p": "Never a welcome or onboarding screen."
+        },
+        {
+          "b": "Big title, small subtitle.",
+          "p": "3 titles tell 1 story.",
+          "who": "Adam Lyttle",
+          "url": "https://x.com/adamlyttleapps/status/1959186860326216018"
+        },
+        {
+          "b": "1 result per caption.",
+          "p": "Under 8 words."
+        },
+        {
+          "b": "Real features only.",
+          "p": "Apple rejects screens the app can't back up."
+        },
+        {
+          "b": "Swap for the season.",
+          "p": "New caption 1 for Christmas or Valentine's Day."
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "The ultimate all-in-one habit tracking experience",
+          "after": "See your streak grow every day",
+          "rule": "Caption"
+        },
+        {
+          "before": "Welcome to the app!",
+          "after": "Your week of habits on 1 screen",
+          "rule": "Screen 1"
+        },
+        {
+          "before": "Lumo: The Smart Productivity Companion",
+          "after": "Habit Tracker: Lumo",
+          "rule": "Title"
+        },
+        {
+          "before": "Your best life starts here",
+          "after": "Build streaks you keep",
+          "rule": "Subtitle"
+        }
+      ]
+    },
+    {
+      "title": "Test every change",
+      "kind": "list",
+      "items": [
+        {
+          "b": "Product Page Optimization.",
+          "p": "Up to 3 sets against the current page, on real visitors.",
+          "who": "Arthur Yuzbashev",
+          "url": "https://x.com/arthuryuzbashev/status/2123071516514332862"
+        },
+        {
+          "b": "1 change per test.",
+          "p": "Screenshot 1 first. Never compare this week to last week."
+        },
+        {
+          "b": "The queue.",
+          "p": "Order, then social proof, then a person in front.",
+          "who": "App Masters, 2026",
+          "url": "https://www.youtube.com/watch?v=4RpS1BMJEaw"
+        },
+        {
+          "b": "The math.",
+          "p": "A 10 to 15% lift on 10,000 downloads adds 1,000 to 1,500.",
+          "who": "App Masters, 2026",
+          "url": "https://www.youtube.com/watch?v=4RpS1BMJEaw"
+        }
+      ]
+    },
+    {
+      "title": "Keywords",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Research before naming",
+          "p": "Popularity high, difficulty you can win.",
+          "who": "Starter Story Build, 2026",
+          "url": "https://www.youtube.com/watch?v=I2GG0lyb_RI"
+        },
+        {
+          "h": "Check the ad cost",
+          "p": "Adam Lyttle's Spanish game made $0. Ads cost too much.",
+          "who": "Adam Lyttle",
+          "url": "https://x.com/adamlyttleapps/status/2080067253845082312"
+        },
+        {
+          "h": "Fill all 100 characters",
+          "p": "Commas, no spaces, no repeats, no competitor names.",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Sell the best screen first.",
+  "x": "My App Store page playbook, on 1 page.\n\nThe first screenshot, the title people search and 1 test per change.\n\nGive it to your AI and it writes your store page this way:"
+}

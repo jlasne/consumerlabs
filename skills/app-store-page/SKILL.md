@@ -190,6 +190,7 @@ A custom product page is a second version of your page with its own screenshots 
 - Adrian Partain puts "a custom product page per ad" on level 5 of his app growth iceberg, a move few builders use (Adrian Partain, 2026).
 - Adrià Martinez gives each paying Apple Ads keyword its own exact-match ad group and its own custom product page (Adrià Martinez, 2026). Each page keeps the same screenshots with a new cover and a new order that match the search.
 - Match screenshot 1 to the ad or the search that sent the visitor.
+- The apple-ads skill covers the ad side: keywords, bids and ad groups.
 
 ### In-app events
 

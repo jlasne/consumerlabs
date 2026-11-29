@@ -888,3 +888,4 @@ a.sk-slot:hover { transform:translateY(-3px); border-color:var(--ink); }
   .op-grid { grid-template-columns:1fr; }
 }
 .poster-only .op-stats { grid-template-columns:repeat(4, minmax(0,1fr)); }
+.prose a, .prose code { overflow-wrap:anywhere; }

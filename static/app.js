@@ -121,6 +121,12 @@
       tweet: ['post', 'social'], twitter: ['post', 'social'], x: ['post', 'social'], linkedin: ['post', 'social'], thread: ['thread', 'post'],
       onboarding: ['onboarding', 'app screens'], paywall: ['paywall', 'app screens'], screen: ['app screens', 'screen'],
       landing: ['landing page'], website: ['landing page'], ad: ['ads', 'ad'], ugc: ['ads', 'script'], video: ['script', 'ads'],
+      churn: ['churn', 'win-back', 'bring users back', 'retention'], retention: ['retention', 'churn'], retain: ['retention', 'churn'],
+      price: ['pric', 'paywall', 'trial'], pricing: ['pric', 'paywall', 'trial'], trial: ['trial', 'pric'], subscription: ['subscription', 'paywall', 'pric'], conversion: ['conver', 'paywall', 'test'],
+      test: ['test', 'a/b'], ab: ['a/b', 'test'], abtest: ['a/b', 'test'], push: ['push', 'notification'], notifications: ['notification', 'push'],
+      support: ['support', 'chat'], chat: ['chat', 'support'], posthog: ['posthog', 'usage', 'flag'], analytics: ['analytics', 'posthog'],
+      segment: ['segment', 'group'], list: ['list', 'email'], automation: ['automat', 'sequence'], sequence: ['sequence', 'automat'], welcome: ['welcome', 'automat'],
+      creator: ['creator', 'ugc'], creators: ['creator', 'ugc'], influencer: ['creator', 'ugc'], tiktok: ['tiktok', 'creator', 'ugc'], asa: ['apple', 'search ads'], search: ['search', 'seo'], google: ['google', 'seo'], backlinks: ['backlink', 'seo'], personalize: ['personali', 'know your users'], personalization: ['personali', 'know your users'], users: ['user'],
       write: ['writ', 'copy'], writing: ['writ', 'copy'], copy: ['copy', 'writ'], words: ['copy', 'phrases'], ai: ['ai wrote', 'human']
     };
     const norm = (t) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' ').trim();

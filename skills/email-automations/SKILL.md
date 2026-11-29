@@ -163,6 +163,8 @@ What good looks like: Klaviyo counts a re-engagement open rate above 10% as a su
 
 ## Part 8. Lapsed subscriber win-back (apps)
 
+This part covers the email side only. The win-back skill covers the cancel flow, failed billing and push or in-app messages.
+
 Shorter plans come back more. Monthly churners reactivated at 20%, weekly at 9% and annual at 5% ([RevenueCat, 2026](https://www.revenuecat.com/state-of-subscription-apps/)). RevenueCat lists win-backs and second-time discounts among the lifecycle offers that raise blended revenue per user ([RevenueCat, 2026](https://www.revenuecat.com/state-of-subscription-apps/)).
 
 - **Trigger:** a trial ended without a purchase, or a subscription expired. Frederick James tells builders without Apple's Retention API to message exactly these users ([source](https://x.com/frederickjames/status/2114347402819690646)).

@@ -1,0 +1,194 @@
+{
+  "slug": "email-automations-poster",
+  "category": "email",
+  "order": 3,
+  "kicker": "My email automations playbook",
+  "from": "welcome, win-back, launch and post-purchase flows",
+  "title": "How to automate your <em>emails.</em>",
+  "one": "The email automations skill on 1 page: 7 flows, each with a trigger, timing, a goal and 1 action per email.",
+  "lede": "A flow sends 1 email to 1 reader the moment they act. Build the welcome first, then the flows that sell and the flows that win readers back.",
+  "stats": [
+    {
+      "big": "16x",
+      "label": "Money per automated email",
+      "sub": "$2.87 vs $0.18 per send",
+      "who": "Omnisend, 2026",
+      "url": "https://www.omnisend.com/latest-news/omnisend-study-ecommerce-orders-doubled-in-2025-with-the-top-5-of-brands-driving-over-half-of-growth/"
+    },
+    {
+      "big": "16.6%",
+      "label": "Welcome email click rate",
+      "sub": "Against 3.84% for newsletters",
+      "who": "GetResponse, 2023",
+      "url": "https://www.getresponse.com/resources/reports/email-marketing-benchmarks"
+    },
+    {
+      "big": "5 min",
+      "label": "To send welcome Email 1",
+      "sub": "It asks for 1 reply or 1 click"
+    },
+    {
+      "big": "20%",
+      "label": "Monthly churners who come back",
+      "sub": "Weekly 9%, annual 5%",
+      "who": "RevenueCat, 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "The 7 flows",
+      "kind": "table",
+      "cols": [
+        "Flow",
+        "Trigger",
+        "Emails",
+        "Timing"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Welcome",
+            "Signup",
+            "5 plus 1 resend",
+            "Day 0, 1, 3, 5, 7"
+          ]
+        },
+        {
+          "cells": [
+            "Source-based welcome",
+            "Signup with a source tag",
+            "3",
+            "Day 0, 2, 4"
+          ]
+        },
+        {
+          "cells": [
+            "Post-purchase",
+            "A purchase",
+            "4",
+            "Day 0, 2, 7, 14"
+          ]
+        },
+        {
+          "cells": [
+            "Stay-active",
+            "31 days with no click",
+            "2",
+            "Day 45, 55"
+          ]
+        },
+        {
+          "cells": [
+            "Cooling Recovery",
+            "61 days with no click",
+            "3",
+            "Day 0, 4, 10"
+          ]
+        },
+        {
+          "cells": [
+            "Lapsed subscriber",
+            "Trial ended or plan expired",
+            "3",
+            "Day 0, 4, 10"
+          ]
+        },
+        {
+          "cells": [
+            "Launch",
+            "A product ships",
+            "5",
+            "3 days before, then day 1, 3, 5, 7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The welcome flow",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Email 1, within 5 minutes.",
+          "p": "Reply with 1 word or click to confirm."
+        },
+        {
+          "b": "Resend, 24 hours later.",
+          "p": "Only to readers who did not answer."
+        },
+        {
+          "b": "Day 1.",
+          "p": "Your best piece, 1 link."
+        },
+        {
+          "b": "Day 3.",
+          "p": "Why you write this, 1 reply question."
+        },
+        {
+          "b": "Day 5 and day 7.",
+          "p": "Real proof, then the first offer."
+        }
+      ]
+    },
+    {
+      "title": "Win them back",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Stay-active.",
+          "p": "Day 45: 1 best-of click. Day 55: 1 reply."
+        },
+        {
+          "b": "Recovery.",
+          "p": "Day 0, 4 and 10: \"keep me in\" or a reply."
+        },
+        {
+          "b": "Quiet lane.",
+          "p": "1 best-of email a month until they click."
+        },
+        {
+          "b": "Lapsed subscriber.",
+          "p": "Budget gets a discount. Not using gets a pause.",
+          "who": "Mobbin, 2026",
+          "url": "https://www.youtube.com/watch?v=MQOfPYSYr70"
+        },
+        {
+          "b": "Success line.",
+          "p": "A re-engagement open rate above 10%.",
+          "who": "Klaviyo Help",
+          "url": "https://help.klaviyo.com/hc/en-us/articles/115000931551-How-to-Run-a-Re-Engagement-Campaign"
+        }
+      ]
+    },
+    {
+      "title": "House rules",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "1 action per email",
+          "p": "A click, a reply or a purchase. Footer exits do not count."
+        },
+        {
+          "h": "1 email a day, max",
+          "p": "Across flows and issues. A clash moves the flow 1 day."
+        },
+        {
+          "h": "Stops in 2 days",
+          "p": "Unsubscribe, stop reply or \"I'm out\" removes the reader.",
+          "who": "Google, 2024",
+          "url": "https://support.google.com/a/answer/14229414"
+        },
+        {
+          "h": "Buyers exit",
+          "p": "A buyer leaves every flow that sells what they bought.",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "1 trigger. 1 goal. 1 action.",
+  "x": "My email automations playbook, on 1 page.\n\n7 flows with the trigger, the timing and 1 action per email.\n\nGive it to your AI and it builds every flow this way:"
+}

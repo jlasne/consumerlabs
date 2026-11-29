@@ -15,8 +15,22 @@ claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
 
 | Skill | What it does |
 |---|---|
-| [`email-writing`](skills/email-writing/SKILL.md) | Subject lines, preview text and emails in talking language with 1 action, the copywriting rules included |
-| [`copywriting-rules`](skills/copywriting-rules/SKILL.md) | 17 copywriting rules, 158 phrases to cut and a 20-point self-check for any email, post, store page or app screen |
+| [`paywall-design`](skills/paywall-design/SKILL.md) | A paywall shown at the right moment, with a headline that names the user's result. |
+| [`pricing-and-trials`](skills/pricing-and-trials/SKILL.md) | Plans, prices and trial rules that raise revenue per user, from real price tests. |
+| [`paywall-ab-tests`](skills/paywall-ab-tests/SKILL.md) | The paywall tests to run in order, and how to pick the winner on revenue. |
+| [`user-personalization`](skills/user-personalization/SKILL.md) | 4 onboarding questions, every answer used on the paywall and in pushes. |
+| [`in-app-chat-support`](skills/in-app-chat-support/SKILL.md) | Fix problems, save cancels and earn reviews with a person 1 tap away. |
+| [`usage-flags`](skills/usage-flags/SKILL.md) | Catch users the day they stop the action that keeps them, before they cancel. |
+| [`push-notifications`](skills/push-notifications/SKILL.md) | Fewer pushes, each tied to an action, proven against a no-push group. |
+| [`win-back`](skills/win-back/SKILL.md) | Win back users who left with 1 message and 1 offer matched to why. |
+| [`email-segmentation`](skills/email-segmentation/SKILL.md) | Send each group the email that fits: buyers, quiet readers and new signups. |
+| [`email-automations`](skills/email-automations/SKILL.md) | 7 email flows that run on their own, each with a trigger, timing and 1 action. |
+| [`app-store-page`](skills/app-store-page/SKILL.md) | A store page that turns visitors into downloads, with a test for every change. |
+| [`ugc-creators`](skills/ugc-creators/SKILL.md) | Find, pay and brief creators whose videos bring downloads, then scale 1 winning format. |
+| [`apple-ads`](skills/apple-ads/SKILL.md) | Apple Search Ads that pay back: exact keywords, read 1 by 1, budget raised on proof. |
+| [`seo`](skills/seo/SKILL.md) | Get your website found on Google and named by ChatGPT, with pages that sell. |
+| [`email-writing`](skills/email-writing/SKILL.md) | Subject lines people open and emails that get 1 click, written like you talk. |
+| [`copywriting-rules`](skills/copywriting-rules/SKILL.md) | Write emails, posts, store pages and app screens that read like a person wrote them. |
 
 ## The MCP
 
