@@ -15,6 +15,7 @@ claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
 
 | Skill | What it does |
 |---|---|
+| [`email-writing`](skills/email-writing/SKILL.md) | Subject lines, preview text and emails in talking language with 1 action, the copywriting rules included |
 | [`copywriting-rules`](skills/copywriting-rules/SKILL.md) | 17 copywriting rules, 158 phrases to cut and a 20-point self-check for any email, post, store page or app screen |
 
 ## The MCP
