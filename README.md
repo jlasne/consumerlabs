@@ -15,6 +15,8 @@ claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
 
 | Skill | What it does |
 |---|---|
+| [`premium-app-design`](skills/premium-app-design/SKILL.md) | An app that feels crafted, past what AI and default iOS give you. |
+| [`pass-app-review`](skills/pass-app-review/SKILL.md) | An app that clears Apple App Review, with each rule tied to its guideline number. |
 | [`reddit-marketing`](skills/reddit-marketing/SKILL.md) | Get users from Reddit with story posts and helpful comments, without getting banned. |
 | [`founder-led-content`](skills/founder-led-content/SKILL.md) | Post your own videos that bring downloads, then turn the winners into ads. |
 | [`referrals-and-viral-loops`](skills/referrals-and-viral-loops/SKILL.md) | Users who bring users, with a reward, an ask and a K-factor you track. |
