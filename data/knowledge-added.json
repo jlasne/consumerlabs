@@ -1,0 +1,69 @@
+{
+  "about": "Knowledge added straight in this repo, on top of the octopus copy (data/knowledge.json). A concept whose slug already exists adds its evidence and data to it; a new slug becomes a new concept. Source indexes point into this file's own sources.",
+  "updated": "2026-11-29",
+  "sources": [
+    {
+      "date": "2026-11-27",
+      "author": "Adrià Martinez",
+      "title": "I spent $2,000 on Apple Ads this month: what I learned and what I'm changing next",
+      "url": "",
+      "kind": "post"
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "apple-ads-tiered-campaign-structure",
+      "evidence": [
+        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "Search Match had 7 installs per 1,000 impressions, ate a big part of the budget and did not pay for itself, so he paused it. One keyword on broad match showed up on unrelated searches, spent the most and never paid back.", "source": 0 }
+      ],
+      "data": ["Search Match: 7 installs per 1,000 impressions on a $2,000 month (Martinez, 2026-11-27)"]
+    },
+    {
+      "slug": "apple-ads-ipm-installs-per-1000-impressions",
+      "title": "Apple Ads: installs per 1,000 impressions is the metric that matters",
+      "position": "Installs per 1,000 impressions (IPM) equals tap-through rate times conversion rate times 1,000. Apple shows ads with a low IPM less often and charges more for them. Read it per keyword, never per campaign, because the average hides the bad keywords. Split brand and generic keywords: brand always looks great. A low tap-through rate means the ad does not match the search. A low conversion rate means the product page does not convince.",
+      "evidence": [
+        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "IPM is installs per 1,000 impressions. If your ad convinces few people, Apple shows it less and charges you more. Brand keywords ran at 175 to 390, generic keywords at 22 to 32: that is where the margin was going. His goal is 45 on generic keywords.", "source": 0 }
+      ],
+      "data": [
+        "Brand keywords: 175 to 390 installs per 1,000 impressions (Martinez, 2026-11-27)",
+        "Generic keywords: 22 to 32 installs per 1,000 impressions (Martinez, 2026-11-27)",
+        "Target on generic keywords: 45 (Martinez, 2026-11-27)"
+      ],
+      "conflicts": []
+    },
+    {
+      "slug": "apple-ads-brand-keywords-are-defense",
+      "title": "Apple Ads: brand keywords are defense, not profit",
+      "position": "Many people searching your app's name would install it anyway. Paying for brand keywords protects your own searches from competitors, but it does not make new money. The profit has to come from generic keywords, so judge the account on those.",
+      "evidence": [
+        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "Many people searching your name would install anyway. I pay for brand to protect my own searches, not to make money. The real money has to come from generic keywords.", "source": 0 }
+      ],
+      "data": [],
+      "conflicts": []
+    },
+    {
+      "slug": "apple-ads-exact-match-ad-group-per-keyword",
+      "title": "Apple Ads: one exact-match ad group per paying keyword",
+      "position": "A handful of exact keywords bring the money and the rest eat the budget. Give each paying keyword its own exact-match ad group with its own custom product page that matches the search. Keep the old ad groups for discovery only, with a lower bid and the paying keywords as negatives. Remove every keyword with 0 payments, judge keywords on payments rather than installs, and raise the budget only once installs per 1,000 impressions go up.",
+      "evidence": [
+        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "His changes for the same budget: 1 ad group per keyword, exact match, for the 10 keywords that bring paying users. Old ad groups only for discovery, with a lower bid and those 10 as negatives. Search Match paused and every keyword with 0 payments removed. Custom product pages just for ads, matching each search, with the same screenshots, a new cover and a new order. No budget increase until installs per 1,000 impressions go up. Results due on Dec 10.", "source": 0 }
+      ],
+      "data": ["10 exact keywords brought the paying users in his account (Martinez, 2026-11-27)"],
+      "conflicts": []
+    },
+    {
+      "slug": "apple-ads-hidden-search-terms-and-impression-share",
+      "title": "Apple Ads: check hidden search terms and impression share",
+      "position": "Much of the spend can go to search terms Apple does not show in the main view. Open the Search Terms report to see what you really pay for, and check impression share to see how often your ad appears for your best keywords. A low share on paying keywords means budget is leaking to weaker searches.",
+      "evidence": [
+        { "date": "2026-11-27", "author": "Adrià Martinez", "text": "82% of my spend went to search terms Apple doesn't show you. I was showing up on only 0 to 6% of the searches for my best keywords. Open the Search Terms report to see what you're really paying for, and check impression share.", "source": 0 }
+      ],
+      "data": [
+        "82% of spend on search terms Apple does not show (Martinez, 2026-11-27)",
+        "Impression share on his paying keywords: 0 to 6% (Martinez, 2026-11-27)"
+      ],
+      "conflicts": []
+    }
+  ]
+}
