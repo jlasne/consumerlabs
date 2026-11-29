@@ -619,7 +619,7 @@ a.op-src:hover { color:#141413; text-decoration:underline; }
 @keyframes rise { from { opacity:0; transform:translateY(8px); } }
 
 /* builders */
-.home .bubbles-sec { margin:0 0 clamp(44px,7vw,72px); }
+:is(.home,.mcp-page) .bubbles-sec { margin:0 0 clamp(44px,7vw,72px); }
 
 /* 3 steps */
 .steps { text-align:center; margin:0 0 clamp(44px,7vw,72px); }
@@ -664,10 +664,10 @@ a.op-src:hover { color:#141413; text-decoration:underline; }
   /* builders: one sliding row */
 .home .hero-lab .bubbles-sec { margin-top:30px; width:calc(100% + 40px); margin-left:-20px; margin-right:-20px; overflow:hidden;
     -webkit-mask-image:linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image:linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
-  .home .bubbles { flex-wrap:nowrap; justify-content:flex-start; width:max-content; max-width:none; gap:14px; padding:8px 0 4px; animation:marquee 34s linear infinite; }
-  .home .bubble { animation:none; margin-top:0 !important; width:58px; }
-  .home .bubble.dup { display:grid; }
-  .home .bubble .av { width:50px; height:50px; }
+  :is(.home,.mcp-page) .bubbles { flex-wrap:nowrap; justify-content:flex-start; width:max-content; max-width:none; gap:14px; padding:8px 0 4px; animation:marquee 34s linear infinite; }
+  :is(.home,.mcp-page) .bubble { animation:none; margin-top:0 !important; width:58px; }
+  :is(.home,.mcp-page) .bubble.dup { display:grid; }
+  :is(.home,.mcp-page) .bubble .av { width:50px; height:50px; }
   /* steps: compact rows */
 .steps .block-h { font-size:24px; }
   .steps-row { gap:10px; }
@@ -677,7 +677,7 @@ a.op-src:hover { color:#141413; text-decoration:underline; }
   .steps-row li > :not(.step-n):not(b) { grid-column:2; }
 }
 @keyframes marquee { to { transform:translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .home .bubbles { animation:none; } }
+@media (prefers-reduced-motion: reduce) { :is(.home,.mcp-page) .bubbles { animation:none; } }
 @media (max-width:600px) {
   .hero-join .join.big input[type=email] { width:100%; height:54px; padding:0 16px; border:1.5px solid var(--ink); border-radius:14px; background:var(--card); font-size:16px; }
 }
@@ -719,24 +719,24 @@ a.op-chip:hover { border-color:#141413; }
 .bubble.maker { position:relative; animation-delay:0s; }
 .bubble.maker .av { border-color:var(--mark); box-shadow:0 0 0 2px var(--ink), 0 8px 22px -12px rgba(0,0,0,.45); }
 .bubble.maker em { position:absolute; top:-8px; left:50%; transform:translateX(-50%) rotate(-6deg); font:700 15px/1 var(--hand); font-style:normal; color:var(--ink); background:var(--mark); padding:2px 6px 3px; border-radius:6px; white-space:nowrap; }
-@media (min-width:601px) { .home .bubbles { max-width:620px; row-gap:18px; } }
+@media (min-width:601px) { :is(.home,.mcp-page) .bubbles { max-width:620px; row-gap:18px; } }
 
 /* ===== home v5: builders drift in one line, left to right ===== */
-.home .bubbles-sec { width:100vw; margin:6px 0 clamp(36px,5vw,56px) calc(50% - 50vw); overflow:hidden; padding:14px 0 6px;
+:is(.home,.mcp-page) .bubbles-sec { width:100vw; margin:6px 0 clamp(36px,5vw,56px) calc(50% - 50vw); overflow:hidden; padding:14px 0 6px;
   -webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
-.home .bubbles, .home .hero-lab .bubbles { flex-wrap:nowrap; justify-content:flex-start; align-items:flex-start; width:max-content; max-width:none; gap:22px; padding:6px 0; margin:0; animation:drift 80s linear infinite; }
-.home .bubbles:hover { animation-play-state:paused; }
-.home .bubble { width:64px; margin-top:0; animation:float var(--t,6s) ease-in-out var(--d,0s) infinite; }
-.home .bubble.dup { display:grid; }
-.home .bubble:nth-child(4n+1) { margin-top:2px !important; }
-.home .bubble:nth-child(4n+2) { margin-top:22px !important; }
-.home .bubble:nth-child(4n+3) { margin-top:8px !important; }
-.home .bubble:nth-child(4n) { margin-top:30px !important; }
-.home .bubble .av { width:54px; height:54px; }
+:is(.home,.mcp-page) .bubbles { flex-wrap:nowrap; justify-content:flex-start; align-items:flex-start; width:max-content; max-width:none; gap:22px; padding:6px 0; margin:0; animation:drift 80s linear infinite; }
+:is(.home,.mcp-page) .bubbles:hover { animation-play-state:paused; }
+:is(.home,.mcp-page) .bubble { width:64px; margin-top:0; animation:float var(--t,6s) ease-in-out var(--d,0s) infinite; }
+:is(.home,.mcp-page) .bubble.dup { display:grid; }
+:is(.home,.mcp-page) .bubble:nth-child(4n+1) { margin-top:2px !important; }
+:is(.home,.mcp-page) .bubble:nth-child(4n+2) { margin-top:22px !important; }
+:is(.home,.mcp-page) .bubble:nth-child(4n+3) { margin-top:8px !important; }
+:is(.home,.mcp-page) .bubble:nth-child(4n) { margin-top:30px !important; }
+:is(.home,.mcp-page) .bubble .av { width:54px; height:54px; }
 @keyframes drift { from { transform:translateX(-50%); } to { transform:translateX(0); } }
-@media (min-width:601px) { .home .bubbles { max-width:none; row-gap:0; } }
-@media (max-width:600px) { .home .bubbles { gap:14px; animation-duration:60s; } .home .bubble { width:56px; } .home .bubble .av { width:46px; height:46px; } }
-@media (prefers-reduced-motion: reduce) { .home .bubbles { animation:none; } .home .bubble { animation:none; } }
+@media (min-width:601px) { :is(.home,.mcp-page) .bubbles { max-width:none; row-gap:0; } }
+@media (max-width:600px) { :is(.home,.mcp-page) .bubbles { gap:14px; animation-duration:60s; } :is(.home,.mcp-page) .bubble { width:56px; } :is(.home,.mcp-page) .bubble .av { width:46px; height:46px; } }
+@media (prefers-reduced-motion: reduce) { :is(.home,.mcp-page) .bubbles { animation:none; } :is(.home,.mcp-page) .bubble { animation:none; } }
 
 /* ===== skills ===== */
 .sk-home { margin:0 0 clamp(44px,6vw,64px); }
@@ -793,8 +793,8 @@ a.op-chip:hover { border-color:#141413; }
   .sk-home .sk-card { scroll-snap-align:start; }
 }
 /* builders: 4 copies so the line always fills the screen; same speed */
-.home .bubbles, .home .hero-lab .bubbles { animation-duration:160s; }
-@media (max-width:600px) { .home .bubbles { animation-duration:120s; } }
+:is(.home,.mcp-page) .bubbles { animation-duration:160s; }
+@media (max-width:600px) { :is(.home,.mcp-page) .bubbles { animation-duration:120s; } }
 /* how to use a skill */
 .ht-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; margin:0 0 24px; }
 .ht-tool { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px 20px; margin:0 0 12px; min-width:0; }
@@ -822,3 +822,19 @@ a.op-chip:hover { border-color:#141413; }
   .sk-latest .sk-card.wide { grid-template-columns:1fr; }
   .sk-latest .sk-card.wide .sk-img { border-right:0; border-bottom:1px solid var(--line); }
 }
+/* latest skills: 3 equal slots, the cover says it all; empty slots wait for the next skill */
+.sk-latest { grid-template-columns:repeat(3, minmax(0,1fr)); }
+.sk-slot { display:grid; grid-template-rows:auto 1fr; background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; text-decoration:none; color:var(--ink); transition:transform .2s, border-color .2s; }
+a.sk-slot:hover { transform:translateY(-3px); border-color:var(--ink); }
+.sk-slot img { width:100%; aspect-ratio:1200 / 630; height:auto; display:block; border-bottom:1px solid var(--line); }
+.sk-slot > span { padding:10px 14px; font-size:13px; font-weight:600; }
+.sk-slot.empty { background:transparent; border:1.5px dashed var(--line); place-content:center; text-align:center; gap:2px; min-height:140px; grid-template-rows:none; }
+.sk-slot.empty b { font-size:24px; color:var(--ink2); }
+.sk-slot.empty span { padding:0; font-size:12.5px; font-weight:500; color:var(--ink2); }
+@media (max-width:700px) {
+  .sk-latest { grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:72%; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -20px; padding:4px 20px 10px; scrollbar-width:none; }
+  .sk-latest::-webkit-scrollbar { display:none; }
+  .sk-slot { scroll-snap-align:start; }
+}
+/* the builders line under the count on /mcp */
+.mcp-page .bubbles-sec { margin-top:0; margin-bottom:clamp(24px,4vw,40px); }

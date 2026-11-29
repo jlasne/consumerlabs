@@ -6,7 +6,7 @@
   "trailingSlash": false,
   "functions": {
     "api/mcp.js": {
-      "includeFiles": "{data/**,skills/**}",
+      "includeFiles": "{data/**,skills/**,static/avatars/**}",
       "maxDuration": 15
     }
   },
