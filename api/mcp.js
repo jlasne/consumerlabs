@@ -124,7 +124,7 @@ export default async function handler(req, res) {
   }
 
   // Browsers get the setup page on the same address they paste into their AI.
-  if ((req.method === 'GET' || req.method === 'HEAD') && accept.includes('text/html') && !accept.includes('text/event-stream')) {
+  if ((req.method === 'GET' || req.method === 'HEAD') && !accept.includes('text/event-stream')) {
     const html = agentsPage(db(), {}, { knowledge: loadKnowledge(), skills: loadSkills(db()) });
     res.statusCode = 200;
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
