@@ -6,11 +6,9 @@ import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadDb, SITE } from '../lib/data.js';
-import { homePage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, mapPage, toolsPage, xpPath } from '../lib/render.js';
-import { mapData } from '../lib/map.js';
+import { homePage, experimentPage, buildersPage, builderPage, agentsPage, notFoundPage, toolsPage, xpPath } from '../lib/render.js';
 import { loadKnowledge } from '../lib/knowledge.js';
-import { loadResources, resourcePath } from '../lib/resources.js';
-import { posterOnly } from '../lib/render-resources.js';
+import { loadResources } from '../lib/resources.js';
 import { loadSkills, skillPath } from '../lib/skills.js';
 import { skillsPage, skillPage, skillCard, coverOnly, howToPage } from '../lib/render-skills.js';
 
@@ -73,9 +71,6 @@ for (const s of skills) {
   write(skillPath(s), skillPage(db, skills, s, assets));
   writeFileSync(join(OUT, 'cover', `${s.slug}.html`), coverOnly(s, assets));
 }
-// One-pager posters stay as images for the skills that hold one.
-mkdirSync(join(OUT, 'poster'), { recursive: true });
-for (const r of res.onePagers) writeFileSync(join(OUT, 'poster', `${r.slug}.html`), posterOnly(r, assets));
 for (const x of db.experiments) write(xpPath(x), experimentPage(db, x, assets), { lastmod: x.date });
 write('/builders', buildersPage(db, assets));
 for (const b of db.builders) {
@@ -91,8 +86,6 @@ write('/tools', toolsPage(db, assets));
 // /mcp is served by api/mcp.js: the setup page for browsers, the MCP server for AI clients.
 pages.push({ path: '/mcp', lastmod: db.updated });
 write('/404', notFoundPage(db, assets), { sitemap: false });
-// Hidden: no link, no sitemap, noindex.
-write('/map', mapPage(db, mapData(db, loadKnowledge()), assets), { sitemap: false });
 
 writeFileSync(join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

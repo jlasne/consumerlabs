@@ -1,101 +1,94 @@
 # consumerlabs.app
 
-The database of what works in mobile apps, built from what app builders share in public.
-Live at **consumerlabs.app**. Logo: a handwritten c with a green bar, the money stroke and the "l" of labs.
+Consumer app strategies, tested by builders. A skill library and an MCP for app makers, built from experiments that founders share in public, each with its number and its source.
 
-- Static HTML built from JSON by one Node script, zero runtime framework.
-- 2 Vercel functions: the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.
+Live at **[consumerlabs.app](https://www.consumerlabs.app)**.
 
-## One promise, one job per page
+## Use it
 
-Every email box says "Get Lab Notes": free, every Sunday. One signup on a browser is remembered (localStorage) and hides the signup boxes.
+- **The MCP:** add `https://www.consumerlabs.app/mcp` to Claude, ChatGPT, Cursor or Claude Code. Setup: [consumerlabs.app/mcp](https://www.consumerlabs.app/mcp).
+- **The skills:** every skill lives in [`skills/`](skills), one folder per skill with its `SKILL.md`. This folder is always the latest version. How to install one: [consumerlabs.app/how-to-use-a-skill](https://www.consumerlabs.app/how-to-use-a-skill).
+
+```bash
+claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
+```
+
+| Skill | What it does |
+|---|---|
+| [`copywriting-rules`](skills/copywriting-rules/SKILL.md) | 17 copywriting rules, 158 phrases to cut and a 20-point self-check for any email, post, store page or app screen |
+
+## The MCP
+
+Endpoint: `https://www.consumerlabs.app/mcp` (stateless streamable HTTP, read-only). A browser opening the same address gets the setup page.
+
+| Tool | Answers |
+|---|---|
+| `search_experiments(query, topic?, with_number?)` | Experiments builders ran: the change, the result, their words, the source post |
+| `get_builder(handle)` | One builder: apps, products, how they grow, every experiment |
+| `ask_knowledge(question, terms?)` | Positions from talks, posts and reports, with dated evidence and links |
+| `list_sources()` | The talks and posts behind the knowledge |
+| `list_skills()` / `get_skill(slug)` | The skill library, each skill as a full SKILL.md |
+| `list_topics()` / `list_tools(category?)` | Coverage by topic, and the tools builders name |
+
+Prompt: `audit_my_app(app, goal?)`: the user's AI audits their app against the experiments and returns 3 cited next steps.
+
+## Pages
 
 | Page | Job |
 |---|---|
-| `/` | The Lab: explain it, then lead to the MCP. One-pagers, builders, Lab Notes below |
-| `/skills` | The skill library: each skill with its cover, explanation and SKILL.md download |
-| `/skills/<slug>` | One skill: what it does, when to use it, prompts, install, what's inside, the full SKILL.md (`/skills/<slug>.md`) |
-| `/experiments` | Find what works: search plus compact dropdowns (topic with live counts, builder, sort) and "with a number". Filters live in the URL, so a filtered list is a link |
-| `/experiments/<slug>` | One experiment for search engines: change, result, quote, builder, source, related. Set `"slug"` in the builder file to fix a URL |
-| `/builders` | Every builder |
-| `/<handle>` | One builder: best shared number once, apps, how they started and grow now, their experiments |
-| `/ai` | Use it in your own AI: MCP link, setup, 3 prompts. Free |
-
-Browsers that open `/mcp` (or the old `/agents`) go to `/ai`; AI clients keep using `/mcp`. Builder files can still hold `stats` and `climb`, but pages no longer show them, so no number appears twice.
-
-## The look: hand-drawn
-
-Paper, ink, one green apple marker, one pen. Every hand-drawn part comes from one small kit in `static/styles.css` (search "the hand-drawn kit"), drawn as masks so it follows light and dark mode:
-
-| Part | Where |
-|---|---|
-| Marker swipe (`mark`) | Headline, key numbers in results |
-| Green squiggle | Under every section and page title |
-| Pen circle | AI page step numbers; a builder's best number on hover |
-| Wavy pen line | Above the footer |
-| Handwriting (Caveat) | 1 note with a drawn arrow per page, "Who is next?" |
-
-Rule: one handwritten note per page, pointing at the thing that matters there. Add a note with `note(text, { cls, arrowKind })` in `lib/render.js` (arrows: `swoop`, `down`, `left`).
+| `/` | The headline and the Lab Notes signup, the builders, the skill library, then how to add the MCP |
+| `/skills`, `/skills/<slug>` | The skill library: cover, what it does, when to use it, what's inside, the full skill |
+| `/how-to-use-a-skill` | Installing a skill in Claude, Claude Code, ChatGPT, Cursor, Codex and Gemini, or none with the MCP |
+| `/mcp` | MCP setup and audit prompts (served by `api/mcp.js`) |
+| `/builders`, `/<handle>` | Every builder, and one builder's profile |
+| `/experiments/<slug>` | One experiment: change, result, quote, lesson, source |
+| `/tools` | The tools builders use |
 
 ## Run it
 
 ```bash
 npm install
-npm run dev        # build + preview on http://localhost:3000
+npm run dev        # build + preview on http://localhost:3000, /mcp included
 npm run check      # build and fail on any warning (run before publishing)
 ```
+
+Static HTML built from data by one Node script, no front-end framework. 2 Vercel functions: the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.
 
 ## Where things live
 
 | Path | What |
 |---|---|
-| `data/builders/<handle>.json` | One builder: apps, products, climb, experiments, tools |
-| `data/tools.json` | Jeremy's selection (`selection`) and website links for tools builders name (`catalog`) |
-| `lib/topics.js` | The 7 topics and the words that map onto them |
-| `lib/data.js` | Loads and checks the data, computes counts and rankings |
-| `lib/render.js` | Every page template |
-| `lib/search.js` | Answers for the 4 MCP tools |
-| `lib/audit.js` | The audit prompt and the ready prompts on `/ai` |
-| `api/mcp.js` | MCP server (stateless streamable HTTP). Browsers on `/mcp` go to `/ai` |
-| `api/subscribe.js` | Lab Notes signup (beehiiv or Resend) |
-| `static/` | CSS, JS, favicon, share image. Copied as is |
-| `scripts/build.js` | Writes `public/`, `sitemap.xml`, `robots.txt` |
-| `scripts/import-grok.js` | Turns Grok's research JSON into a builder file |
-| `scripts/make-images.js` | Re-renders `static/og.png` and the touch icon |
-| `data/resources/<category>/*.md` | Guides, templates and sheets. Frontmatter: title, category, kind, group, order, one |
-| `data/onepagers/*.json` | One-pagers: stats, sections (cards, table, list, kill, steps, score, tools), sources on every item |
-| `lib/resources.js` | Loads the resource files that skills are built from |
-| `lib/skills.js` | The skill library: which resources each skill bundles, its SKILL.md, and `list_skills` / `get_skill` in the MCP |
-| `data/knowledge-added.json` | Knowledge added in this repo on top of the octopus copy. It survives every pull |
-| `scripts/make-onepagers.js` | Renders each one-pager to `static/onepagers/<slug>.png` (needs Playwright, run locally) |
-| `scripts/export-drop.js` | Writes `drop/`: 1 file per builder plus the email playbook, to drop in the Knowledge folder |
-| `scripts/pull-knowledge.js` | Copies the Knowledge folder `consumerlabs` into `data/knowledge.json` |
-
-## The knowledge loop
-
-1. Drop sources in the `consumerlabs` folder of the Knowledge app (octopus workspace). `drop/` holds every experiment, ready to drop.
-2. Run `node scripts/pull-knowledge.js --from .pull` (the folder allows 120 reads per 10 minutes, so a full pull takes about 40 minutes; `.pull/` keeps what was read).
-3. `npm run check`, then push. The MCP answers from the new `data/knowledge.json`.
-
-## Add a one-pager
-
-1. Write `data/onepagers/<name>.json`. Every number gets `who` and `url`.
-2. `node scripts/build.js && node scripts/make-onepagers.js && node scripts/build.js`.
-3. Open `/resources/<slug>`: download the image or post it on X from the page.
+| `skills/<slug>/SKILL.md` | The skills, open source and always current |
+| `data/builders/<handle>.json` | One builder: apps, products, how they grow, experiments, tools |
+| `data/research.json` | Experiments from talks and reports |
+| `data/interpretations.json` | The lesson, do, don't and 3 steps for each experiment (`scripts/interpret.js`) |
+| `data/knowledge.json` | The knowledge base copied from the original research folder (`scripts/pull-knowledge.js`) |
+| `data/knowledge-added.json` | Knowledge added here. It merges into the base: same slug adds evidence, a new slug adds an idea |
+| `data/resources/`, `data/onepagers/` | Source material that skills are built from |
+| `data/tools.json` | Jeremy's tool picks and website links for tools builders name |
+| `lib/` | Data loading, page templates, MCP answers (`search.js`, `knowledge.js`, `skills.js`) |
+| `api/` | The MCP server and the signup |
+| `static/` | CSS, JS, icons, builder photos, skill covers. Copied as is |
+| `scripts/` | Build, local server, Grok import, lessons, covers, share image |
 
 ## Add a builder
 
-1. Run the Grok prompt from the spec (section 6) with the new handle. Save the answer as `grok.json`.
+1. Ask Grok for the builder's public posts in the import format, save the answer as `grok.json`.
 2. `npm run import -- grok.json` writes `data/builders/<handle>.json` and prints a checklist.
-3. Open every URL. Drop anything without a working source.
-4. Rewrite each experiment: `change` is what they did, `result` is their number or stated outcome. Leave `result` empty when they shared none: the site shows "Not shared".
-5. `npm run check`, then push. Vercel deploys on merge to `main`.
+3. Open every URL and drop anything without a working source. Rewrite each experiment: `change` is what they did, `result` their number or stated outcome.
+4. `node scripts/interpret.js` writes the lessons. `npm run check`, then push. Vercel deploys `main`.
 
-Rules the build enforces: every revenue number needs a `url`, every experiment needs a `url`, dates are `YYYY-MM-DD`, topics come from `lib/topics.js`, handles cannot clash with a page name (`lab` stays reserved). Tools without a source URL stay hidden until one is added.
+The build enforces: every revenue number and every experiment needs a `url`, dates are `YYYY-MM-DD`, topics come from `lib/topics.js`, handles cannot clash with a page name.
+
+## Add a skill
+
+1. Write `skills/<slug>/SKILL.md` (frontmatter `name` and `description`, then when to use it, how to apply it and the knowledge).
+2. Add its entry in `lib/skills.js` with `live: true`.
+3. `node scripts/build.js && node scripts/make-covers.js && node scripts/build.js` renders its cover.
 
 ## Lab Notes signup
 
-Set one provider in Vercel. MailCheap wins, then beehiiv, then Resend.
+Set one provider in Vercel. MailCheap wins, then beehiiv, then Resend. With none set, signups go to the function logs.
 
 | Provider | Variables |
 |---|---|
@@ -103,27 +96,6 @@ Set one provider in Vercel. MailCheap wins, then beehiiv, then Resend.
 | beehiiv | `BEEHIIV_API_KEY`, `BEEHIIV_PUBLICATION_ID` |
 | Resend | `RESEND_API_KEY`, `RESEND_SEGMENT_ID` |
 
-With neither set, the signup still opens the lessons and writes the email to the function logs. Connect one provider before you share the site.
+## The look
 
-## Redirect the prototype
-
-Add to `vercel.json` in `jlasne/jeremyportfolio` (Vercel sends `permanent` redirects as 308):
-
-```json
-{
-  "redirects": [
-    { "source": "/consumerlabs", "destination": "https://www.consumerlabs.app/", "permanent": true },
-    { "source": "/consumerlabs/:path*", "destination": "https://www.consumerlabs.app/:path*", "permanent": true }
-  ]
-}
-```
-
-## MCP
-
-Endpoint: `https://www.consumerlabs.app/mcp`. Tools: `search_experiments(query, topic?, with_number?)`, `get_builder(handle)`, `list_topics()`, `list_tools(category?)`. Every answer cites the builder and the source post.
-
-Prompt: `audit_my_app(app, goal?)`. The user's AI audits their app topic by topic against the experiments and returns 3 next steps, each cited. The same text, with blanks to fill, sits on the `/mcp` page (`lib/audit.js`).
-
-```bash
-claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
-```
+Paper, ink, one green marker and a few handwritten notes, all in `static/styles.css`. Marker swipes on headlines, a green squiggle under section titles, Caveat for handwriting.
