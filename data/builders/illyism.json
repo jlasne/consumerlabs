@@ -1,0 +1,236 @@
+{
+ "name": "Ilias Ism",
+ "handle": "illyism",
+ "asof": "2026-11-29",
+ "one": "Indie hacker behind LinkDR, GenPPT and Minilytics. Grows his sites with SEO, backlinks and AI search, run by coding agents.",
+ "teaser": "SEO run by coding agents: impressions up 96% and organic revenue up 79% in 30 days, every visitor tracked to Stripe.",
+ "best": {
+  "value": "+96%",
+  "what": "search impressions in 30 days, 1.38M to 2.70M",
+  "date": "2026-11-18",
+  "url": "https://x.com/illyism/status/2122901014613217626"
+ },
+ "stats": [],
+ "apps": [
+  {
+   "name": "LinkDR",
+   "category": "Backlink building",
+   "status": "live",
+   "revenue": "",
+   "date": "2026-11-08",
+   "url": "https://x.com/illyism/status/2119363700788248943"
+  },
+  {
+   "name": "GenPPT",
+   "category": "AI presentations",
+   "status": "live",
+   "revenue": "",
+   "date": "",
+   "url": ""
+  },
+  {
+   "name": "awesome.tools",
+   "category": "Tool directory",
+   "status": "live",
+   "revenue": "",
+   "date": "",
+   "url": ""
+  },
+  {
+   "name": "seoroast.com",
+   "category": "SEO audits",
+   "status": "live",
+   "revenue": "",
+   "date": "2026-11-28",
+   "url": "https://x.com/illyism/status/2126672198429491354"
+  },
+  {
+   "name": "Minilytics",
+   "category": "Self-hosted analytics",
+   "status": "live",
+   "revenue": "",
+   "date": "2026-11-22",
+   "url": "https://x.com/illyism/status/2124391507319046406"
+  }
+ ],
+ "products": [
+  {
+   "name": "seo-skills",
+   "kind": "tool",
+   "note": "12 open-source SKILL.md workflows for coding agents, 1,600+ GitHub stars",
+   "status": "live",
+   "revenue": "",
+   "date": "2026-11-21",
+   "url": "https://x.com/illyism/status/2124138979373248542"
+  },
+  {
+   "name": "LinkDR link building",
+   "kind": "agency",
+   "note": "5 to 8 live DR 30 to 60+ links a month",
+   "status": "live",
+   "revenue": "",
+   "date": "2026-10-08",
+   "url": "https://x.com/illyism/status/2107998169653289234"
+  }
+ ],
+ "climb_title": "the climb",
+ "climb": [],
+ "start": {
+  "summary": "He ran 5 SEO and distribution tests across his apps and tracked every visitor to Stripe: listicles, retitled pages with backlinks, directory lists, launchpads and AI search citations. Commercial pages and real backlinks paid, launchpads did not.",
+  "urls": [
+   "https://x.com/illyism/status/2119363700788248943",
+   "https://x.com/illyism/status/2118201023756189889"
+  ]
+ },
+ "now": {
+  "summary": "Coding agents run SEO across his sites with his open-source skills: technical checks, content gaps, title rewrites and link plans through LinkDR. He tracks Google rankings, AI search citations and revenue per page.",
+  "urls": [
+   "https://x.com/illyism/status/2122901014613217626",
+   "https://x.com/illyism/status/2120418039963509183",
+   "https://x.com/illyism/status/2126328265862525366"
+  ]
+ },
+ "experiments": [
+  {
+   "change": "Got 1 listicle to Google page 1, position 7",
+   "result": "45 visitors became 25 paying customers and $478.25",
+   "key": "25 paying customers",
+   "topic": "seo",
+   "app": "",
+   "quote": "One Google Page-1 listicle (pos #7): 45 visitors -> 25 paying customers -> $478.25",
+   "date": "2026-11-08",
+   "url": "https://x.com/illyism/status/2119363700788248943",
+   "featured": true
+  },
+  {
+   "change": "Retitled commercial pages and added 8 DR 50+ backlinks through LinkDR",
+   "result": "Average Google position went from 11.5 to 7.1 in 4 days, impressions +24%, $3,008 search revenue in 30 days",
+   "key": "11.5 to 7.1",
+   "topic": "seo",
+   "app": "LinkDR",
+   "quote": "Retitling commercial pages + 8 DR 50+ backlinks via https://linkdr.com avg Google position jumped from 11.5 to 7.1 in 4 days (+24% impressions, $3,008 30d search rev)",
+   "date": "2026-11-08",
+   "url": "https://x.com/illyism/status/2119363700788248943"
+  },
+  {
+   "change": "Tracked visitors coming from ChatGPT and Perplexity citations",
+   "result": "3,122 visitors, 38.7% of all traffic, and $297 in direct checkouts",
+   "key": "38.7% of all traffic",
+   "topic": "seo",
+   "app": "",
+   "quote": "ChatGPT + Perplexity citations: 3,122 visitors (38.7% of all traffic) + $297 in direct checkouts",
+   "date": "2026-11-08",
+   "url": "https://x.com/illyism/status/2119363700788248943"
+  },
+  {
+   "change": "Published his list of 856 verified directories",
+   "result": "A $135 B2B customer bought 7 minutes after landing, plus 3 launches at $49",
+   "key": "7 minutes",
+   "topic": "seo",
+   "app": "",
+   "quote": "Publishing our 856 verified directories list: converted a $135 B2B customer 7 minutes after landing + 3x $49 launches",
+   "date": "2026-11-08",
+   "url": "https://x.com/illyism/status/2119363700788248943"
+  },
+  {
+   "change": "Had a browser agent submit his app to 98 free launchpads and BetaList",
+   "result": "64 visitors and $0 in direct revenue. He kept it as a backlink and AI search play",
+   "key": "$0",
+   "topic": "seo",
+   "app": "",
+   "quote": "Browser agent submitting to 98 free launchpads + BetaList: 64 visitors, $0.00 direct revenue (purely a DR + LLM entity play)",
+   "date": "2026-11-08",
+   "url": "https://x.com/illyism/status/2119363700788248943"
+  },
+  {
+   "change": "Let coding agents run SEO and ship across his sites for 30 days",
+   "result": "Impressions 1.38M to 2.70M (+96%), organic search revenue +79%, ChatGPT visitors 1,586 to 4,277",
+   "key": "+96%",
+   "topic": "seo",
+   "app": "",
+   "quote": "30-day search vs prior 30d: - search impressions: 1.38M -> 2.70M (+96%) - organic search revenue: +79% - ChatGPT visitors: 1,586 -> 4,277 (2.7x)",
+   "date": "2026-11-18",
+   "url": "https://x.com/illyism/status/2122901014613217626"
+  },
+  {
+   "change": "Had 2 subagents run his directory submission prompt on his apps",
+   "result": "In about 20 minutes: 18 directories and design galleries, plus 9 GitHub Awesome list pull requests",
+   "key": "20 minutes",
+   "topic": "seo",
+   "app": "",
+   "quote": "in ~20 minutes they submitted to 18 directories & design galleries and opened 9 GitHub Awesome PRs (all green CI checks, including the 97k-star awesome-mcp-servers repo)",
+   "date": "2026-11-05",
+   "url": "https://x.com/illyism/status/2118201023756189889"
+  },
+  {
+   "change": "Turned his SEO book draft into 4 hours of ElevenLabs audio for about $18 and listened on a walk",
+   "result": "His ears caught flat phrasing, clunky transitions and missing context his eyes skipped",
+   "key": "",
+   "topic": "copywriting",
+   "app": "",
+   "quote": "so I turned my whole SEO book I'm writing into 4 hours of ElevenLabs v4 audio (~$18) and listened to it on a walk instead your ears catch flat phrasing, clunky transitions, and missing context in 3 seconds where your eyes just skim right past it",
+   "date": "2026-11-22",
+   "url": "https://x.com/illyism/status/2124385423908647259"
+  },
+  {
+   "change": "Had agents add session replays, heatmaps and A/B tests to his self-hosted analytics overnight",
+   "result": "The script is about 7x smaller than the tools it replaced, and about 28x smaller on SEO pages",
+   "key": "28x smaller",
+   "topic": "building",
+   "app": "Minilytics",
+   "quote": "My self-hosted Minilytics: - Core script: 19 KB raw (6.7 KB brotli) - Session recorder: 77 KB raw (21.9 KB brotli), lazy-loaded ONLY on funnel pages (0 KB on blog/SEO pages) - Total with replay on: 96 KB raw (28.6 KB brotli).. So ~7x smaller, ~28x smaller on SEO pages",
+   "date": "2026-11-22",
+   "url": "https://x.com/illyism/status/2124391507319046406"
+  }
+ ],
+ "tools": [
+  {
+   "name": "Ahrefs",
+   "category": "data",
+   "quote": "Export your Content Gap CSV against your top 3 competitors in @Ahrefs",
+   "url": "https://x.com/illyism/status/2126332319938289934"
+  },
+  {
+   "name": "LinkDR",
+   "category": "data",
+   "quote": "8 DR 50+ backlinks via https://linkdr.com",
+   "url": "https://x.com/illyism/status/2119363700788248943"
+  },
+  {
+   "name": "ElevenLabs",
+   "category": "AI",
+   "quote": "4 hours of ElevenLabs v4 audio (~$18)",
+   "url": "https://x.com/illyism/status/2124385423908647259"
+  },
+  {
+   "name": "PostHog",
+   "category": "analytics",
+   "quote": "Overnight I had agents add the PostHog half too",
+   "url": "https://x.com/illyism/status/2124391507319046406"
+  },
+  {
+   "name": "DataFast",
+   "category": "analytics",
+   "quote": "Follow-up to cloning DataFast on my own Hetzner server last month",
+   "url": "https://x.com/illyism/status/2124391507319046406"
+  },
+  {
+   "name": "Cloudflare",
+   "category": "dev",
+   "quote": "also me in Cloudflare WAF for the past 6 months",
+   "url": "https://x.com/illyism/status/2124549798682611817"
+  },
+  {
+   "name": "Google Search Console",
+   "category": "analytics",
+   "quote": "Google Search Console impressions on my site jumped 15x",
+   "url": "https://x.com/illyism/status/2124557022020714573"
+  },
+  {
+   "name": "Stripe",
+   "category": "payments",
+   "quote": "tracked every visitor to Stripe",
+   "url": "https://x.com/illyism/status/2119363700788248943"
+  }
+ ]
+}

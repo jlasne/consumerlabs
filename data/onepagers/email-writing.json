@@ -1,0 +1,64 @@
+{
+  "slug": "email-writing-poster",
+  "category": "email",
+  "order": 2,
+  "kicker": "My email writing rules",
+  "from": "newsletters, welcome emails, launches and cold emails",
+  "title": "Write it like you talk, <em>ask for 1 thing.</em>",
+  "one": "The email writing skill on 1 page: talking language, 3 subject lines, a preview that adds a fact and 1 action per email.",
+  "lede": "An email goes from 1 person to 1 person. Say it like you would across a table, give value first, then ask for 1 thing.",
+  "stats": [
+    { "big": "< 50", "label": "Characters per subject", "sub": "Payoff in the first 5 words" },
+    { "big": "3", "label": "Subject lines", "sub": "A number, a result, a question" },
+    { "big": "1", "label": "Action per email", "sub": "Asked near the top and at the end" },
+    { "big": "+75%", "label": "Conversions with 2 to 5 links", "sub": "Above average", "who": "MailerLite, 2026", "url": "https://www.mailerlite.com/blog/improve-email-open-rate" }
+  ],
+  "sections": [
+    {
+      "title": "Talk to the reader",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        { "b": "Write to 1 reader.", "p": "Say \"you\", never \"subscribers\"." },
+        { "b": "Write as 1 person.", "p": "Say \"I\". Sign with a first name." },
+        { "b": "Use spoken words.", "p": "\"Got\", \"start\", \"help\". Contractions are fine." },
+        { "b": "Open on them.", "p": "Their problem, their number, their week." },
+        { "b": "Read it out loud.", "p": "A line you'd never say to a friend gets rewritten." }
+      ]
+    },
+    {
+      "title": "The 3 parts",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        { "b": "Subject.", "p": "Under 50 characters. A number, a name or a result. No caps, no \"!!!\"." },
+        { "b": "Preview.", "p": "Line 2 of the subject. 1 new fact, never a repeat." },
+        { "b": "Sender.", "p": "A real person plus the brand, the same every send." },
+        { "b": "Body.", "p": "Value first. Short lines for a phone." },
+        { "b": "1 action.", "p": "1 ask, 1 link target, 2 to 5 links in all." }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        { "before": "Weekly Update #12!!!", "after": "312 readers asked for this course", "rule": "Subject" },
+        { "before": "Dear valued subscriber, we are pleased to announce our new feature.", "after": "You asked for dark mode 212 times. It's live today.", "rule": "Talk" },
+        { "before": "I hope this email finds you well. Just checking in.", "after": "Your list went quiet: 3,100 readers stopped clicking in 90 days.", "rule": "Open" },
+        { "before": "Click here to learn more, follow us, and check out our blog!", "after": "Get the win-back checklist.", "rule": "1 action" }
+      ]
+    },
+    {
+      "title": "Read it the day after",
+      "kind": "cards",
+      "items": [
+        { "h": "Low opens, strong clicks", "p": "The subject needs work. Rewrite it with a number or a result." },
+        { "h": "High opens, few clicks", "p": "The body or the ask needs work. Check the 1 action." },
+        { "h": "Replies", "p": "Inbox providers likely read replies as engagement. Answer every one.", "dark": true }
+      ]
+    }
+  ],
+  "sign": "1 reader. 1 voice. 1 ask.",
+  "x": "My email writing rules, on 1 page.\n\nWrite it like you talk. 3 subject lines. 1 action per email.\n\nGive it to your AI and it writes every email this way:"
+}

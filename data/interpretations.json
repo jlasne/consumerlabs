@@ -2133,5 +2133,123 @@
    "Compare cost per paying user across creators, then put more budget behind the best performers."
   ],
   "model": "anthropic/claude-sonnet-5.5"
+ },
+ "828ee77d7864": {
+  "advice": "Lazy-load heavy analytics features only on pages that need them, and keep the core script small.",
+  "why": "The session recorder is the heavy part. Loading it only on funnel pages means blog and SEO pages carry just the small core script, so those pages get much lighter.",
+  "do": "Do keep a small core script on every page and load the recorder only where you need replays.",
+  "dont": "Don't ship replay, heatmap and A/B code to every page just because the tool supports it.",
+  "try_if": "Try it if you run a self-hosted or custom analytics script and have both content pages and funnel pages.",
+  "steps": [
+   "Measure your current analytics script size on a blog page and on a funnel page.",
+   "Split the script into a small core and a separate session recorder file.",
+   "Load the recorder only on funnel pages, then confirm content pages never request it."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "ad800ac5154a": {
+  "advice": "Hand repeatable SEO tasks to a coding agent and review its shipped work weekly.",
+  "why": "Agents can audit, write and publish pages faster than one founder. More shipped pages meant more search surface, and impressions, organic revenue and ChatGPT visits all rose.",
+  "do": "Do give the agent a clear recurring SEO task list and check what it shipped each week.",
+  "dont": "Don't treat this as proof the agent alone caused the gains, since the experiment compares only to the prior 30 days.",
+  "try_if": "Try it if you run one or more sites or apps with content pages and little time for SEO work.",
+  "steps": [
+   "List the SEO tasks you repeat, such as page fixes, new pages and metadata updates.",
+   "Give a coding agent those tasks with clear rules, then let it ship changes for 30 days.",
+   "Compare impressions, organic revenue and AI referral visits against the prior 30 days."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "f667c6c75e0e": {
+  "advice": "Write one listicle for a comparison search and aim for Google page 1.",
+  "why": "A listicle can match people who are already comparing options. A small amount of traffic from one page 1 spot turned into 25 paying customers.",
+  "do": "Do pick a search where readers are choosing a tool, and place your app clearly in the list.",
+  "dont": "Don't judge it by traffic alone, since 45 visitors still produced $478.25 in this case.",
+  "try_if": "Try it if your app solves a problem people search for by comparing alternatives or top options.",
+  "steps": [
+   "Search your category on Google and note which listicles already rank on page 1.",
+   "Write one listicle for that search, with your app listed honestly alongside the other options.",
+   "Track visitors, signups and paying customers from that page to see if the traffic converts."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "e9d8a7f7258d": {
+  "advice": "Retitle your commercial pages and add a few strong backlinks to them together.",
+  "why": "Titles that match what buyers search for can win more clicks and rankings. Links from high-authority sites add trust, so the two changes can reinforce each other.",
+  "do": "Do rewrite titles on pages that sell or convert, then point a small set of high-authority backlinks at them.",
+  "dont": "Don't credit the whole jump to one change, since titles and backlinks were changed at the same time.",
+  "try_if": "Try it if your money pages sit around position 11 and just miss the first page of Google.",
+  "steps": [
+   "List your commercial pages and note their current average Google position in Search Console.",
+   "Rewrite each title around the exact phrase a buyer would search for.",
+   "Get a handful of backlinks from high-authority sites to those pages, then track position and impressions daily."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "07baa85747f7": {
+  "advice": "Submit to free launchpads for backlinks and AI visibility, not for traffic or sales.",
+  "why": "Directory listings add backlinks and mentions that can lift domain authority and help AI search tools recognize your app. They rarely send buyers directly.",
+  "do": "Do automate the submissions with a browser agent so the cost in time stays low.",
+  "dont": "Don't expect direct revenue or meaningful traffic from these listings, or judge them by sales.",
+  "try_if": "Try it if your app is new, has a thin backlink profile, and you want to be found in search and AI answers.",
+  "steps": [
+   "Write one short app description, tagline and logo set to reuse across every submission.",
+   "Collect a list of free launchpads and directories, then have a browser agent submit to them.",
+   "Track new backlinks and whether AI tools mention your app, rather than visitors or revenue."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "3924c18a8bcd": {
+  "advice": "Track AI assistant referrals as their own traffic source in your analytics.",
+  "why": "Ilias Ism saw ChatGPT and Perplexity citations send 3,122 visitors, 38.7% of all traffic. Once he measured them separately, this channel became visible and worth acting on.",
+  "do": "Do tag referrals from ChatGPT and Perplexity separately so you can see visitors and checkouts for each source.",
+  "dont": "Don't lump AI citation visits into generic referral or direct traffic, or you will miss the channel.",
+  "try_if": "Try it if your app has a website or landing pages that answer questions people might ask an AI assistant.",
+  "steps": [
+   "Open your analytics and filter referral traffic for chatgpt.com and perplexity.ai domains.",
+   "Create a saved segment for those sources and compare visitors and checkouts against your other channels.",
+   "Check which pages get cited, then improve those pages with clearer answers and a strong call to action."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "e5f85597f650": {
+  "advice": "Publish a verified resource list that your buyers would use right before they buy.",
+  "why": "A list of 856 verified directories solves a real task for people promoting a product. Visitors who find it are close to needing a tool like his, so a few can convert fast.",
+  "do": "Do build the list around a job your ideal customer is already doing, and link it naturally to your product.",
+  "dont": "Don't pad the list with unchecked entries just to hit a big number, since the verification is what makes it useful.",
+  "try_if": "Try it if your app serves a group that regularly hunts for tools, sites, templates or contacts.",
+  "steps": [
+   "Pick one repeated task your buyers do and list the resources they need for it.",
+   "Check every entry by hand, then mark it as verified on the page.",
+   "Publish the page and add a clear link to your product beside the list.",
+   "Watch which visitors sign up or buy after reading it, and note how long it took."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "023a48261bf4": {
+  "advice": "Write one reusable directory submission prompt and let AI subagents run it for you.",
+  "why": "Directory and Awesome list submissions are repetitive form and pull request work. A clear prompt lets agents do it in parallel, so backlink groundwork takes minutes instead of days.",
+  "do": "Do put your app name, description, links, and screenshots in one prompt so each agent submits consistent details.",
+  "dont": "Don't submit blindly to every list; check each directory's rules and fit, and review pull requests before they go out.",
+  "try_if": "Try it if your app has little web presence and you need backlinks and discoverability without spending days on manual submissions.",
+  "steps": [
+   "Collect your app name, tagline, description, URL, logo, and screenshots into one reusable prompt.",
+   "List relevant directories, design galleries, and GitHub Awesome lists where your app category fits.",
+   "Run two subagents on separate halves of the list, then check each submission and CI result."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
+ },
+ "2495a11c495b": {
+  "advice": "Turn your draft copy into audio and listen to it away from your screen.",
+  "why": "Ears process text in order and at a fixed pace, so they catch flat phrasing, clunky transitions and missing context that eyes skim past.",
+  "do": "Do listen to the full draft in one sitting and note every spot where your attention drops or you get confused.",
+  "dont": "Don't judge the audio by voice quality alone, since the point is to find weak writing, not to polish the narration.",
+  "try_if": "Try it if you write long copy such as onboarding text, store descriptions, paywall pages or help content.",
+  "steps": [
+   "Paste your onboarding, paywall or store listing copy into a text-to-speech tool such as ElevenLabs.",
+   "Listen while walking, without looking at the text, and mark every flat line, abrupt jump or confusing bit.",
+   "Rewrite the marked spots, then listen again to confirm the flow now sounds natural and clear."
+  ],
+  "model": "anthropic/claude-sonnet-5.5"
  }
 }

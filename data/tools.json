@@ -1,177 +1,212 @@
 {
-  "selection": [
-    {
-      "name": "Reception",
-      "icon": "/tool-reception.png",
-      "aka": [
-        "reception.sh"
-      ],
-      "label": "reception.sh",
-      "what": "In-app support chat",
-      "category": "support",
-      "url": "https://reception.sh",
-      "by": "frederickjames",
-      "why": "Users chat with me inside the app, on iOS and Android.",
-      "affiliate_url": "",
-      "confirmed": true
-    },
-    {
-      "name": "PostHog",
-      "icon": "/tool-posthog.png",
-      "what": "Analytics",
-      "category": "analytics",
-      "url": "https://posthog.com",
-      "why": "Funnels, session replays and feature flags in one place.",
-      "affiliate_url": "",
-      "confirmed": true
-    },
-    {
-      "name": "MediaFast",
-      "icon": "/tool-mediafast.png",
-      "aka": [
-        "mediafa.st"
-      ],
-      "what": "Reddit marketing",
-      "category": "content",
-      "url": "https://mediafa.st",
-      "why": "Finds the right subreddits and drafts Reddit posts for my apps.",
-      "by": "arthuryuzbashev",
-      "affiliate_url": "",
-      "confirmed": true
-    },
-    {
-      "name": "Claude",
-      "icon": "/tool-claude.png",
-      "aka": [
-        "Claude Code",
-        "claude.ai"
-      ],
-      "label": "Claude",
-      "what": "Coding",
-      "category": "AI",
-      "url": "https://claude.ai",
-      "why": "Writes and fixes the code, from a chat or the terminal. This site was built with it.",
-      "affiliate_url": "",
-      "confirmed": true
-    },
-    {
-      "name": "MailCheap",
-      "icon": "/tool-mailcheap.png",
-      "aka": [
-        "mailcheap.ai",
-        "Mailcheap"
-      ],
-      "label": "MailCheap",
-      "what": "Newsletter",
-      "category": "email",
-      "url": "https://mailcheap.ai",
-      "why": "Runs the Lab Notes newsletter.",
-      "affiliate_url": "",
-      "confirmed": true
-    },
-    {
-      "name": "Superwall",
-      "icon": "/tool-superwall.png",
-      "what": "Paywalls",
-      "category": "payments",
-      "url": "https://superwall.com",
-      "why": "Builds and A/B tests paywalls without an app update.",
-      "affiliate_url": "",
-      "confirmed": true
-    }
-  ],
-  "catalog": [
-    {
-      "name": "Apify",
-      "category": "data",
-      "url": "https://apify.com"
-    },
-    {
-      "name": "RevenueCat",
-      "category": "payments",
-      "url": "https://www.revenuecat.com"
-    },
-    {
-      "name": "AppsFlyer",
-      "category": "attribution",
-      "url": "https://www.appsflyer.com"
-    },
-    {
-      "name": "App Store Connect CLI",
-      "category": "dev",
-      "url": ""
-    },
-    {
-      "name": "Apple Search Ads",
-      "aka": [
-        "Apple Ads"
-      ],
-      "category": "ads",
-      "url": "https://ads.apple.com"
-    },
-    {
-      "name": "TikTok Ads",
-      "category": "ads",
-      "url": "https://ads.tiktok.com"
-    },
-    {
-      "name": "Cloudflare",
-      "category": "backend",
-      "url": "https://www.cloudflare.com"
-    },
-    {
-      "name": "Swift",
-      "aka": [
-        "native Swift",
-        "SwiftUI"
-      ],
-      "category": "dev",
-      "url": "https://developer.apple.com/swift/"
-    },
-    {
-      "name": "Postiz",
-      "category": "content",
-      "url": "https://postiz.com"
-    },
-    {
-      "name": "Reelful",
-      "category": "video",
-      "url": ""
-    },
-    {
-      "name": "DataForSEO",
-      "category": "data",
-      "url": "https://dataforseo.com"
-    },
-    {
-      "name": "Codex",
-      "category": "AI",
-      "url": "https://openai.com/codex/"
-    },
-    {
-      "name": "ScreenshotFirst",
-      "category": "design",
-      "url": ""
-    },
-    {
-      "name": "Higgsfield",
-      "category": "video",
-      "url": "https://higgsfield.ai"
-    },
-    {
-      "name": "Seedance",
-      "category": "video",
-      "url": ""
-    },
-    {
-      "name": "Superapp Selfdrive",
-      "category": "data",
-      "url": ""
-    },
-    {
-      "name": "Cursor",
-      "category": "AI",
-      "url": "https://cursor.com"
-    }
-  ]
+ "selection": [
+  {
+   "name": "Reception",
+   "icon": "/tool-reception.png",
+   "aka": [
+    "reception.sh"
+   ],
+   "label": "reception.sh",
+   "what": "In-app support chat",
+   "category": "support",
+   "url": "https://reception.sh",
+   "by": "frederickjames",
+   "why": "Users chat with me inside the app, on iOS and Android.",
+   "affiliate_url": "",
+   "confirmed": true
+  },
+  {
+   "name": "PostHog",
+   "icon": "/tool-posthog.png",
+   "what": "Analytics",
+   "category": "analytics",
+   "url": "https://posthog.com",
+   "why": "Funnels, session replays and feature flags in one place.",
+   "affiliate_url": "",
+   "confirmed": true
+  },
+  {
+   "name": "MediaFast",
+   "icon": "/tool-mediafast.png",
+   "aka": [
+    "mediafa.st"
+   ],
+   "what": "Reddit marketing",
+   "category": "content",
+   "url": "https://mediafa.st",
+   "why": "Finds the right subreddits and drafts Reddit posts for my apps.",
+   "by": "arthuryuzbashev",
+   "affiliate_url": "",
+   "confirmed": true
+  },
+  {
+   "name": "Claude",
+   "icon": "/tool-claude.png",
+   "aka": [
+    "Claude Code",
+    "claude.ai"
+   ],
+   "label": "Claude",
+   "what": "Coding",
+   "category": "AI",
+   "url": "https://claude.ai",
+   "why": "Writes and fixes the code, from a chat or the terminal. This site was built with it.",
+   "affiliate_url": "",
+   "confirmed": true
+  },
+  {
+   "name": "MailCheap",
+   "icon": "/tool-mailcheap.png",
+   "aka": [
+    "mailcheap.ai",
+    "Mailcheap"
+   ],
+   "label": "MailCheap",
+   "what": "Newsletter",
+   "category": "email",
+   "url": "https://mailcheap.ai",
+   "why": "Runs the Lab Notes newsletter.",
+   "affiliate_url": "",
+   "confirmed": true
+  },
+  {
+   "name": "Superwall",
+   "icon": "/tool-superwall.png",
+   "what": "Paywalls",
+   "category": "payments",
+   "url": "https://superwall.com",
+   "why": "Builds and A/B tests paywalls without an app update.",
+   "affiliate_url": "",
+   "confirmed": true
+  }
+ ],
+ "catalog": [
+  {
+   "name": "Apify",
+   "category": "data",
+   "url": "https://apify.com"
+  },
+  {
+   "name": "RevenueCat",
+   "category": "payments",
+   "url": "https://www.revenuecat.com"
+  },
+  {
+   "name": "AppsFlyer",
+   "category": "attribution",
+   "url": "https://www.appsflyer.com"
+  },
+  {
+   "name": "App Store Connect CLI",
+   "category": "dev",
+   "url": ""
+  },
+  {
+   "name": "Apple Search Ads",
+   "aka": [
+    "Apple Ads"
+   ],
+   "category": "ads",
+   "url": "https://ads.apple.com"
+  },
+  {
+   "name": "TikTok Ads",
+   "category": "ads",
+   "url": "https://ads.tiktok.com"
+  },
+  {
+   "name": "Cloudflare",
+   "category": "backend",
+   "url": "https://www.cloudflare.com"
+  },
+  {
+   "name": "Swift",
+   "aka": [
+    "native Swift",
+    "SwiftUI"
+   ],
+   "category": "dev",
+   "url": "https://developer.apple.com/swift/"
+  },
+  {
+   "name": "Postiz",
+   "category": "content",
+   "url": "https://postiz.com"
+  },
+  {
+   "name": "Reelful",
+   "category": "video",
+   "url": ""
+  },
+  {
+   "name": "DataForSEO",
+   "category": "data",
+   "url": "https://dataforseo.com"
+  },
+  {
+   "name": "Codex",
+   "category": "AI",
+   "url": "https://openai.com/codex/"
+  },
+  {
+   "name": "ScreenshotFirst",
+   "category": "design",
+   "url": ""
+  },
+  {
+   "name": "Higgsfield",
+   "category": "video",
+   "url": "https://higgsfield.ai"
+  },
+  {
+   "name": "Seedance",
+   "category": "video",
+   "url": ""
+  },
+  {
+   "name": "Superapp Selfdrive",
+   "category": "data",
+   "url": ""
+  },
+  {
+   "name": "Cursor",
+   "category": "AI",
+   "url": "https://cursor.com"
+  },
+  {
+   "name": "Ahrefs",
+   "category": "data",
+   "url": "https://ahrefs.com"
+  },
+  {
+   "name": "LinkDR",
+   "category": "data",
+   "url": "https://linkdr.com"
+  },
+  {
+   "name": "ElevenLabs",
+   "category": "AI",
+   "url": "https://elevenlabs.io"
+  },
+  {
+   "name": "PostHog",
+   "category": "analytics",
+   "url": "https://posthog.com"
+  },
+  {
+   "name": "DataFast",
+   "category": "analytics",
+   "url": "https://datafa.st"
+  },
+  {
+   "name": "Google Search Console",
+   "category": "analytics",
+   "url": "https://search.google.com/search-console"
+  },
+  {
+   "name": "Stripe",
+   "category": "payments",
+   "url": "https://stripe.com"
+  }
+ ]
 }

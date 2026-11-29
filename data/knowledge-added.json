@@ -43,6 +43,76 @@
    "title": "We got Pep AI to 200K downloads: 20 differences between 1 download and 1 million",
    "url": "",
    "kind": "post"
+  },
+  {
+   "date": "2026-11-27",
+   "author": "Ilias Ism",
+   "title": "SEO is a data game, writing is 10%",
+   "url": "https://x.com/illyism/status/2126328265862525366",
+   "kind": "post"
+  },
+  {
+   "date": "2026-11-27",
+   "author": "Ilias Ism",
+   "title": "The 2-minute content gap flow",
+   "url": "https://x.com/illyism/status/2126332319938289934",
+   "kind": "post"
+  },
+  {
+   "date": "2026-11-29",
+   "author": "Ilias Ism",
+   "title": "Who ranks on 450 commercial searches in Europe",
+   "url": "https://x.com/illyism/status/2126996120014647556",
+   "kind": "post"
+  },
+  {
+   "date": "2026-11-28",
+   "author": "Ilias Ism",
+   "title": "One robots.txt line behind 8 visits a month",
+   "url": "https://x.com/illyism/status/2126672198429491354",
+   "kind": "post"
+  },
+  {
+   "date": "2026-11-22",
+   "author": "Ilias Ism",
+   "title": "Blocking AI crawlers while adding llms.txt",
+   "url": "https://x.com/illyism/status/2124549798682611817",
+   "kind": "post"
+  },
+  {
+   "date": "2026-11-22",
+   "author": "Ilias Ism",
+   "title": "Bot impressions in Google Search Console",
+   "url": "https://x.com/illyism/status/2124557022020714573",
+   "kind": "post"
+  },
+  {
+   "date": "2026-11-11",
+   "author": "Ilias Ism",
+   "title": "Open-source SEO skills for coding agents",
+   "url": "https://x.com/illyism/status/2120418039963509183",
+   "kind": "post"
+  },
+  {
+   "date": "2026-11-21",
+   "author": "Ilias Ism",
+   "title": "Agents cannot build authority",
+   "url": "https://x.com/illyism/status/2124138979373248542",
+   "kind": "post"
+  },
+  {
+   "date": "2026-10-15",
+   "author": "Ilias Ism",
+   "title": "1 bottom-of-funnel page is enough",
+   "url": "https://x.com/illyism/status/2110561259850768430",
+   "kind": "post"
+  },
+  {
+   "date": "2026-10-08",
+   "author": "Ilias Ism",
+   "title": "An AI link building system",
+   "url": "https://x.com/illyism/status/2107998169653289234",
+   "kind": "post"
   }
  ],
  "concepts": [
@@ -603,6 +673,222 @@
     }
    ],
    "data": [],
+   "conflicts": []
+  },
+  {
+   "slug": "seo-is-a-data-game",
+   "title": "SEO is a data game: writing is about 10% of the work",
+   "position": "Ilias Ism says SEO work is mostly joining data before writing: competitor backlinks, live search result snapshots, AI citations, crawler logs and past outreach. Writing the page is about 10% of it.",
+   "evidence": [
+    {
+     "date": "2026-11-27",
+     "author": "Ilias Ism",
+     "text": "Most people still think SEO is a writing game. It's a data game: joining competitor backlinks, live SERP snapshots, AI citations, crawler logs and past outreach history. Writing is maybe 10% of it.",
+     "source": 6
+    }
+   ],
+   "data": [
+    {
+     "label": "Share of SEO work that is writing",
+     "value": "about 10%",
+     "date": "2026-11-27",
+     "source": 6
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "slug": "content-gap-flow-before-writing",
+   "title": "Content gap first: ship the 5 or 6 commercial pages competitors rank for",
+   "position": "Before writing or building links: export the Ahrefs Content Gap against your top 3 competitors, cluster missing keywords by the competitor URL that captures them, keep commercial intent and low keyword difficulty, then ship the top 5 or 6 pages before any generic blog post.",
+   "evidence": [
+    {
+     "date": "2026-11-27",
+     "author": "Ilias Ism",
+     "text": "1. Export your Content Gap CSV against your top 3 competitors in Ahrefs. 2. Cluster the missing keywords by the competitor URLs capturing the value. 3. Filter for commercial intent and low KD. 4. Ship those top 5 or 6 pages first before touching another generic blog post.",
+     "source": 7
+    }
+   ],
+   "data": [],
+   "conflicts": []
+  },
+  {
+   "slug": "forums-and-directories-own-commercial-serps",
+   "title": "Forums, directories, Facebook and Reddit own commercial search results",
+   "position": "Across 450 commercial home-service searches in Europe, none of the top 10 ranking domains were service businesses. Forums, classifieds, directories, Facebook and Reddit took the spots, and they dominate Google AI Overviews too. Answer and list yourself on those pages first.",
+   "evidence": [
+    {
+     "date": "2026-11-29",
+     "author": "Ilias Ism",
+     "text": "0 of the top 10 organic domains across 450 commercial searches are service businesses. The #1 domain is a low DR homeowner forum on 36% of searches, then classifieds, lead directories, Facebook (28%) and Reddit (26%). In AI Overviews (137 keywords, 1,054 cited URLs), Facebook and YouTube each appear in 34%, and 74% cite Facebook, YouTube, Reddit or a local forum.",
+     "source": 8
+    }
+   ],
+   "data": [
+    {
+     "label": "Non-business domains in the top 10, share of searches",
+     "value": "93%",
+     "date": "2026-11-29",
+     "source": 8
+    },
+    {
+     "label": "Their share of all page 1 results",
+     "value": "35%",
+     "date": "2026-11-29",
+     "source": 8
+    },
+    {
+     "label": "AI Overviews citing Facebook, YouTube, Reddit or a forum",
+     "value": "74%",
+     "date": "2026-11-29",
+     "source": 8
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "slug": "robots-txt-can-kill-organic-traffic",
+   "title": "One robots.txt line can wipe out organic traffic",
+   "position": "Check robots.txt in every audit. A site with DR 60 and 717 referring domains got about 8 US organic visits a month because one robots.txt line blocked Googlebot from loading 31 scripts and 3 stylesheets.",
+   "evidence": [
+    {
+     "date": "2026-11-28",
+     "author": "Ilias Ism",
+     "text": "PostPlanify has DR 60 and 717 referring domains. Ahrefs estimates 8 US organic visits a month. One line in robots.txt blocked Googlebot from loading 31 scripts and 3 stylesheets.",
+     "source": 9
+    }
+   ],
+   "data": [
+    {
+     "label": "Organic US visits a month despite DR 60",
+     "value": "8",
+     "date": "2026-11-28",
+     "source": 9
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "slug": "dont-block-ai-crawlers-you-want-citations-from",
+   "title": "Check your firewall before AI SEO: blocked AI crawlers cannot cite you",
+   "position": "Adding llms.txt, a SKILL.md, an MCP server and AI schema does nothing if a firewall rule blocks verified AI crawlers. Ilias found his own Cloudflare rule had blocked them for 6 months.",
+   "evidence": [
+    {
+     "date": "2026-11-22",
+     "author": "Ilias Ism",
+     "text": "Me: adds llms.txt, SKILL.md, MCP server, agent-friendly docs, AI SEO schema. Also me in Cloudflare WAF for the past 6 months: AI Crawler -> Block.",
+     "source": 10
+    }
+   ],
+   "data": [],
+   "conflicts": []
+  },
+  {
+   "slug": "search-console-bot-impressions",
+   "title": "Google Search Console impressions can be bots",
+   "position": "A jump in impressions with no extra clicks can be bot traffic. Open the query list before you celebrate.",
+   "evidence": [
+    {
+     "date": "2026-11-22",
+     "author": "Ilias Ism",
+     "text": "Search Console impressions jumped 15x to 1.2M a month with almost no extra clicks. 638,000 impressions came from a bot reviewing products that do not exist.",
+     "source": 11
+    }
+   ],
+   "data": [
+    {
+     "label": "Impressions from one bot",
+     "value": "638,000",
+     "date": "2026-11-22",
+     "source": 11
+    },
+    {
+     "label": "Impression jump with no extra clicks",
+     "value": "15x",
+     "date": "2026-11-22",
+     "source": 11
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "slug": "seo-skills-for-coding-agents",
+   "title": "Coding agents can run on-page SEO with SKILL.md workflows",
+   "position": "Ilias open-sourced 12 SKILL.md workflows (npx skills add Illyism/seo-skills): daily technical checks, a keyword map, comparison pages, AI answer tracking, refreshing pages ranked 8 to 20, title rewrites from Search Console and backlink planning. Agents can do about 90% of on-page SEO in an afternoon.",
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "author": "Ilias Ism",
+     "text": "Open-sourced all 12 SKILL.md workflows we run across my sites: seo-autopilot, blog-refresher (push #8 to #20 pages into the top 3), seo-title-optimization (CTR title and H1 rewrites from Search Console), customer-journey (the prompts buyers type into Google and ChatGPT) and linkdr.",
+     "source": 12
+    },
+    {
+     "date": "2026-11-21",
+     "author": "Ilias Ism",
+     "text": "Claude Code and Cursor can do like 90% of your on-page SEO in an afternoon: technical audit and schema, comparison pages, internal links and title rewrites.",
+     "source": 13
+    }
+   ],
+   "data": [
+    {
+     "label": "GitHub stars on seo-skills",
+     "value": "1,600+",
+     "date": "2026-11-21",
+     "source": 13
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "slug": "agents-cannot-build-authority",
+   "title": "Agents cannot build authority: get listed on pages Google and ChatGPT already trust",
+   "position": "An agent can fix every page and Google and ChatGPT still recommend competitors, because a DR 12 domain has no trust. Ask ChatGPT your buyers' prompts, save the listicles it cites, find competitor listicles with traffic in Ahrefs, and get added to those exact pages.",
+   "evidence": [
+    {
+     "date": "2026-11-21",
+     "author": "Ilias Ism",
+     "text": "An agent can edit your repo all day, it still can't make Google or ChatGPT trust a DR 12 domain.",
+     "source": 13
+    }
+   ],
+   "data": [],
+   "conflicts": []
+  },
+  {
+   "slug": "one-bottom-of-funnel-page-is-enough",
+   "title": "1 bottom-of-funnel page that ranks can carry a business",
+   "position": "Cover top and middle of the funnel on social: free tools, lead magnets, stats, ads and case studies. Use SEO and brand for the bottom of the funnel. 1 good bottom-of-funnel page that ranks can make the revenue, so skip hundreds of loose keywords.",
+   "evidence": [
+    {
+     "date": "2026-10-15",
+     "author": "Ilias Ism",
+     "text": "You need only 1 good bof ranking page to make revenue and have a sustainable business, ignore 100s of irrelevant keywords.",
+     "source": 14
+    }
+   ],
+   "data": [],
+   "conflicts": []
+  },
+  {
+   "slug": "ai-link-building-system",
+   "title": "How an AI link building system finds and lands backlinks",
+   "position": "Ilias's link system lists who ranks for each keyword, finds every site linking to 2 or more pages above you, and pitches the 'best X' and 'X alternatives' lists that name competitors and leave you out. It lands 5 to 8 live links a month on DR 30 to 60+ sites with real traffic.",
+   "evidence": [
+    {
+     "date": "2026-10-08",
+     "author": "Ilias Ism",
+     "text": "1.27M domains scanned, 151k of them DR 30+ with real traffic. 80,000+ publisher sites with known prices. Every site that links to 2 or more of the pages ranking above you. The 'best X' and 'X alternatives' lists that name your competitors and leave you out. 5 to 8 links live, DR 30 to 60+.",
+     "source": 15
+    }
+   ],
+   "data": [
+    {
+     "label": "Live links a month",
+     "value": "5 to 8",
+     "date": "2026-10-08",
+     "source": 15
+    }
+   ],
    "conflicts": []
   }
  ]
