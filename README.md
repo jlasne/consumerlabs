@@ -83,9 +83,16 @@ The build enforces: every revenue number and every experiment needs a `url`, dat
 
 ## Add a skill
 
-1. Write `skills/<slug>/SKILL.md` (frontmatter `name` and `description`, then when to use it, how to apply it and the knowledge).
-2. Add its entry in `lib/skills.js` with `live: true`.
-3. `node scripts/build.js && node scripts/make-covers.js && node scripts/build.js` renders its cover.
+Every skill ships with 3 things: the SKILL.md, a cover and a one-pager.
+
+1. Write `skills/<slug>/SKILL.md` (frontmatter `name` and `description`, then when to use it, how to apply it and the knowledge). It must work on its own: copy in any rules it relies on.
+2. Write its one-pager in `data/onepagers/<slug>.json` (copy `email-writing.json`). The rules for it:
+   - Title: just what it is, "How to write <em>emails.</em>". The `<em>` words get the green highlight.
+   - 4 key numbers, then 2 to 5 sections of bullets, numbered steps, before and after, or a table.
+   - Short lines, real numbers with a source link, 1 sign-off line.
+   - The look is a plain document (serif titles, small text, thin rules). The renderer does it: add no boxes.
+3. Add its entry in `lib/skills.js` with `live: true`, `added`, `tags` for the search filters, and the one-pager slug in `parts`. Put it first in the list.
+4. `node scripts/build.js && node scripts/make-covers.js && node scripts/build.js` renders its cover. Check the skill page, then add it to the table at the top of this file.
 
 ## Lab Notes signup
 
