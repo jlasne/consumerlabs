@@ -52,7 +52,7 @@ npm run dev        # build + preview on http://localhost:3000, /mcp included
 npm run check      # build and fail on any warning (run before publishing)
 ```
 
-Static HTML built from data by one Node script, no front-end framework. 2 Vercel functions: the MCP server at `/mcp` and the Lab Notes signup at `/api/subscribe`.
+Static HTML built from data by one Node script, no front-end framework. 1 Vercel function: the MCP server at `/mcp`.
 
 ## Where things live
 
@@ -88,13 +88,7 @@ The build enforces: every revenue number and every experiment needs a `url`, dat
 
 ## Lab Notes signup
 
-Set one provider in Vercel. MailCheap wins, then beehiiv, then Resend. With none set, signups go to the function logs.
-
-| Provider | Variables |
-|---|---|
-| MailCheap | `MAILCHEAP_API_KEY` (a "Signups only" key works), optional `MAILCHEAP_NEWSLETTER` |
-| beehiiv | `BEEHIIV_API_KEY`, `BEEHIIV_PUBLICATION_ID` |
-| Resend | `RESEND_API_KEY`, `RESEND_SEGMENT_ID` |
+Every signup box posts to the ConsumerLabs form on MailCheap (`SITE.signupForm` in `lib/data.js`). With JavaScript it stays on the page; without it, MailCheap shows its own result page. No key needed. Keep the form's "Your sites" list empty in MailCheap: a plain form stops working once sites are listed.
 
 ## The look
 

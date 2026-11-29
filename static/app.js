@@ -35,20 +35,19 @@
     };
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const data = Object.fromEntries(new FormData(form));
       btn.disabled = true;
-      say('Opening…');
+      say('Sending…');
       try {
+        // The MailCheap form answers { ok, pending } or { error } when asked for JSON.
         const res = await fetch(form.action, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify(data)
+          headers: { Accept: 'application/json' },
+          body: new URLSearchParams(new FormData(form))
         });
         const out = await res.json().catch(() => ({}));
         if (!res.ok || !out.ok) throw new Error(out.error || 'That did not work. Try again in a minute.');
-        say('');
-        unlock();
-        // Show what just opened.
+        if (out.pending) say('Check your inbox to confirm.', 'ok');
+        else { say('You are in. See you Sunday.', 'ok'); unlock(); }
       } catch (err) {
         say(err.message, 'bad');
       } finally {

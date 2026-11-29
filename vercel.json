@@ -8,9 +8,6 @@
     "api/mcp.js": {
       "includeFiles": "{data/**,skills/**}",
       "maxDuration": 15
-    },
-    "api/subscribe.js": {
-      "maxDuration": 10
     }
   },
   "rewrites": [

@@ -5,7 +5,6 @@ import { readFile, stat } from 'node:fs/promises';
 import { join, extname, dirname, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import mcp from '../api/mcp.js';
-import subscribe from '../api/subscribe.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', 'public');
 const PORT = Number(process.env.PORT || 3000);
@@ -25,7 +24,6 @@ createServer(async (req, res) => {
   const path = decodeURIComponent(url.pathname);
   try {
     if (path === '/mcp' || path === '/api/mcp') return await mcp(req, res);
-    if (path === '/api/subscribe') return await subscribe(req, res);
     // Same redirects as vercel.json
     const moved = { '/agents': '/mcp', '/ai': '/mcp', '/bench': '/tools', '/lab-notes': '/#join' };
     if (moved[path]) {
