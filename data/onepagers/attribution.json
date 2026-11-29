@@ -1,0 +1,146 @@
+{
+  "slug": "attribution-poster",
+  "category": "ads",
+  "order": 3,
+  "kicker": "My attribution playbook",
+  "from": "the onboarding question, codes, links, store data and a weekly report",
+  "title": "How to track <em>paying users.</em>",
+  "one": "The attribution skill on 1 page: 1 onboarding question, 1 code or link per source, revenue tied to the source and 1 weekly table.",
+  "lede": "Views and clicks are not sales. Ask every new user where they came from, tag every link and rank channels by revenue.",
+  "stats": [
+    {
+      "big": "200K",
+      "label": "Influencer views, 0 sales",
+      "sub": "Views are not revenue",
+      "who": "George Lampropoulos",
+      "url": "https://x.com/GeorgeLampro20/status/2121033609389756670"
+    },
+    {
+      "big": "5%",
+      "label": "Paid users from his socials",
+      "sub": "Chris Raroque posts on YouTube and X",
+      "who": "Chris Raroque",
+      "url": "https://x.com/raroque/status/2123422730590581085"
+    },
+    {
+      "big": "€34.50",
+      "label": "Per new subscriber",
+      "sub": "€897 spent, 26 subs, $889 back",
+      "who": "Marco",
+      "url": "https://x.com/maxzrco/status/2123817394950782987"
+    },
+    {
+      "big": "1",
+      "label": "Question in onboarding",
+      "sub": "Where did you hear about us?"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Set it up",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Ask the question.",
+          "p": "On its own screen before the paywall. 5 to 8 tap options."
+        },
+        {
+          "b": "1 code per creator.",
+          "p": "A code field in onboarding, or App Store offer codes.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/help/app-store-connect/manage-subscriptions/set-up-offer-codes"
+        },
+        {
+          "b": "Tag every link.",
+          "p": "UTM codes on web and Stripe links. Campaign tokens on App Store links.",
+          "who": "Stripe docs",
+          "url": "https://docs.stripe.com/payment-links/url-parameters"
+        },
+        {
+          "b": "Apple Ads token.",
+          "p": "RevenueCat collects it and splits revenue by keyword.",
+          "who": "RevenueCat docs",
+          "url": "https://www.revenuecat.com/docs/integrations/attribution/apple-search-ads"
+        },
+        {
+          "b": "MMP only with paid ads.",
+          "p": "AppsFlyer or Singular. Check the price on their page.",
+          "who": "Frederick James",
+          "url": "https://x.com/frederickjames/status/2091503229146194334"
+        }
+      ]
+    },
+    {
+      "title": "Tie revenue to it",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Save the source on the user.",
+          "p": "RevenueCat attributes, set once with the final value.",
+          "who": "RevenueCat docs",
+          "url": "https://www.revenuecat.com/docs/customers/customer-attributes"
+        },
+        {
+          "b": "Send purchases server-side.",
+          "p": "Once per event, never twice."
+        },
+        {
+          "b": "Paywall by source.",
+          "p": "Paid users see fewer free trials.",
+          "who": "Kyan Santiago-Callin",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story"
+        },
+        {
+          "b": "Read late revenue.",
+          "p": "Freemium converts into week 6. Read each cohort again at 30 days.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "b": "Rank by payers.",
+          "p": "Never by installs or views."
+        }
+      ]
+    },
+    {
+      "title": "The weekly table",
+      "kind": "table",
+      "cols": ["Column", "How to count"],
+      "rows": [
+        { "cells": ["Spend", "Same date range as revenue"] },
+        { "cells": ["New payers", "From the code, link or answer"] },
+        { "cells": ["Cost per payer", "Spend divided by new payers"] },
+        { "cells": ["Revenue per install", "Revenue divided by installs"] },
+        { "cells": ["Share of \"heard from\"", "Answers for the source divided by all answers"] }
+      ]
+    },
+    {
+      "title": "Read it right",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Search hides videos",
+          "p": "Viewers see a video, then search the app later. The question catches it.",
+          "who": "Superwall",
+          "url": "https://www.youtube.com/watch?v=Qh314MypshM"
+        },
+        {
+          "h": "Spillover",
+          "p": "10M views on X cut paid cost per acquisition about 25% for a month.",
+          "who": "Superwall's guest",
+          "url": "https://www.youtube.com/watch?v=7yLgHeYeQAE"
+        },
+        {
+          "h": "1 change at a time",
+          "p": "2 changes in 1 week leave the cause unknown.",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Every payer has a source.",
+  "x": "My attribution playbook, on 1 page.\n\n1 question in onboarding. 1 code per creator. Channels ranked by revenue every week.\n\nGive it to your AI and it sets up your tracking this way:"
+}

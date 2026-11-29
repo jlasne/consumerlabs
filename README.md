@@ -15,6 +15,10 @@ claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
 
 | Skill | What it does |
 |---|---|
+| [`ratings-and-reviews`](skills/ratings-and-reviews/SKILL.md) | More 5-star ratings, asked at the win moment, inside Apple's and Google's rules. |
+| [`meta-ads`](skills/meta-ads/SKILL.md) | Meta ads that pay back: weekly creative tests, judged on purchases, scaled in steps. |
+| [`localization`](skills/localization/SKILL.md) | New countries picked from your data, with local pages, prices and paywalls. |
+| [`attribution`](skills/attribution/SKILL.md) | Know which channel brings paying users, with 1 question, 1 code and 1 weekly table. |
 | [`paywall-design`](skills/paywall-design/SKILL.md) | A paywall shown at the right moment, with a headline that names the user's result. |
 | [`pricing-and-trials`](skills/pricing-and-trials/SKILL.md) | Plans, prices and trial rules that raise revenue per user, from real price tests. |
 | [`paywall-ab-tests`](skills/paywall-ab-tests/SKILL.md) | The paywall tests to run in order, and how to pick the winner on revenue. |
