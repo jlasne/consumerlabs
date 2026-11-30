@@ -15,6 +15,7 @@ claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
 
 | Skill | What it does |
 |---|---|
+| [`advanced-aeo`](skills/advanced-aeo/SKILL.md) | Get your app named by ChatGPT, Perplexity and AI Overviews, then turn it into sales. |
 | [`premium-app-design`](skills/premium-app-design/SKILL.md) | An app that feels crafted, past what AI and default iOS give you. |
 | [`pass-app-review`](skills/pass-app-review/SKILL.md) | An app that clears Apple App Review, with each rule tied to its guideline number. |
 | [`reddit-marketing`](skills/reddit-marketing/SKILL.md) | Get users from Reddit with story posts and helpful comments, without getting banned. |

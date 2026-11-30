@@ -1,0 +1,192 @@
+{
+  "slug": "advanced-aeo-poster",
+  "category": "seo",
+  "order": 3,
+  "kicker": "My AEO playbook",
+  "from": "the 50-question audit, an AI-ready site, listings and a monthly plan",
+  "title": "How to get named by <em>AI search.</em>",
+  "one": "The Advanced AEO skill on 1 page: a 50-question audit, the crawlers to allow, the pages AI quotes and a monthly plan in 7 workstreams.",
+  "lede": "AI answers name the sites they can read and the pages they already trust. Ask what your buyers ask, log who gets named, then get on those pages.",
+  "stats": [
+    {
+      "big": "50",
+      "label": "Buyer questions a month",
+      "sub": "5 AI engines plus Google"
+    },
+    {
+      "big": "38.7%",
+      "label": "Of traffic from AI citations",
+      "sub": "3,122 visitors from ChatGPT and Perplexity",
+      "who": "Ilias Ism",
+      "url": "https://x.com/illyism/status/2119363700788248943"
+    },
+    {
+      "big": "74%",
+      "label": "Of AI Overviews checked",
+      "sub": "Cited Facebook, YouTube, Reddit or a forum",
+      "who": "Ilias Ism",
+      "url": "https://x.com/illyism/status/2126996120014647556"
+    },
+    {
+      "big": "1,586 to 4,277",
+      "label": "ChatGPT visitors in 30 days",
+      "sub": "With agents running his SEO",
+      "who": "Ilias Ism",
+      "url": "https://x.com/illyism/status/2122901014613217626"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Week one",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Ask 50 buyer questions.",
+          "p": "In ChatGPT, Claude, Gemini, Perplexity, Grok and Google."
+        },
+        {
+          "b": "Score your share.",
+          "p": "Answers that name you, per engine and per intent."
+        },
+        {
+          "b": "Map who AI picks.",
+          "p": "Tag every cited URL: list, review site, Reddit, forum."
+        },
+        {
+          "b": "Audit the site.",
+          "p": "Crawler access, firewall, schema, 16 months of Search Console."
+        },
+        {
+          "b": "Write a 90-day plan.",
+          "p": "Facts first, then the pages AI cites most."
+        }
+      ]
+    },
+    {
+      "title": "Every month",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        {
+          "b": "Ship the pages.",
+          "p": "A plan to copy: 17 articles, 5 comparisons, 7 free tools, 10 refreshes."
+        },
+        {
+          "b": "Get on 10+ cited pages.",
+          "p": "1 list at position 7 brought 25 paying customers.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2119363700788248943"
+        },
+        {
+          "b": "Fix wrong facts at the source.",
+          "p": "Find the cited page. Correct it. Re-run the question."
+        },
+        {
+          "b": "Submit 5 directories.",
+          "p": "98 launchpads brought 64 visitors and $0. Count them as authority.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2119363700788248943"
+        },
+        {
+          "b": "Run 1 A/B test.",
+          "p": "On the page that gets the most AI visitors."
+        }
+      ]
+    },
+    {
+      "title": "Crawlers to allow",
+      "kind": "table",
+      "cols": [
+        "Crawler",
+        "What it feeds"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "OAI-SearchBot",
+            "ChatGPT search answers"
+          ],
+          "url": "https://developers.openai.com/api/docs/bots"
+        },
+        {
+          "cells": [
+            "Claude-SearchBot",
+            "Claude search results"
+          ],
+          "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+        },
+        {
+          "cells": [
+            "PerplexityBot",
+            "Perplexity search, not training"
+          ],
+          "url": "https://docs.perplexity.ai/guides/bots"
+        },
+        {
+          "cells": [
+            "Googlebot",
+            "Search and AI Overviews"
+          ],
+          "url": "https://developers.google.com/search/docs/appearance/ai-features"
+        },
+        {
+          "cells": [
+            "GPTBot, ClaudeBot, Google-Extended",
+            "Training: your call, apart from search"
+          ],
+          "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers"
+        }
+      ]
+    },
+    {
+      "title": "Before and after",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "ChatGPT says the app is web only",
+          "after": "Facts block plus schema: iOS and Android. Every listing updated.",
+          "rule": "Wrong fact"
+        },
+        {
+          "before": "Firewall rule: AI Crawler, Block",
+          "after": "Search and Agent set to Allow. Training decided apart.",
+          "rule": "Firewall"
+        },
+        {
+          "before": "1 template copied across 1,000 pages",
+          "after": "Pages that each show their own data",
+          "rule": "Pages"
+        }
+      ]
+    },
+    {
+      "title": "What the data says",
+      "kind": "cards",
+      "items": [
+        {
+          "h": "Forums own the answers",
+          "p": "A low-DR forum ranked first on 36% of 450 commercial searches.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2126996120014647556"
+        },
+        {
+          "h": "Check your own firewall",
+          "p": "Ilias shipped llms.txt while Cloudflare blocked AI crawlers for 6 months.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2124549798682611817"
+        },
+        {
+          "h": "Agents cannot build trust",
+          "p": "An agent cannot make ChatGPT trust a DR 12 domain. Get on pages it trusts.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2124138979373248542",
+          "dark": true
+        }
+      ]
+    }
+  ],
+  "sign": "Ask. Log. Get named.",
+  "x": "My AEO playbook, on 1 page.\n\nAsk AI 50 buyer questions. Log who gets named. Get on the pages it cites.\n\nGive it to your AI and it runs your AEO plan this way:"
+}
