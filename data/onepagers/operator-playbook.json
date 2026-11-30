@@ -7,32 +7,7 @@
   "title": "How to run a <em>consumer app.</em>",
   "one": "The operator playbook on 1 page: what to check each day, week and month in your app, blog and newsletter.",
   "lede": "Check daily for 10 minutes, review weekly for 30 and go deep once a month. Each part feeds the next one.",
-  "stats": [
-    {
-      "big": "3",
-      "label": "Parts to run",
-      "sub": "The app, the blog and the newsletter"
-    },
-    {
-      "big": "30 min",
-      "label": "Weekly review",
-      "sub": "Same day, 3 actions at most"
-    },
-    {
-      "big": "2.6%",
-      "label": "Install to paid by day 35",
-      "sub": "North America median",
-      "who": "RevenueCat, 2026",
-      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
-    },
-    {
-      "big": "2.09%",
-      "label": "Median email click rate",
-      "sub": "Judge sends on clicks, not opens",
-      "who": "MailerLite, 2025",
-      "url": "https://www.mailerlite.com/blog/compare-your-email-performance-metrics-industry-benchmarks"
-    }
-  ],
+  "stats": [],
   "sections": [
     {
       "pillar": "The app",
