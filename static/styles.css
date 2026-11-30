@@ -936,3 +936,18 @@ a.sk-slot:hover { transform:translateY(-3px); border-color:var(--ink); }
 .ob .op-brand { color:#fff; }
 @media (max-width:900px) { .ob-cols { grid-template-columns:1fr; } .ob-index { grid-template-columns:1fr; } }
 @media (max-width:600px) { .ob-stats { grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px 18px; } .ob-foot { grid-template-columns:1fr; } }
+/* home: the operator playbook, its index only */
+.pb-home { margin:clamp(48px,7vw,80px) 0 0; }
+.pb-sub { color:var(--ink2); font-size:16px; margin:-4px 0 18px; }
+.ob-mini { padding:clamp(16px,3vw,28px); margin:0; }
+.ob-mini .ob-index { margin:0 0 20px; }
+.ob-mini .btn { background:#fff; color:#141413; }
+.ob-groups { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:0 24px; margin:0 0 24px; }
+.ob-group h3 { font-family:var(--serif); font-weight:400; font-size:22px; color:#fff; margin:0 0 6px; }
+.ob-groups .ob-index { display:block; margin:0; }
+.ob-groups .ob-index li { grid-template-columns:36px 1fr auto; gap:10px; }
+.ob-groups .ob-tile { width:36px; height:36px; }
+.ob-mini .ob-groups { margin-bottom:20px; }
+.ob-groups { grid-template-columns:repeat(3, minmax(0,1fr)); row-gap:22px; }
+.ob-group:nth-child(4) { grid-column:1 / -1; max-width:calc((100% - 48px) / 3); }
+@media (max-width:760px) { .ob-groups { grid-template-columns:1fr; } .ob-group:nth-child(4) { max-width:none; } }

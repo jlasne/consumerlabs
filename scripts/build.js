@@ -10,6 +10,7 @@ import { homePage, experimentPage, buildersPage, builderPage, agentsPage, notFou
 import { loadKnowledge } from '../lib/knowledge.js';
 import { loadResources } from '../lib/resources.js';
 import { loadSkills, skillPath } from '../lib/skills.js';
+import { boardIndex } from '../lib/render-resources.js';
 import { skillsPage, skillPage, skillCard, nextSlots, coverOnly, howToPage } from '../lib/render-skills.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -59,7 +60,7 @@ const write = (path, html, { sitemap = true, lastmod = db.updated } = {}) => {
 const knowledge = loadKnowledge();
 const res = loadResources(db);
 const skills = loadSkills(db);
-write('/', homePage(db, assets, { knowledge, res, skills, skillCard, nextSlots }));
+write('/', homePage(db, assets, { knowledge, res, skills, skillCard, nextSlots, playbook: (() => { const pb = skills.find((x) => x.slug === 'operator-playbook'); return pb && pb.onePager ? boardIndex(pb.onePager, '/skills/operator-playbook') : ''; })() }));
 // The skill library: a page per skill, the SKILL.md to download, and a bare cover for the image script.
 write('/skills', skillsPage(db, skills, assets));
 write('/how-to-use-a-skill', howToPage(db, skills, assets));
