@@ -182,6 +182,46 @@ A target shows only when a source backs it. "Own baseline" means: beat your last
 | Warm rate | Steady or higher than last month | email-segmentation |
 | Revenue per subscriber, by source | Own baseline | email-segmentation |
 
+## Part 6b. The health dashboard
+
+One table for the trend and the overall health. Read the trend, not one day. "Own baseline" means beat your last month.
+
+### The app and the money
+
+| Number | What it tells you | Where | When | Aim for |
+|---|---|---|---|---|
+| Store impressions | How many people see your page | App Store Connect, Play Console | Weekly | Own baseline |
+| Store conversion | How well the page sells: installs from impressions | App Store Connect, Play Console | Weekly | Own baseline |
+| Installs | The top of the funnel | App Store Connect, Play Console | Daily | Own baseline |
+| Onboarding completion | Friction before the paywall | PostHog | Weekly | 75%+ ([Frederick James](https://x.com/frederickjames/status/2091503229146194334)) |
+| Trial starts | How hard the paywall pulls | RevenueCat or Superwall | Daily | Own baseline |
+| Install to paid, day 35 | Conversion health | RevenueCat | Weekly | 2.6% median, 5.6%+ top quarter ([RevenueCat, 2026](https://www.revenuecat.com/state-of-subscription-apps/)) |
+| Revenue per install | The number that picks every test winner | RevenueCat | Weekly | Own baseline |
+| Subscribers and MRR | How big the business is | RevenueCat | Daily | Up every month |
+| Churn and refunds | Where money leaks | RevenueCat | Monthly | Refunds 2 to 8% ([RevenueCat, 2026](https://www.revenuecat.com/state-of-subscription-apps/)) |
+| Day 1, 7 and 30 retention | Whether the habit holds | PostHog | Weekly | Own baseline |
+| LTV | What 1 payer brings over their life | RevenueCat | Monthly | Above CAC |
+| CAC per payer | What 1 payer costs you | Ads managers plus RevenueCat | Weekly | Below LTV |
+| Ad CTR and cost per install | Which creative works | Meta Ads, Apple Ads, TikTok Ads | Daily | Apple Ads: 22 to 32 installs per 1,000 impressions (Adrià Martinez) |
+| Rating and new reviews | Trust on the store | App Store Connect, Play Console | Weekly | Own baseline |
+
+### The blog
+
+| Number | What it tells you | Where | When | Aim for |
+|---|---|---|---|---|
+| Search impressions, clicks, CTR, position | Reach on Google and Bing | Google Search Console, Bing Webmaster Tools | Weekly | Fewer pages stuck at 8 to 20 |
+| AI visitors and citations | Reach in ChatGPT, Perplexity and AI Overviews | Analytics referrers plus the 50-question log | Monthly | Own baseline |
+| Signups per 100 article visitors | How well the blog feeds the list | Analytics plus the newsletter tool | Monthly | Own baseline |
+
+### The newsletter
+
+| Number | What it tells you | Where | When | Aim for |
+|---|---|---|---|---|
+| Subscribers, net growth | List size after unsubscribes | Newsletter tool | Weekly | Up every week |
+| Click rate per send | Whether links pull | Newsletter tool | Each send | 2.09% median ([MailerLite, 2025](https://www.mailerlite.com/blog/compare-your-email-performance-metrics-industry-benchmarks)) |
+| Unsubscribes and complaints | List health | Newsletter tool, Google Postmaster Tools | Each send | Complaints under 0.1% ([Google, 2024](https://support.google.com/a/answer/14229414)) |
+| Clicks to the app | How well the newsletter feeds the app | Newsletter tool plus store campaign links | Monthly | Own baseline |
+
 ## Part 7. When a number is off
 
 Pick the first move from this table. Change 1 thing per surface at a time, so you know what worked.

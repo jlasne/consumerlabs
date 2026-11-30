@@ -392,5 +392,233 @@
     }
   ],
   "sign": "Same day. Same sheet. 3 actions.",
-  "x": "My operator playbook, on 1 page.\n\n1 routine for the app, the blog and the newsletter.\n\nGive it to your AI and run your weekly review in 30 minutes:"
+  "x": "My operator playbook, on 1 page.\n\n1 routine for the app, the blog and the newsletter.\n\nGive it to your AI and run your weekly review in 30 minutes:",
+  "health": {
+    "title": "The numbers to track",
+    "intro": "Read the trend, not one day. Own baseline means beat your last month.",
+    "cols": [
+      "Number",
+      "What it tells you",
+      "Where",
+      "When",
+      "Aim for"
+    ],
+    "groups": [
+      {
+        "name": "The app and the money",
+        "rows": [
+          {
+            "cells": [
+              "Store impressions",
+              "How many people see your page",
+              "App Store Connect, Play Console",
+              "Weekly",
+              "Own baseline"
+            ]
+          },
+          {
+            "cells": [
+              "Store conversion",
+              "How well the page sells: installs from impressions",
+              "App Store Connect, Play Console",
+              "Weekly",
+              "Own baseline"
+            ]
+          },
+          {
+            "cells": [
+              "Installs",
+              "The top of the funnel",
+              "App Store Connect, Play Console",
+              "Daily",
+              "Own baseline"
+            ]
+          },
+          {
+            "cells": [
+              "Onboarding completion",
+              "Friction before the paywall",
+              "PostHog",
+              "Weekly",
+              "75%+"
+            ],
+            "who": "Frederick James",
+            "url": "https://x.com/frederickjames/status/2091503229146194334"
+          },
+          {
+            "cells": [
+              "Trial starts",
+              "How hard the paywall pulls",
+              "RevenueCat or Superwall",
+              "Daily",
+              "Own baseline"
+            ]
+          },
+          {
+            "cells": [
+              "Install to paid, day 35",
+              "Conversion health",
+              "RevenueCat",
+              "Weekly",
+              "2.6% median, 5.6%+ top quarter"
+            ],
+            "who": "RevenueCat, 2026",
+            "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+          },
+          {
+            "cells": [
+              "Revenue per install",
+              "The number that picks every test winner",
+              "RevenueCat",
+              "Weekly",
+              "Own baseline"
+            ]
+          },
+          {
+            "cells": [
+              "Subscribers and MRR",
+              "How big the business is",
+              "RevenueCat",
+              "Daily",
+              "Up every month"
+            ]
+          },
+          {
+            "cells": [
+              "Churn and refunds",
+              "Where money leaks",
+              "RevenueCat",
+              "Monthly",
+              "Refunds 2 to 8%"
+            ],
+            "who": "RevenueCat, 2026",
+            "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+          },
+          {
+            "cells": [
+              "Day 1, 7 and 30 retention",
+              "Whether the habit holds",
+              "PostHog",
+              "Weekly",
+              "Own baseline"
+            ]
+          },
+          {
+            "cells": [
+              "LTV",
+              "What 1 payer brings over their life",
+              "RevenueCat",
+              "Monthly",
+              "Above CAC"
+            ]
+          },
+          {
+            "cells": [
+              "CAC per payer",
+              "What 1 payer costs you",
+              "Ads managers plus RevenueCat",
+              "Weekly",
+              "Below LTV"
+            ]
+          },
+          {
+            "cells": [
+              "Ad CTR and cost per install",
+              "Which creative works",
+              "Meta Ads, Apple Ads, TikTok Ads",
+              "Daily",
+              "Apple Ads: 22 to 32 installs per 1,000 impressions"
+            ],
+            "who": "Adrià Martinez"
+          },
+          {
+            "cells": [
+              "Rating and new reviews",
+              "Trust on the store",
+              "App Store Connect, Play Console",
+              "Weekly",
+              "Own baseline"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The blog",
+        "rows": [
+          {
+            "cells": [
+              "Search impressions, clicks, CTR, position",
+              "Reach on Google and Bing",
+              "Google Search Console, Bing Webmaster Tools",
+              "Weekly",
+              "Fewer pages stuck at 8 to 20"
+            ]
+          },
+          {
+            "cells": [
+              "AI visitors and citations",
+              "Reach in ChatGPT, Perplexity and AI Overviews",
+              "Analytics referrers plus the 50-question log",
+              "Monthly",
+              "Own baseline"
+            ]
+          },
+          {
+            "cells": [
+              "Signups per 100 article visitors",
+              "How well the blog feeds the list",
+              "Analytics plus the newsletter tool",
+              "Monthly",
+              "Own baseline"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The newsletter",
+        "rows": [
+          {
+            "cells": [
+              "Subscribers, net growth",
+              "List size after unsubscribes",
+              "Newsletter tool",
+              "Weekly",
+              "Up every week"
+            ]
+          },
+          {
+            "cells": [
+              "Click rate per send",
+              "Whether links pull",
+              "Newsletter tool",
+              "Each send",
+              "2.09% median"
+            ],
+            "who": "MailerLite, 2025",
+            "url": "https://www.mailerlite.com/blog/compare-your-email-performance-metrics-industry-benchmarks"
+          },
+          {
+            "cells": [
+              "Unsubscribes and complaints",
+              "List health",
+              "Newsletter tool, Google Postmaster Tools",
+              "Each send",
+              "Complaints under 0.1%"
+            ],
+            "who": "Google, 2024",
+            "url": "https://support.google.com/a/answer/14229414"
+          },
+          {
+            "cells": [
+              "Clicks to the app",
+              "How well the newsletter feeds the app",
+              "Newsletter tool plus store campaign links",
+              "Monthly",
+              "Own baseline"
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }
