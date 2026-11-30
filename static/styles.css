@@ -970,3 +970,24 @@ a.sk-slot:hover { transform:translateY(-3px); border-color:var(--ink); }
   .ob-health tr.ob-gr td { display:block; }
   .ob-health tr.ob-gr td::before { content:none; }
 }
+/* board look, light: same cards, fitted to the site's paper look */
+.ob { background:#fff; color:var(--ink); border:1px solid var(--line); }
+.ob-top, .ob-foot, .ob-stats { border-color:var(--line); }
+.ob-top, .ob-name small, .ob-stats small, .ob .op-src, .ob .op-cite, .ob-health th { color:var(--muted); }
+.ob-title, .ob-col h2, .ob-card h3, .ob-name, .ob-card b, .ob-group h3, .ob-health h2, .ob-sign, .ob .op-brand, .ob-stats .big, .ob-health td:first-child, .ob-health tr.ob-gr td { color:var(--ink); }
+.ob-title mark { background:linear-gradient(transparent 55%, var(--mark) 55%, var(--mark) 92%, transparent 92%); color:var(--ink); }
+.ob-lede, .ob-health p, .ob-card li, .ob-health td { color:var(--ink2); }
+.ob-index li { border-top-color:var(--line); }
+.ob-card li { border-top-color:rgba(0,0,0,.07); }
+.ob-health th, .ob-health tr.ob-gr td { border-bottom-color:var(--ink); }
+.ob-health td { border-bottom-color:var(--line); }
+.ob-health td:last-child { color:var(--good); }
+.ob-mini .btn { background:var(--ink); color:#fff; }
+.ob .t-blue { --obg:#eaf4fb; --oac:#1d6a96; }
+.ob .t-green { --obg:#eef6e3; --oac:#3f7a17; }
+.ob .t-purple { --obg:#f0ecfb; --oac:#5a45b5; }
+.ob .t-teal { --obg:#e4f5ef; --oac:#1e7a5c; }
+.ob .t-brown { --obg:#f9eee4; --oac:#a0521c; }
+.ob .t-plum { --obg:#faeaf0; --oac:#a83a68; }
+.ob .t-olive { --obg:#f4f4df; --oac:#6c6d12; }
+@media (max-width:700px) { .ob-health tr { border-bottom-color:var(--line); } }
