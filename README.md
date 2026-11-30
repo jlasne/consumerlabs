@@ -15,6 +15,7 @@ claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
 
 | Skill | What it does |
 |---|---|
+| [`operator-playbook`](skills/operator-playbook/SKILL.md) | Run your app, blog and newsletter on 1 daily, weekly and monthly routine. |
 | [`advanced-aeo`](skills/advanced-aeo/SKILL.md) | Get your app named by ChatGPT, Perplexity and AI Overviews, then turn it into sales. |
 | [`premium-app-design`](skills/premium-app-design/SKILL.md) | An app that feels crafted, past what AI and default iOS give you. |
 | [`pass-app-review`](skills/pass-app-review/SKILL.md) | An app that clears Apple App Review, with each rule tied to its guideline number. |
@@ -116,6 +117,7 @@ Every skill ships with 3 things: the SKILL.md, a cover and a one-pager.
    - 4 key numbers, then 2 to 5 sections of bullets, numbered steps, before and after, or a table.
    - Short lines, real numbers with a source link, 1 sign-off line.
    - The look is a plain document (serif titles, small text, thin rules). The renderer does it: add no boxes.
+   - For an operating plan by cadence, set `"look": "board"` and give each section `pillar`, `cadence`, `tone` and `icon` (see `operator-playbook.json`): it renders as dark cards.
 3. Add its entry in `lib/skills.js` with `live: true`, `added`, `tags` for the search filters, and the one-pager slug in `parts`. Put it first in the list.
 4. `node scripts/build.js && node scripts/make-covers.js && node scripts/build.js` renders its cover. Check the skill page, then add it to the table at the top of this file.
 

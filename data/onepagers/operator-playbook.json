@@ -1,0 +1,421 @@
+{
+  "slug": "operator-playbook-poster",
+  "category": "retention",
+  "look": "board",
+  "kicker": "My operator playbook",
+  "from": "the app, the blog and the newsletter",
+  "title": "How to run a <em>consumer app.</em>",
+  "one": "The operator playbook on 1 page: what to check each day, week and month in your app, blog and newsletter.",
+  "lede": "Check daily for 10 minutes, review weekly for 30 and go deep once a month. Each part feeds the next one.",
+  "stats": [
+    {
+      "big": "3",
+      "label": "Parts to run",
+      "sub": "The app, the blog and the newsletter"
+    },
+    {
+      "big": "30 min",
+      "label": "Weekly review",
+      "sub": "Same day, 3 actions at most"
+    },
+    {
+      "big": "2.6%",
+      "label": "Install to paid by day 35",
+      "sub": "North America median",
+      "who": "RevenueCat, 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    },
+    {
+      "big": "2.09%",
+      "label": "Median email click rate",
+      "sub": "Judge sends on clicks, not opens",
+      "who": "MailerLite, 2025",
+      "url": "https://www.mailerlite.com/blog/compare-your-email-performance-metrics-industry-benchmarks"
+    }
+  ],
+  "sections": [
+    {
+      "pillar": "The app",
+      "title": "Read the money",
+      "cadence": "Every day",
+      "tone": "blue",
+      "icon": "chart",
+      "items": [
+        {
+          "icon": "chart",
+          "b": "Read yesterday's money.",
+          "p": "Trials, payers, revenue, refunds."
+        },
+        {
+          "icon": "chat",
+          "b": "Answer cancel chats first.",
+          "p": "1 question, then the matched offer."
+        },
+        {
+          "icon": "star",
+          "b": "Reply to low reviews.",
+          "p": "3 stars or fewer, on their comment."
+        },
+        {
+          "icon": "split",
+          "b": "Check the live test.",
+          "p": "Even split. Read it on review day."
+        }
+      ]
+    },
+    {
+      "pillar": "The app",
+      "title": "Fix the funnel",
+      "cadence": "Every week",
+      "tone": "purple",
+      "icon": "list",
+      "items": [
+        {
+          "icon": "list",
+          "n": "1",
+          "b": "onboarding screen to fix.",
+          "p": "The one with the biggest drop."
+        },
+        {
+          "icon": "chart",
+          "b": "Read the paywall test.",
+          "p": "Revenue per install picks the winner."
+        },
+        {
+          "icon": "flag",
+          "b": "Count at-risk users.",
+          "p": "Compare with the holdout group."
+        },
+        {
+          "icon": "bell",
+          "b": "Rank pushes by action rate.",
+          "p": "Against a no-push group."
+        },
+        {
+          "icon": "list",
+          "b": "Log cancel reasons.",
+          "p": "Name the top tag."
+        }
+      ]
+    },
+    {
+      "pillar": "The app",
+      "title": "Check who stays",
+      "cadence": "Every month",
+      "tone": "teal",
+      "icon": "calendar",
+      "items": [
+        {
+          "icon": "users",
+          "b": "Read paying cohorts.",
+          "p": "Who still pays at 1, 2 and 3 months."
+        },
+        {
+          "icon": "refresh",
+          "b": "Recheck old winners.",
+          "p": "At 3 and 6 months."
+        },
+        {
+          "icon": "lock",
+          "n": "2 to 8%",
+          "b": "refund band.",
+          "p": "Middle half of apps, by region.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "icon": "refresh",
+          "n": "20%",
+          "b": "of monthly churners return.",
+          "p": "9% weekly, 5% yearly.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "icon": "chat",
+          "n": "5",
+          "b": "user calls.",
+          "p": "Raroque's 30 calls led to 933 updates.",
+          "who": "Chris Raroque",
+          "url": "https://x.com/raroque/status/2120267991514337332"
+        }
+      ]
+    },
+    {
+      "pillar": "The blog",
+      "title": "Guard the site",
+      "cadence": "Every day",
+      "tone": "green",
+      "icon": "wrench",
+      "items": [
+        {
+          "icon": "wrench",
+          "b": "Site watch.",
+          "p": "robots.txt, firewall, top 20 pages."
+        },
+        {
+          "icon": "search",
+          "n": "1",
+          "b": "robots.txt line",
+          "p": "kept a DR 60 site at 8 visits a month.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2126672198429491354"
+        },
+        {
+          "icon": "pencil",
+          "n": "1",
+          "b": "article a day.",
+          "p": "From the founder's video or post."
+        },
+        {
+          "icon": "doc",
+          "b": "A person reads it first.",
+          "p": "Google flags mass AI pages.",
+          "who": "Google",
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+        },
+        {
+          "icon": "chat",
+          "b": "Answer Reddit threads.",
+          "p": "1 to 3 a day, plus your own subreddit."
+        }
+      ]
+    },
+    {
+      "pillar": "The blog",
+      "title": "Read Search Console",
+      "cadence": "Every week",
+      "tone": "olive",
+      "icon": "search",
+      "items": [
+        {
+          "icon": "search",
+          "b": "Pull pages ranked 8 to 20.",
+          "p": "Plus titles with low click-through."
+        },
+        {
+          "icon": "flag",
+          "n": "638,000",
+          "b": "bot impressions.",
+          "p": "Check a jump before you trust it.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2124557022020714573"
+        },
+        {
+          "icon": "binoculars",
+          "b": "Rival notes.",
+          "p": "3 competitors: pages, listings, prices."
+        },
+        {
+          "icon": "chat",
+          "n": "2 weeks",
+          "b": "warm-up first.",
+          "p": "20 to 30 karma before a Reddit link.",
+          "who": "Arthur",
+          "url": "https://x.com/arthuryuzbashev/status/2122300734121062483"
+        },
+        {
+          "icon": "chart",
+          "b": "Rank articles by signups.",
+          "p": "Not by visits."
+        }
+      ]
+    },
+    {
+      "pillar": "The blog",
+      "title": "Get named by AI",
+      "cadence": "Every month",
+      "tone": "teal",
+      "icon": "question",
+      "items": [
+        {
+          "icon": "question",
+          "n": "50",
+          "b": "buyer questions.",
+          "p": "Re-run on 5 AI engines and Google."
+        },
+        {
+          "icon": "wrench",
+          "b": "Fix wrong facts.",
+          "p": "Your pages first, then the cited ones."
+        },
+        {
+          "icon": "refresh",
+          "b": "Refresh pages ranked 8 to 20.",
+          "p": "New sections, numbers and title."
+        },
+        {
+          "icon": "list",
+          "n": "5 + 5",
+          "b": "listing asks and directories."
+        },
+        {
+          "icon": "chart",
+          "n": "38.7%",
+          "b": "of traffic from AI answers.",
+          "p": "3,122 visitors for Ilias.",
+          "who": "Ilias Ism",
+          "url": "https://x.com/illyism/status/2119363700788248943"
+        }
+      ]
+    },
+    {
+      "pillar": "The newsletter",
+      "title": "Clear the inbox",
+      "cadence": "Every day",
+      "tone": "brown",
+      "icon": "mail",
+      "items": [
+        {
+          "icon": "mail",
+          "b": "Answer every reply.",
+          "p": "A reply is the first trust signal."
+        },
+        {
+          "icon": "lock",
+          "n": "2 days",
+          "b": "to remove stop requests.",
+          "p": "Google's rule for bulk senders.",
+          "who": "Google, 2024",
+          "url": "https://support.google.com/a/answer/14229414"
+        },
+        {
+          "icon": "refresh",
+          "b": "Check the flows ran.",
+          "p": "Welcome, lapsed, cooling recovery."
+        }
+      ]
+    },
+    {
+      "pillar": "The newsletter",
+      "title": "Send and test",
+      "cadence": "Every week",
+      "tone": "plum",
+      "icon": "split",
+      "items": [
+        {
+          "icon": "mail",
+          "n": "1",
+          "b": "action per issue.",
+          "p": "Asked near the top and at the end."
+        },
+        {
+          "icon": "link",
+          "n": "+75%",
+          "b": "conversions with 2 to 5 links.",
+          "p": "Above average.",
+          "who": "MailerLite, 2026",
+          "url": "https://www.mailerlite.com/blog/improve-email-open-rate"
+        },
+        {
+          "icon": "split",
+          "b": "Test 1 subject line.",
+          "p": "Pick the winner on clicks."
+        },
+        {
+          "icon": "chart",
+          "n": "75.84%",
+          "b": "of tracked opens are Apple's.",
+          "p": "Machine opens included.",
+          "who": "Litmus, 2026",
+          "url": "https://www.litmus.com/email-client-market-share"
+        },
+        {
+          "icon": "link",
+          "b": "Log every link.",
+          "p": "Position, intro type and clicks."
+        },
+        {
+          "icon": "flag",
+          "n": "0.1%",
+          "b": "complaint cap.",
+          "p": "Read the 7 days after each send.",
+          "who": "Google, 2024",
+          "url": "https://support.google.com/a/answer/14229414"
+        }
+      ]
+    },
+    {
+      "pillar": "The newsletter",
+      "title": "Sort the list",
+      "cadence": "Every month",
+      "tone": "purple",
+      "icon": "users",
+      "items": [
+        {
+          "icon": "users",
+          "b": "Re-tier the list.",
+          "p": "Hot, warm, cooling, cold by last click."
+        },
+        {
+          "icon": "split",
+          "n": "+100.95%",
+          "b": "clicks on segmented sends.",
+          "p": "Against unsegmented ones.",
+          "who": "Mailchimp, 2017",
+          "url": "https://mailchimp.com/resources/effects-of-list-segmentation-on-email-marketing-stats/"
+        },
+        {
+          "icon": "star",
+          "n": "16.6%",
+          "b": "welcome click rate.",
+          "p": "The average to beat.",
+          "who": "GetResponse, 2023",
+          "url": "https://www.getresponse.com/resources/reports/email-marketing-benchmarks"
+        },
+        {
+          "icon": "refresh",
+          "n": "10%",
+          "b": "re-engagement opens.",
+          "p": "Above this counts as a success.",
+          "who": "Klaviyo Help",
+          "url": "https://help.klaviyo.com/hc/en-us/articles/115000931551-How-to-Run-a-Re-Engagement-Campaign"
+        },
+        {
+          "icon": "pencil",
+          "b": "Rank hooks and link intros.",
+          "p": "Winners go in a swipe file."
+        }
+      ]
+    },
+    {
+      "pillar": "All three",
+      "title": "Link the 3 parts",
+      "cadence": "Every month",
+      "tone": "blue",
+      "icon": "link",
+      "items": [
+        {
+          "icon": "doc",
+          "b": "Blog to newsletter.",
+          "p": "1 signup offer per article."
+        },
+        {
+          "icon": "mail",
+          "b": "Newsletter to app.",
+          "p": "A campaign tag on every app link."
+        },
+        {
+          "icon": "chat",
+          "b": "App to blog.",
+          "p": "Top support tags become articles."
+        },
+        {
+          "icon": "users",
+          "b": "App to new users.",
+          "p": "Invites per user, referred share."
+        },
+        {
+          "icon": "question",
+          "n": "5%",
+          "b": "of Raroque's payers came from socials.",
+          "p": "Ask every user.",
+          "who": "Chris Raroque",
+          "url": "https://x.com/raroque/status/2123422730590581085"
+        }
+      ]
+    }
+  ],
+  "sign": "Same day. Same sheet. 3 actions.",
+  "x": "My operator playbook, on 1 page.\n\n1 routine for the app, the blog and the newsletter.\n\nGive it to your AI and run your weekly review in 30 minutes:"
+}
