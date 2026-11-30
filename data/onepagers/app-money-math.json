@@ -1,0 +1,88 @@
+{
+  "slug": "app-money-math-poster",
+  "category": "paywall",
+  "order": 3,
+  "kicker": "My app money playbook",
+  "from": "ltv, cac, payback, store fees and cash timing",
+  "title": "How to do your app's <em>money math.</em>",
+  "one": "The money math skill on 1 page: what an install, a payer and a month of ads are worth.",
+  "lede": "Net out fees and refunds first. Then spend only where the first payment covers the cost of the payer.",
+  "stats": [
+    {
+      "big": "15%",
+      "label": "Apple fee under $1M a year",
+      "sub": "Small Business Program. Standard is 30% in year 1",
+      "who": "Apple",
+      "url": "https://developer.apple.com/app-store/small-business-program/"
+    },
+    {
+      "big": "3.5 mo",
+      "label": "Payback on a monthly plan",
+      "sub": "$30 CAC against $8.49 net a month. Yearly pays back on day 1",
+      "who": "Benji",
+      "url": "https://www.youtube.com/watch?v=AKA2uYgwUyI"
+    },
+    {
+      "big": "€897",
+      "label": "Spent for 26 subs",
+      "sub": "$889 in revenue, before fees. Not worth it yet",
+      "who": "Marco",
+      "url": "https://x.com/maxzrco/status/2123817394950782987"
+    },
+    {
+      "big": "$23",
+      "label": "Median year-1 LTV per payer",
+      "sub": "Top quartile: $44 or more",
+      "who": "RevenueCat, 2026",
+      "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "The formulas",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        { "b": "Net revenue.", "p": "Gross x (1 - store fee) x (1 - refund rate)." },
+        { "b": "Revenue per install.", "p": "Revenue / installs, same window." },
+        { "b": "LTV.", "p": "Net revenue per payer per month x months a payer stays.", "who": "Benji", "url": "https://www.youtube.com/watch?v=wHQMCmKeUI4" },
+        { "b": "CAC per payer.", "p": "Ad spend / new payers. Never installs." },
+        { "b": "Payback.", "p": "CAC / net revenue per payer per month." }
+      ]
+    },
+    {
+      "title": "Run the cash test",
+      "kind": "steps",
+      "half": true,
+      "start": 6,
+      "items": [
+        { "b": "1 cohort per month.", "p": "Spend / CAC gives new payers." },
+        { "b": "Split by plan.", "p": "Yearly pays the full year on day 1.", "who": "Benji", "url": "https://www.youtube.com/watch?v=AKA2uYgwUyI" },
+        { "b": "Running total.", "p": "Start at minus the spend. Add net cash each month." },
+        { "b": "Find 2 numbers.", "p": "The payback month and the cash low point." },
+        { "b": "Hold the cash.", "p": "Ads stop when the money runs out.", "who": "Frederick James", "url": "https://x.com/frederickjames/status/2091503229146194334" }
+      ]
+    },
+    {
+      "title": "Retention by plan",
+      "kind": "table",
+      "cols": ["Plan", "6 months", "Year 1"],
+      "rows": [
+        { "cells": ["Weekly", "5% to 15%", "About 1%"], "url": "https://www.revenuecat.com/state-of-subscription-apps/" },
+        { "cells": ["Monthly", "14% to 26%", "8%"], "url": "https://www.revenuecat.com/state-of-subscription-apps/" },
+        { "cells": ["Yearly", "Paid up front", "28%"], "url": "https://www.revenuecat.com/state-of-subscription-apps/" }
+      ]
+    },
+    {
+      "title": "Red flags",
+      "kind": "cards",
+      "items": [
+        { "h": "CAC above the 1st payment", "p": "Snag sold yearly at $39.99 on a $20 CAC, so each sale paid back at once.", "who": "Benji", "url": "https://www.youtube.com/watch?v=AKA2uYgwUyI" },
+        { "h": "Cost per user above revenue", "p": "Door AI hit $10,000 MRR and still shut down.", "who": "Benji", "url": "https://www.youtube.com/watch?v=AKA2uYgwUyI" },
+        { "h": "Clicks with no buyers", "p": "A 19% CTR ad sold nothing. A 1.5% CTR ad hit 4x return.", "who": "Kyan Santiago-Callin", "url": "https://x.com/kyanbuilds/status/2125341490121499003", "dark": true }
+      ]
+    }
+  ],
+  "sign": "Net first. Payback on day 1.",
+  "x": "My subscription app money math, on 1 page.\n\nNet revenue, LTV by plan, CAC per payer, payback and the cash a month of ads needs.\n\nGive it to your AI and it runs your numbers this way:"
+}

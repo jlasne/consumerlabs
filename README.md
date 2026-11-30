@@ -15,6 +15,8 @@ claude mcp add --transport http consumerlabs https://www.consumerlabs.app/mcp
 
 | Skill | What it does |
 |---|---|
+| [`app-money-math`](skills/app-money-math/SKILL.md) | LTV, CAC, payback and cash timing for your app, from real builder numbers. |
+| [`newsletter-money`](skills/newsletter-money/SKILL.md) | Price sponsor slots on clicks and raise revenue per subscriber |
 | [`operator-playbook`](skills/operator-playbook/SKILL.md) | Run your app, blog and newsletter on 1 daily, weekly and monthly routine. |
 | [`advanced-aeo`](skills/advanced-aeo/SKILL.md) | Get your app named by ChatGPT, Perplexity and AI Overviews, then turn it into sales. |
 | [`premium-app-design`](skills/premium-app-design/SKILL.md) | An app that feels crafted, past what AI and default iOS give you. |
