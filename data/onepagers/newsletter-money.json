@@ -1,0 +1,145 @@
+{
+  "slug": "newsletter-money-poster",
+  "category": "email",
+  "order": 3,
+  "kicker": "My newsletter money playbook",
+  "from": "sponsors, affiliates, products and paid tiers",
+  "title": "How to make money from <em>a newsletter.</em>",
+  "one": "The newsletter money skill on 1 page: what a list is worth, sponsor pricing, labels, affiliates and your own product.",
+  "lede": "Sponsors pay for readers who click, not for headcount. Price the slot on clicks, label every paid link and sell your own product to hot readers.",
+  "stats": [
+    {
+      "big": "$1",
+      "label": "Revenue per subscriber a month",
+      "sub": "The target, with products",
+      "who": "Nathan Barry, Kit",
+      "url": "https://podcasts.happyscribe.com/the-bossbabe-podcast/founder-of-kit-reveals-how-to-make-7-figures-off-a-small-email-list"
+    },
+    {
+      "big": "$23.01",
+      "label": "Niche CPM per 1,000 subscribers",
+      "sub": "Against $6.53 for broad lists",
+      "who": "Paved, 2026",
+      "url": "https://www.paved.com/blog/the-ultimate-newsletter-sponsorship-guide/"
+    },
+    {
+      "big": "$1.30",
+      "label": "Average pay per sponsor click",
+      "sub": "Kit's network pays per click only",
+      "who": "Kit, 2026",
+      "url": "https://kit.com/features/newsletter-sponsorships"
+    },
+    {
+      "big": "3 to 5%",
+      "label": "Sponsor link clicks",
+      "sub": "With 40%+ opens, ask for more",
+      "who": "beehiiv, 2025",
+      "url": "https://www.beehiiv.com/blog/newsletter-sponsorship-cost"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Price the slot",
+      "kind": "steps",
+      "half": true,
+      "items": [
+        {
+          "b": "Per subscriber.",
+          "p": "Subscribers x CPM / 1,000."
+        },
+        {
+          "b": "Per open.",
+          "p": "$10 to $40 per 1,000 opens.",
+          "who": "Digiday, 2021",
+          "url": "https://digiday.com/media/bustle-wants-to-turn-its-newsletters-into-an-8-figure-business-in-part-with-a-rewards-program"
+        },
+        {
+          "b": "Per click.",
+          "p": "Subscribers x click rate x CPC."
+        },
+        {
+          "b": "Flat fee check.",
+          "p": "2.5% to 5% of subscriber count.",
+          "who": "Paved, 2026",
+          "url": "https://www.paved.com/blog/newsletter-sponsorship-rates/"
+        }
+      ]
+    },
+    {
+      "title": "Win the sponsor",
+      "kind": "steps",
+      "half": true,
+      "start": 5,
+      "items": [
+        {
+          "b": "Media kit.",
+          "p": "Clicks and warm rate above subscriber count."
+        },
+        {
+          "b": "20 brands.",
+          "p": "Tools your readers already use."
+        },
+        {
+          "b": "3 pitch emails.",
+          "p": "Day 0, 4 and 10. Then stop.",
+          "who": "Hunter, 2025",
+          "url": "https://hunter.io/the-state-of-cold-email"
+        },
+        {
+          "b": "Report in 7 days.",
+          "p": "Clicks, cost per click and the next open date."
+        },
+        {
+          "b": "Raise rates.",
+          "p": "10% to 20% about every 6 months.",
+          "who": "Paved, 2026",
+          "url": "https://www.paved.com/blog/newsletter-sponsorship-rates/"
+        }
+      ]
+    },
+    {
+      "title": "Label what is paid",
+      "kind": "ba",
+      "items": [
+        {
+          "before": "A brand logo above the spot",
+          "after": "\"Ad from [Brand]\" above the headline",
+          "rule": "The FTC says a logo alone is not likely adequate."
+        },
+        {
+          "before": "\"Affiliate link\" in the footer",
+          "after": "\"Paid link\" right next to the link",
+          "rule": "The FTC says the closer to the recommendation, the better."
+        }
+      ]
+    },
+    {
+      "title": "The revenue stack",
+      "kind": "list",
+      "items": [
+        {
+          "b": "Affiliates.",
+          "p": "The baseline, on tools readers already click."
+        },
+        {
+          "b": "Sponsors.",
+          "p": "1 per issue, priced on clicks and verified opens."
+        },
+        {
+          "b": "Your product or app.",
+          "p": "The spikes. Kit creators made $11.2M from digital products in 2023.",
+          "who": "Kit, 2024",
+          "url": "https://kit.com/resources/blog/email-marketing-stats"
+        },
+        {
+          "b": "Paid tier.",
+          "p": "Recurring income. $19M to beehiiv publishers in 2025, up from $8M.",
+          "who": "beehiiv, 2026",
+          "url": "https://www.beehiiv.com/blog/beehiiv-the-state-of-newsletters-2026"
+        }
+      ]
+    }
+  ],
+  "sign": "Price the click, not the crowd.",
+  "x": "My newsletter money playbook, on 1 page.\n\nSponsor pricing on clicks. FTC labels for ads and affiliate links. A revenue stack that reaches $1 per subscriber.\n\nGive it to your AI and it prices your next slot:"
+}
