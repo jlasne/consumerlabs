@@ -991,3 +991,7 @@ a.sk-slot:hover { transform:translateY(-3px); border-color:var(--ink); }
 .ob .t-plum { --obg:#faeaf0; --oac:#a83a68; }
 .ob .t-olive { --obg:#f4f4df; --oac:#6c6d12; }
 @media (max-width:700px) { .ob-health tr { border-bottom-color:var(--line); } }
+.ob-health tr.ob-sub td { font-family:var(--mono); font-size:10.5px; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); padding:12px 0 4px; border-bottom:0; font-weight:500; }
+@media (max-width:700px) { .ob-health tr.ob-sub td { display:block; } .ob-health tr.ob-sub td::before { content:none; } .ob-health tr.ob-sub { border-bottom:0; padding:0; } }
+.ob-index .ob-name { font-size:14px; line-height:1.25; }
+.ob-when { font-size:11px; }

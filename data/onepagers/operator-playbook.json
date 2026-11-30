@@ -5,8 +5,8 @@
   "kicker": "My operator playbook",
   "from": "the app, the blog and the newsletter",
   "title": "How to run a <em>consumer app.</em>",
-  "one": "The operator playbook on 1 page: what to check each day, week and month in your app, blog and newsletter.",
-  "lede": "Check daily for 10 minutes, review weekly for 30 and go deep once a month. Each part feeds the next one.",
+  "one": "The daily, weekly and monthly routine for your app, your blog and your newsletter, plus the numbers to track.",
+  "lede": "Read the money and answer people every day, test every week, ship and grow every month. The app, the blog and the newsletter all feed each other.",
   "stats": [],
   "sections": [
     {
@@ -18,603 +18,497 @@
       "items": [
         {
           "icon": "chart",
-          "b": "Read yesterday's money.",
-          "p": "Trials, payers, revenue, refunds."
+          "b": "Read revenue and refunds.",
+          "p": "Yesterday in Superwall against the same weekday."
         },
         {
           "icon": "chat",
-          "b": "Answer cancel chats first.",
-          "p": "1 question, then the matched offer."
+          "b": "Answer support chats.",
+          "p": "Cancel requests first: 1 question, then the matched offer."
         },
         {
           "icon": "star",
-          "b": "Reply to low reviews.",
-          "p": "3 stars or fewer, on their comment."
-        },
-        {
-          "icon": "split",
-          "b": "Check the live test.",
-          "p": "Even split. Read it on review day."
+          "b": "Reply to reviews.",
+          "p": "3 stars or fewer first, on their own words."
         }
       ]
     },
     {
       "pillar": "The app",
-      "title": "Fix the funnel",
+      "title": "Run the tests",
       "cadence": "Every week",
       "tone": "purple",
-      "icon": "list",
+      "icon": "split",
       "items": [
         {
-          "icon": "list",
-          "n": "1",
-          "b": "onboarding screen to fix.",
-          "p": "The one with the biggest drop."
-        },
-        {
-          "icon": "chart",
+          "icon": "split",
           "b": "Read the paywall test.",
           "p": "Revenue per install picks the winner."
         },
         {
-          "icon": "flag",
-          "b": "Count at-risk users.",
-          "p": "Compare with the holdout group."
+          "icon": "list",
+          "b": "Fix 1 onboarding screen.",
+          "p": "The one with the biggest drop."
         },
         {
           "icon": "bell",
-          "b": "Rank pushes by action rate.",
-          "p": "Against a no-push group."
+          "b": "Reactivate quiet users.",
+          "p": "Push, email or in-app: every channel you have."
         },
         {
-          "icon": "list",
+          "icon": "flag",
           "b": "Log cancel reasons.",
-          "p": "Name the top tag."
+          "p": "Name the top tag of the week."
         }
       ]
     },
     {
       "pillar": "The app",
-      "title": "Check who stays",
+      "title": "Ship and win back",
       "cadence": "Every month",
       "tone": "teal",
-      "icon": "calendar",
+      "icon": "refresh",
       "items": [
+        {
+          "icon": "refresh",
+          "b": "Ship 1 update from feedback.",
+          "p": "Top support tags and reviews pick it."
+        },
+        {
+          "icon": "doc",
+          "b": "Tell the stores.",
+          "p": "Release notes plus promotional text, no new build needed.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/help/app-store-connect/reference/platform-version-information"
+        },
+        {
+          "icon": "calendar",
+          "b": "Run 1 in-app event or store test.",
+          "p": "Events and page tests on iOS, listing tests on Play.",
+          "who": "Apple",
+          "url": "https://developer.apple.com/app-store/in-app-events/"
+        },
+        {
+          "icon": "mail",
+          "n": "20%",
+          "b": "of monthly churners come back.",
+          "p": "Win leavers back by email and push.",
+          "who": "RevenueCat, 2026",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+        },
+        {
+          "icon": "lock",
+          "b": "Upsell free users.",
+          "p": "Show the offer right after a win moment."
+        },
         {
           "icon": "users",
           "b": "Read paying cohorts.",
           "p": "Who still pays at 1, 2 and 3 months."
-        },
-        {
-          "icon": "refresh",
-          "b": "Recheck old winners.",
-          "p": "At 3 and 6 months."
-        },
-        {
-          "icon": "lock",
-          "n": "2 to 8%",
-          "b": "refund band.",
-          "p": "Middle half of apps, by region.",
-          "who": "RevenueCat, 2026",
-          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
-        },
-        {
-          "icon": "refresh",
-          "n": "20%",
-          "b": "of monthly churners return.",
-          "p": "9% weekly, 5% yearly.",
-          "who": "RevenueCat, 2026",
-          "url": "https://www.revenuecat.com/state-of-subscription-apps/"
-        },
-        {
-          "icon": "chat",
-          "n": "5",
-          "b": "user calls.",
-          "p": "Raroque's 30 calls led to 933 updates.",
-          "who": "Chris Raroque",
-          "url": "https://x.com/raroque/status/2120267991514337332"
         }
       ]
     },
     {
       "pillar": "The blog",
-      "title": "Guard the site",
+      "title": "Ship and post",
       "cadence": "Every day",
       "tone": "green",
-      "icon": "wrench",
+      "icon": "doc",
       "items": [
         {
-          "icon": "wrench",
-          "b": "Site watch.",
-          "p": "robots.txt, firewall, top 20 pages."
-        },
-        {
-          "icon": "search",
-          "n": "1",
-          "b": "robots.txt line",
-          "p": "kept a DR 60 site at 8 visits a month.",
-          "who": "Ilias Ism",
-          "url": "https://x.com/illyism/status/2126672198429491354"
-        },
-        {
-          "icon": "pencil",
+          "icon": "doc",
           "n": "1",
           "b": "article a day.",
-          "p": "From the founder's video or post."
-        },
-        {
-          "icon": "doc",
-          "b": "A person reads it first.",
-          "p": "Google flags mass AI pages.",
+          "p": "Comparisons, alternatives, how-tos. A person reads it first.",
           "who": "Google",
           "url": "https://developers.google.com/search/docs/essentials/spam-policies"
         },
         {
-          "icon": "chat",
-          "b": "Answer Reddit threads.",
-          "p": "1 to 3 a day, plus your own subreddit."
-        }
-      ]
-    },
-    {
-      "pillar": "The blog",
-      "title": "Read Search Console",
-      "cadence": "Every week",
-      "tone": "olive",
-      "icon": "search",
-      "items": [
-        {
           "icon": "search",
-          "b": "Pull pages ranked 8 to 20.",
-          "p": "Plus titles with low click-through."
-        },
-        {
-          "icon": "flag",
-          "n": "638,000",
-          "b": "bot impressions.",
-          "p": "Check a jump before you trust it.",
-          "who": "Ilias Ism",
-          "url": "https://x.com/illyism/status/2124557022020714573"
-        },
-        {
-          "icon": "binoculars",
-          "b": "Rival notes.",
-          "p": "3 competitors: pages, listings, prices."
+          "b": "Index new pages fast.",
+          "p": "Request indexing in Search Console, IndexNow for Bing."
         },
         {
           "icon": "chat",
-          "n": "2 weeks",
-          "b": "warm-up first.",
-          "p": "20 to 30 karma before a Reddit link.",
+          "b": "Run your subreddit.",
+          "p": "Post, answer every thread, pin the best."
+        },
+        {
+          "icon": "users",
+          "b": "Help in niche threads.",
+          "p": "1 to 3 answers a day. 20 to 30 karma before a link.",
           "who": "Arthur",
           "url": "https://x.com/arthuryuzbashev/status/2122300734121062483"
-        },
-        {
-          "icon": "chart",
-          "b": "Rank articles by signups.",
-          "p": "Not by visits."
         }
       ]
     },
     {
       "pillar": "The blog",
-      "title": "Get named by AI",
+      "title": "Grow authority",
       "cadence": "Every month",
-      "tone": "teal",
-      "icon": "question",
+      "tone": "olive",
+      "icon": "star",
       "items": [
         {
           "icon": "question",
           "n": "50",
           "b": "buyer questions.",
-          "p": "Re-run on 5 AI engines and Google."
+          "p": "Re-run on 5 AI engines and Google. Log who gets named."
         },
         {
-          "icon": "wrench",
-          "b": "Fix wrong facts.",
-          "p": "Your pages first, then the cited ones."
-        },
-        {
-          "icon": "refresh",
-          "b": "Refresh pages ranked 8 to 20.",
-          "p": "New sections, numbers and title."
+          "icon": "star",
+          "b": "Get on the pages AI cites.",
+          "p": "From the 50 answers: 5 listing asks, 5 directories."
         },
         {
           "icon": "list",
-          "n": "5 + 5",
-          "b": "listing asks and directories."
+          "b": "Beyond Reddit.",
+          "p": "Niche forums, directories and \"best X\" blog lists."
         },
         {
-          "icon": "chart",
-          "n": "38.7%",
-          "b": "of traffic from AI answers.",
-          "p": "3,122 visitors for Ilias.",
+          "icon": "refresh",
+          "b": "Push page 2 to page 1.",
+          "p": "Pages ranked 8 to 20 get a new section, fresh numbers, a sharper title."
+        },
+        {
+          "icon": "wrench",
+          "b": "Technical check.",
+          "p": "robots.txt, firewall, AI crawlers. 1 line cut a DR 60 site to 8 visits.",
           "who": "Ilias Ism",
-          "url": "https://x.com/illyism/status/2119363700788248943"
+          "url": "https://x.com/illyism/status/2126672198429491354"
+        },
+        {
+          "icon": "flag",
+          "b": "Fix wrong facts.",
+          "p": "Correct the page AI cites, then re-ask."
         }
       ]
     },
     {
       "pillar": "The newsletter",
-      "title": "Clear the inbox",
+      "title": "Check the list",
       "cadence": "Every day",
       "tone": "brown",
       "icon": "mail",
       "items": [
+        {
+          "icon": "chart",
+          "b": "Check growth.",
+          "p": "New subscribers minus unsubscribes."
+        },
         {
           "icon": "mail",
           "b": "Answer every reply.",
           "p": "A reply is the first trust signal."
         },
         {
-          "icon": "lock",
-          "n": "2 days",
-          "b": "to remove stop requests.",
-          "p": "Google's rule for bulk senders.",
-          "who": "Google, 2024",
-          "url": "https://support.google.com/a/answer/14229414"
-        },
-        {
           "icon": "refresh",
-          "b": "Check the flows ran.",
-          "p": "Welcome, lapsed, cooling recovery."
-        }
-      ]
-    },
-    {
-      "pillar": "The newsletter",
-      "title": "Send and test",
-      "cadence": "Every week",
-      "tone": "plum",
-      "icon": "split",
-      "items": [
-        {
-          "icon": "mail",
-          "n": "1",
-          "b": "action per issue.",
-          "p": "Asked near the top and at the end."
-        },
-        {
-          "icon": "link",
-          "n": "+75%",
-          "b": "conversions with 2 to 5 links.",
-          "p": "Above average.",
-          "who": "MailerLite, 2026",
-          "url": "https://www.mailerlite.com/blog/improve-email-open-rate"
-        },
-        {
-          "icon": "split",
-          "b": "Test 1 subject line.",
-          "p": "Pick the winner on clicks."
-        },
-        {
-          "icon": "chart",
-          "n": "75.84%",
-          "b": "of tracked opens are Apple's.",
-          "p": "Machine opens included.",
-          "who": "Litmus, 2026",
-          "url": "https://www.litmus.com/email-client-market-share"
-        },
-        {
-          "icon": "link",
-          "b": "Log every link.",
-          "p": "Position, intro type and clicks."
-        },
-        {
-          "icon": "flag",
-          "n": "0.1%",
-          "b": "complaint cap.",
-          "p": "Read the 7 days after each send.",
-          "who": "Google, 2024",
-          "url": "https://support.google.com/a/answer/14229414"
-        }
-      ]
-    },
-    {
-      "pillar": "The newsletter",
-      "title": "Sort the list",
-      "cadence": "Every month",
-      "tone": "purple",
-      "icon": "users",
-      "items": [
-        {
-          "icon": "users",
-          "b": "Re-tier the list.",
-          "p": "Hot, warm, cooling, cold by last click."
-        },
-        {
-          "icon": "split",
-          "n": "+100.95%",
-          "b": "clicks on segmented sends.",
-          "p": "Against unsegmented ones.",
-          "who": "Mailchimp, 2017",
-          "url": "https://mailchimp.com/resources/effects-of-list-segmentation-on-email-marketing-stats/"
-        },
-        {
-          "icon": "star",
-          "n": "16.6%",
-          "b": "welcome click rate.",
-          "p": "The average to beat.",
-          "who": "GetResponse, 2023",
-          "url": "https://www.getresponse.com/resources/reports/email-marketing-benchmarks"
-        },
-        {
-          "icon": "refresh",
-          "n": "10%",
-          "b": "re-engagement opens.",
-          "p": "Above this counts as a success.",
-          "who": "Klaviyo Help",
-          "url": "https://help.klaviyo.com/hc/en-us/articles/115000931551-How-to-Run-a-Re-Engagement-Campaign"
+          "b": "Check the automatic emails sent.",
+          "p": "Welcome and win-back went out with no errors."
         },
         {
           "icon": "pencil",
-          "b": "Rank hooks and link intros.",
-          "p": "Winners go in a swipe file."
+          "b": "Promote the app when it counts.",
+          "p": "A launch or a big update: tweak the automatic newsletter."
         }
       ]
     },
     {
-      "pillar": "All three",
-      "title": "Link the 3 parts",
-      "cadence": "Every month",
-      "tone": "blue",
-      "icon": "link",
+      "pillar": "The newsletter",
+      "title": "Guard delivery",
+      "cadence": "Every week",
+      "tone": "plum",
+      "icon": "inbox",
       "items": [
         {
-          "icon": "doc",
-          "b": "Blog to newsletter.",
-          "p": "1 signup offer per article."
+          "icon": "inbox",
+          "b": "Check deliverability.",
+          "p": "Spam complaints under 0.1%.",
+          "who": "Google, 2024",
+          "url": "https://support.google.com/a/answer/14229414"
         },
         {
-          "icon": "mail",
-          "b": "Newsletter to app.",
-          "p": "A campaign tag on every app link."
-        },
-        {
-          "icon": "chat",
-          "b": "App to blog.",
-          "p": "Top support tags become articles."
+          "icon": "refresh",
+          "b": "Check the automations work.",
+          "p": "Every trigger fired, every link opens."
         },
         {
           "icon": "users",
-          "b": "App to new users.",
-          "p": "Invites per user, referred share."
+          "b": "Check the segments.",
+          "p": "By activity, and by how hot each buyer is."
+        }
+      ]
+    },
+    {
+      "pillar": "The newsletter",
+      "title": "Learn from sends",
+      "cadence": "Every month",
+      "tone": "purple",
+      "icon": "chart",
+      "items": [
+        {
+          "icon": "chart",
+          "b": "Compare the best and worst sends.",
+          "p": "Open rate and click rate: copy what the best did."
         },
         {
-          "icon": "question",
-          "n": "5%",
-          "b": "of Raroque's payers came from socials.",
-          "p": "Ask every user.",
-          "who": "Chris Raroque",
-          "url": "https://x.com/raroque/status/2123422730590581085"
+          "icon": "link",
+          "b": "Log the links that got clicked.",
+          "p": "Where they sat and how the copy introduced them."
+        },
+        {
+          "icon": "pencil",
+          "b": "Keep the winning hooks.",
+          "p": "Into a swipe file for next month."
         }
       ]
     }
   ],
-  "sign": "Same day. Same sheet. 3 actions.",
+  "sign": "Read daily. Test weekly. Ship monthly.",
   "x": "My operator playbook, on 1 page.\n\n1 routine for the app, the blog and the newsletter.\n\nGive it to your AI and run your weekly review in 30 minutes:",
   "health": {
     "title": "The numbers to track",
     "intro": "Read the trend, not one day. Own baseline means beat your last month.",
     "cols": [
       "Number",
-      "What it tells you",
       "Where",
       "When",
       "Aim for"
     ],
     "groups": [
       {
-        "name": "The app and the money",
-        "rows": [
+        "name": "The app",
+        "subs": [
           {
-            "cells": [
-              "Store impressions",
-              "How many people see your page",
-              "App Store Connect, Play Console",
-              "Weekly",
-              "Own baseline"
+            "name": "Store",
+            "rows": [
+              {
+                "cells": [
+                  "Impressions and store conversion",
+                  "App Store Connect, Play Console",
+                  "Weekly",
+                  "Own baseline"
+                ]
+              },
+              {
+                "cells": [
+                  "Rating and new reviews",
+                  "App Store Connect, Play Console",
+                  "Weekly",
+                  "Own baseline"
+                ]
+              }
             ]
           },
           {
-            "cells": [
-              "Store conversion",
-              "How well the page sells: installs from impressions",
-              "App Store Connect, Play Console",
-              "Weekly",
-              "Own baseline"
+            "name": "Funnel",
+            "rows": [
+              {
+                "cells": [
+                  "Installs",
+                  "App Store Connect, Play Console",
+                  "Daily",
+                  "Own baseline"
+                ]
+              },
+              {
+                "cells": [
+                  "Onboarding completion",
+                  "PostHog",
+                  "Weekly",
+                  "75%+"
+                ],
+                "who": "Frederick James",
+                "url": "https://x.com/frederickjames/status/2091503229146194334"
+              },
+              {
+                "cells": [
+                  "Trial starts",
+                  "Superwall",
+                  "Daily",
+                  "Own baseline"
+                ]
+              },
+              {
+                "cells": [
+                  "Install to paid, day 35",
+                  "Superwall",
+                  "Weekly",
+                  "2.6% median, 5.6%+ top quarter"
+                ],
+                "who": "RevenueCat, 2026",
+                "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+              }
             ]
           },
           {
-            "cells": [
-              "Installs",
-              "The top of the funnel",
-              "App Store Connect, Play Console",
-              "Daily",
-              "Own baseline"
+            "name": "Money",
+            "rows": [
+              {
+                "cells": [
+                  "Revenue and refunds",
+                  "Superwall",
+                  "Daily",
+                  "Refunds 2 to 8%"
+                ],
+                "who": "RevenueCat, 2026",
+                "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+              },
+              {
+                "cells": [
+                  "Revenue per install",
+                  "Superwall",
+                  "Weekly",
+                  "Own baseline"
+                ]
+              },
+              {
+                "cells": [
+                  "LTV and CAC per payer",
+                  "Superwall plus ads managers",
+                  "Monthly",
+                  "LTV above CAC"
+                ]
+              }
             ]
           },
           {
-            "cells": [
-              "Onboarding completion",
-              "Friction before the paywall",
-              "PostHog",
-              "Weekly",
-              "75%+"
-            ],
-            "who": "Frederick James",
-            "url": "https://x.com/frederickjames/status/2091503229146194334"
-          },
-          {
-            "cells": [
-              "Trial starts",
-              "How hard the paywall pulls",
-              "RevenueCat or Superwall",
-              "Daily",
-              "Own baseline"
-            ]
-          },
-          {
-            "cells": [
-              "Install to paid, day 35",
-              "Conversion health",
-              "RevenueCat",
-              "Weekly",
-              "2.6% median, 5.6%+ top quarter"
-            ],
-            "who": "RevenueCat, 2026",
-            "url": "https://www.revenuecat.com/state-of-subscription-apps/"
-          },
-          {
-            "cells": [
-              "Revenue per install",
-              "The number that picks every test winner",
-              "RevenueCat",
-              "Weekly",
-              "Own baseline"
-            ]
-          },
-          {
-            "cells": [
-              "Subscribers and MRR",
-              "How big the business is",
-              "RevenueCat",
-              "Daily",
-              "Up every month"
-            ]
-          },
-          {
-            "cells": [
-              "Churn and refunds",
-              "Where money leaks",
-              "RevenueCat",
-              "Monthly",
-              "Refunds 2 to 8%"
-            ],
-            "who": "RevenueCat, 2026",
-            "url": "https://www.revenuecat.com/state-of-subscription-apps/"
-          },
-          {
-            "cells": [
-              "Day 1, 7 and 30 retention",
-              "Whether the habit holds",
-              "PostHog",
-              "Weekly",
-              "Own baseline"
-            ]
-          },
-          {
-            "cells": [
-              "LTV",
-              "What 1 payer brings over their life",
-              "RevenueCat",
-              "Monthly",
-              "Above CAC"
-            ]
-          },
-          {
-            "cells": [
-              "CAC per payer",
-              "What 1 payer costs you",
-              "Ads managers plus RevenueCat",
-              "Weekly",
-              "Below LTV"
-            ]
-          },
-          {
-            "cells": [
-              "Ad CTR and cost per install",
-              "Which creative works",
-              "Meta Ads, Apple Ads, TikTok Ads",
-              "Daily",
-              "Apple Ads: 22 to 32 installs per 1,000 impressions"
-            ],
-            "who": "Adrià Martinez"
-          },
-          {
-            "cells": [
-              "Rating and new reviews",
-              "Trust on the store",
-              "App Store Connect, Play Console",
-              "Weekly",
-              "Own baseline"
+            "name": "Retention",
+            "rows": [
+              {
+                "cells": [
+                  "Day 7 and day 30 retention",
+                  "PostHog",
+                  "Weekly",
+                  "Own baseline"
+                ]
+              },
+              {
+                "cells": [
+                  "Churn and win-backs",
+                  "Superwall",
+                  "Monthly",
+                  "20% of monthly churners come back"
+                ],
+                "who": "RevenueCat, 2026",
+                "url": "https://www.revenuecat.com/state-of-subscription-apps/"
+              }
             ]
           }
         ]
       },
       {
         "name": "The blog",
-        "rows": [
+        "subs": [
           {
-            "cells": [
-              "Search impressions, clicks, CTR, position",
-              "Reach on Google and Bing",
-              "Google Search Console, Bing Webmaster Tools",
-              "Weekly",
-              "Fewer pages stuck at 8 to 20"
+            "name": "Search",
+            "rows": [
+              {
+                "cells": [
+                  "Impressions, clicks, CTR, position",
+                  "Search Console, Bing Webmaster Tools",
+                  "Weekly",
+                  "Fewer pages stuck at 8 to 20"
+                ]
+              },
+              {
+                "cells": [
+                  "Indexed pages",
+                  "Search Console",
+                  "Weekly",
+                  "Every new page indexed"
+                ]
+              }
             ]
           },
           {
-            "cells": [
-              "AI visitors and citations",
-              "Reach in ChatGPT, Perplexity and AI Overviews",
-              "Analytics referrers plus the 50-question log",
-              "Monthly",
-              "Own baseline"
+            "name": "AI search",
+            "rows": [
+              {
+                "cells": [
+                  "Share of the 50 answers naming you",
+                  "Your question log",
+                  "Monthly",
+                  "Up every month"
+                ]
+              },
+              {
+                "cells": [
+                  "AI visitors",
+                  "Analytics referrers",
+                  "Monthly",
+                  "Own baseline"
+                ]
+              }
             ]
           },
           {
-            "cells": [
-              "Signups per 100 article visitors",
-              "How well the blog feeds the list",
-              "Analytics plus the newsletter tool",
-              "Monthly",
-              "Own baseline"
+            "name": "Growth",
+            "rows": [
+              {
+                "cells": [
+                  "Signups per 100 article visitors",
+                  "Analytics plus newsletter tool",
+                  "Monthly",
+                  "Own baseline"
+                ]
+              }
             ]
           }
         ]
       },
       {
         "name": "The newsletter",
-        "rows": [
+        "subs": [
           {
-            "cells": [
-              "Subscribers, net growth",
-              "List size after unsubscribes",
-              "Newsletter tool",
-              "Weekly",
-              "Up every week"
+            "name": "Growth",
+            "rows": [
+              {
+                "cells": [
+                  "Net new subscribers",
+                  "Newsletter tool",
+                  "Daily",
+                  "Up every week"
+                ]
+              }
             ]
           },
           {
-            "cells": [
-              "Click rate per send",
-              "Whether links pull",
-              "Newsletter tool",
-              "Each send",
-              "2.09% median"
-            ],
-            "who": "MailerLite, 2025",
-            "url": "https://www.mailerlite.com/blog/compare-your-email-performance-metrics-industry-benchmarks"
+            "name": "Engagement",
+            "rows": [
+              {
+                "cells": [
+                  "Open rate and click rate per send",
+                  "Newsletter tool",
+                  "Each send",
+                  "Click rate: 2.09% median"
+                ],
+                "who": "MailerLite, 2025",
+                "url": "https://www.mailerlite.com/blog/compare-your-email-performance-metrics-industry-benchmarks"
+              }
+            ]
           },
           {
-            "cells": [
-              "Unsubscribes and complaints",
-              "List health",
-              "Newsletter tool, Google Postmaster Tools",
-              "Each send",
-              "Complaints under 0.1%"
-            ],
-            "who": "Google, 2024",
-            "url": "https://support.google.com/a/answer/14229414"
-          },
-          {
-            "cells": [
-              "Clicks to the app",
-              "How well the newsletter feeds the app",
-              "Newsletter tool plus store campaign links",
-              "Monthly",
-              "Own baseline"
+            "name": "Health",
+            "rows": [
+              {
+                "cells": [
+                  "Spam complaints and bounces",
+                  "Newsletter tool, Google Postmaster Tools",
+                  "Weekly",
+                  "Complaints under 0.1%"
+                ],
+                "who": "Google, 2024",
+                "url": "https://support.google.com/a/answer/14229414"
+              },
+              {
+                "cells": [
+                  "Hot and warm share, buyers",
+                  "Newsletter tool",
+                  "Weekly",
+                  "Steady or up"
+                ]
+              }
             ]
           }
         ]
