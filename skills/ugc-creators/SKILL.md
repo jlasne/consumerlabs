@@ -67,7 +67,7 @@ Marco (@maxzrco) ignores a creator's best video. He checks 2 things: median view
 
 ### Small creators, real fit
 
-**Canvas UGC: new accounts, not influencers.** Carl (@carlmonkft) hires creators who post from brand-new accounts, 1 to 3 times a day, the same format each time. Low follower counts read as a random person, not an ad. Each niche gets its own accounts. The For You feed barely weighs followers, and $100 buys about 50 videos instead of 1. His beauty app reached 30 million TikTok views in 1 month, about 1,000 downloads a day and $10K MRR (Carl, TikTok Marketing Masterclass).
+**Canvas UGC: new accounts, not influencers.** Carl (@carlmonkft) hires creators who post from brand-new accounts, 1 to 3 times a day, the same format each time. Low follower counts read as a random person, not an ad. Each niche gets its own accounts. The For You feed barely weighs followers, and $100 buys about 50 videos instead of 1. His beauty app reached 30 million TikTok views in 1 month, about 1,000 downloads a day and $10K MRR ([Carl, TikTok Marketing Masterclass](https://x.com/carlmonkft/status/2108497092989661237)).
 
 - Adrian Partain took Pep AI to 200K downloads. He used 100 small creators at 1 to 2K views each instead of 1 big influencer (Adrian Partain, Nov 2026 post).
 - Superwall's guest targets creators with 50K to 250K followers at about $1 per 1,000 views ([source](https://youtu.be/D7eaHcznLZU?is=OMjel-jyCDsn4V4p)).
@@ -98,7 +98,7 @@ Nadia (@nestymee) got a 30% reply rate in 48 hours for about $30 in total ([sour
 
 ### The first message
 
-Carl's outreach rules (Carl, TikTok Marketing Masterclass):
+Carl's outreach rules ([Carl, TikTok Marketing Masterclass](https://x.com/carlmonkft/status/2108497092989661237)):
 - DM creators who already do canvas UGC for other apps: they know performance pay and viral formats.
 - TikTok allows about 30 DMs a day per account. Expect 1 reply per 100 DMs.
 - Send from an account with a few thousand followers. Nobody answers a 3-follower account.
@@ -122,12 +122,12 @@ Pick 1 structure. Every structure pays a base for steady posting and extra for r
 | Per video plus milestones | Starter Story guest | $10 to $25 per video, a 500 to 1,000 view floor for the base, $2 to $8 per 1,000 views on milestones. Pay out after 10 videos ([source](https://www.youtube.com/watch?v=N2oWiwbBnmQ)) |
 | Fee plus commission | Adrian Partain | A fee plus 15% commission, tracked with a creator code in onboarding (Adrian Partain, Nov 2026 post) |
 | Equity | Benji | 1% to 10% with a 4-year vest and a 1-year cliff. Creators at 10K to 20K followers accept it more readily ([source](https://www.youtube.com/watch?v=AKA2uYgwUyI)) |
-| Per video plus a CPM ladder, canvas accounts | Carl (@carlmonkft) | $10 per video, paid only past 1,000 views, plus a laddering CPM bonus, capped at $3,000 per creator. 2 posts a day, cross-posted to TikTok, Instagram and Facebook. At-will contract, paid monthly, never up front. He started a proven app with 3 creators and $1,000 (Carl, TikTok Marketing Masterclass) |
+| Per video plus a CPM ladder, canvas accounts | Carl (@carlmonkft) | $10 per video, paid only past 1,000 views, plus a laddering CPM bonus, capped at $3,000 per creator. 2 posts a day, cross-posted to TikTok, Instagram and Facebook. At-will contract, paid monthly, never up front. He started a proven app with 3 creators and $1,000 ([Carl, TikTok Marketing Masterclass](https://x.com/carlmonkft/status/2108497092989661237)) |
 
 ### Rules for any deal
 
 - Cap the pay per video so 1 viral hit stays inside the budget.
-- Set a view floor for the base. A normal TikTok video gets about 300 views, so a 1,000-view floor pays the base only for good videos (Carl, TikTok Marketing Masterclass). Carl had no cap at a $0.30 CPM, went mega-viral and lost margin: he now caps at $3,000.
+- Set a view floor for the base. A normal TikTok video gets about 300 views, so a 1,000-view floor pays the base only for good videos ([Carl, TikTok Marketing Masterclass](https://x.com/carlmonkft/status/2108497092989661237)). Carl had no cap at a $0.30 CPM, went mega-viral and lost margin: he now caps at $3,000.
 - Check what 1 view or 1 install is worth to your app before you copy any bonus amounts.
 - Put a creator code in onboarding so every install maps to a creator.
 
@@ -151,7 +151,7 @@ A brief holds, for each format:
 
 ### Formats that held up
 
-**Build a viral feature first.** A 15-second video leaves about 5 seconds to sell the app, too short to explain it. Carl built 1 feature made to be filmed: share a TikTok video to the app and it "steals" the makeup look and lists the products. Every video shows it. His first videos had no such feature and got millions of views with few downloads (Carl, TikTok Marketing Masterclass).
+**Build a viral feature first.** A 15-second video leaves about 5 seconds to sell the app, too short to explain it. Carl built 1 feature made to be filmed: share a TikTok video to the app and it "steals" the makeup look and lists the products. Every video shows it. His first videos had no such feature and got millions of views with few downloads ([Carl, TikTok Marketing Masterclass](https://x.com/carlmonkft/status/2108497092989661237)).
 
 **Make it look unscripted.** Carl's checklist for a natural video: a Snapchat-style caption bar, slang in the caption, the creator looks away from the camera, a partial face angle, a second phone filmed instead of a screen recording, a mild expression (irritation, slight surprise, never a hand-over-mouth shock), a moving hook like an eye roll, and a low-follower account. Judge each video as your target user seeing it for the first time.
 
@@ -190,9 +190,9 @@ How to track it:
 3. Installs and revenue per creator per week.
 4. Revenue per 1,000 views per creator.
 
-**Breakout videos as the target.** Carl counts every video past 10,000 views as a breakout and has the creator repeat what worked. A good creator hits 1,000 views in week 1, a 10,000-view breakout in week 2 and a 100,000+ video in week 3. Review each video before it posts until the creator nails the format (Carl, TikTok Marketing Masterclass).
+**Breakout videos as the target.** Carl counts every video past 10,000 views as a breakout and has the creator repeat what worked. A good creator hits 1,000 views in week 1, a 10,000-view breakout in week 2 and a 100,000+ video in week 3. Review each video before it posts until the creator nails the format ([Carl, TikTok Marketing Masterclass](https://x.com/carlmonkft/status/2108497092989661237)).
 
-**UGC traffic buys less.** Carl's download-to-paid rate was 0.5% from UGC against 7% from ads. With UGC traffic, test a free trial or freemium against a hard paywall (pricing-and-trials). Formats also fatigue: once millions have seen the app, intent drops, so keep new formats coming (Carl, TikTok Marketing Masterclass).
+**UGC traffic buys less.** Carl's download-to-paid rate was 0.5% from UGC against 7% from ads. With UGC traffic, test a free trial or freemium against a hard paywall (pricing-and-trials). Formats also fatigue: once millions have seen the app, intent drops, so keep new formats coming ([Carl, TikTok Marketing Masterclass](https://x.com/carlmonkft/status/2108497092989661237)).
 
 Viewers can see a video several times, then search the app by name later ([source](https://www.youtube.com/watch?v=Qh314MypshM)). App Store search installs can come from creator videos, so the onboarding question catches what links miss.
 
