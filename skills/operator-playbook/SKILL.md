@@ -97,6 +97,7 @@ The store tools, verified on Apple's and Google's pages:
 - **Get on the pages AI cites.** From the 50 answers: 5 listing asks, 5 directories.
 - **Beyond Reddit.** Niche forums, directories and "best X" blog lists.
 - **Push page 2 to page 1.** Pages ranked 8 to 20 get a new section, fresh numbers, a sharper title.
+- **Refocus or delete dead pages.** No traffic: aim at a better keyword, merge, or remove it (seo).
 - **Technical check.** robots.txt, firewall, AI crawlers. 1 line cut a DR 60 site to 8 visits. ([Ilias Ism](https://x.com/illyism/status/2126672198429491354))
 - **Fix wrong facts.** Correct the page AI cites, then re-ask.
 "Push page 2 to page 1" means: a page ranked 8 to 20 already earns impressions. A new section that answers the missing queries, fresh numbers and a sharper title move it into the top results (seo). The blog runs daily and monthly only: Search Console trends show in the numbers table every week.

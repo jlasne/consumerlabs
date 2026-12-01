@@ -25,7 +25,7 @@ This skill works on its own. Every number in it comes from a builder who shared 
 4. Write the commercial pages and "best X" lists (part 4).
 5. Plan backlinks and directory listings (part 5).
 6. Get cited in AI search (part 6).
-7. Read Search Console, then rewrite titles and refresh pages ranked 8 to 20 (parts 7 and 8).
+7. Read Search Console, then rewrite titles, refresh pages ranked 8 to 20 and refocus or delete pages with no traffic (parts 7 and 8).
 8. Run the check (part 10) and return the output format (part 11).
 
 Never invent a number, a ranking or a result. Use the user's numbers, or a number from this file with its source. Label any made-up number as an example.
@@ -209,6 +209,17 @@ After: 7 best habit tracker apps in 2026, tested
 5. Rewrite the title with the rules above.
 6. Compare position and clicks 4 weeks later.
 
+### Pages with no traffic: refocus or delete
+
+A page with 0 to few clicks after 3 months either targets the wrong keyword or nobody needs it. Google says sites with a lot of unhelpful content are less likely to perform well, and that "removing unhelpful content could help the rankings of your other content" ([Google](https://developers.google.com/search/blog/2022/08/helpful-content-update)).
+
+Every quarter, list pages with almost no clicks in Search Console, then pick 1 of 3:
+1. **Refocus.** The page gets impressions on queries it does not answer, or a better keyword exists with buyer intent. Rewrite it around that keyword: title, first lines, sections.
+2. **Merge.** Another page covers the same topic better. Move the useful parts there and redirect the old URL to it with a 301.
+3. **Delete.** No impressions, no backlinks, no buyer intent. Remove it and return a 404 or 410: Google drops URLs that return a 4xx from its index ([Google](https://developers.google.com/search/docs/crawling-indexing/http-network-errors)). Remove it from the sitemap and from internal links.
+
+Keep a page that has backlinks or brings signups or installs, even with few visits: refocus it instead.
+
 ## Part 9. SEO for an app
 
 - Adam Lyttle says steady outside traffic from SEO and referrals lifts his App Store rankings. It needs to be "long ongoing sustained and consistent traffic," not short bursts ([source](https://x.com/adamlyttleapps/status/2122904507067851114)). This is his observation, not a confirmed Apple rule.
@@ -229,7 +240,7 @@ Mark each line pass or fail. Fix every fail and run the list again.
 8. The link plan lists "best X" pages that name competitors and leave you out.
 9. Buyer prompts were run in ChatGPT, Perplexity and Google, with cited pages saved.
 10. Impression jumps were checked against the query list for bots.
-11. Pages ranked 8 to 20 have a refresh plan.
+11. Pages ranked 8 to 20 have a refresh plan. Pages with no traffic are refocused, merged or deleted each quarter.
 12. Titles with low click-through rate have a rewrite.
 13. Every number in the plan came from the user or carries a source.
 

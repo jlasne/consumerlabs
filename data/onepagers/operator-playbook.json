@@ -172,6 +172,11 @@
         },
         {
           "icon": "wrench",
+          "b": "Refocus or delete dead pages.",
+          "p": "No traffic: aim at a better keyword, merge, or remove it."
+        },
+        {
+          "icon": "wrench",
           "b": "Technical check.",
           "p": "robots.txt, firewall, AI crawlers. 1 line cut a DR 60 site to 8 visits.",
           "who": "Ilias Ism",
