@@ -127,6 +127,13 @@
    "title": "App Store search",
    "url": "https://developer.apple.com/app-store/search/",
    "kind": "report"
+  },
+  {
+   "date": "2026-12-01",
+   "author": "Carl (@carlmonkft)",
+   "title": "TikTok Marketing Masterclass",
+   "url": "",
+   "kind": "post"
   }
  ],
  "concepts": [
@@ -947,6 +954,147 @@
     }
    ],
    "data": [],
+   "conflicts": []
+  },
+  {
+   "slug": "canvas-ugc-new-accounts",
+   "title": "Canvas UGC: creators posting from brand-new accounts",
+   "position": "Hire creators who post the same format 1 to 3 times a day from new accounts, 1 set per niche. Low follower counts read as a friend's tip, the For You feed ignores followers, and $100 buys about 50 videos instead of 1.",
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "author": "Carl (@carlmonkft)",
+     "text": "Canvas UGC is UGC done from newly created accounts. They spam the same format 1-3x a day. People trust low-follower accounts more than influencers. You pay $100 for 50 videos instead of $100 for 1 video in regular UGC.",
+     "source": 18
+    },
+    {
+     "date": "2026-12-01",
+     "author": "Carl (@carlmonkft)",
+     "text": "In 1 month: 30,000,000 TikTok views, consistent 1,000 downloads per day and $10,000 MRR for a simple beauty app.",
+     "source": 18
+    }
+   ],
+   "data": [
+    {
+     "label": "TikTok views in 1 month",
+     "value": "30M",
+     "date": "2026-12-01",
+     "source": 18
+    },
+    {
+     "label": "Downloads a day",
+     "value": "about 1,000",
+     "date": "2026-12-01",
+     "source": 18
+    },
+    {
+     "label": "MRR",
+     "value": "$10K",
+     "date": "2026-12-01",
+     "source": 18
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "slug": "viral-feature-engineering",
+   "title": "Viral feature engineering: build 1 feature made to be filmed",
+   "position": "A 15-second video leaves about 5 seconds to sell the app. Build a feature designed to be shown on social media, and center every video on it. Without it, views come with few downloads.",
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "author": "Carl (@carlmonkft)",
+     "text": "You have 15 seconds in a TikTok video and around 5 seconds to sell your app. My viral feature: share a TikTok video to the app and it 'steals' the makeup look and lists products. My original UGC videos had no viral feature: millions of views, little downloads. Never do UGC without VFE.",
+     "source": 18
+    }
+   ],
+   "data": [],
+   "conflicts": []
+  },
+  {
+   "slug": "ugc-natural-look-checklist",
+   "title": "Make UGC look unscripted: the details that add up",
+   "position": "Snapchat-style caption bar, slang, creator looking away from the camera, partial face angle, filming a second phone instead of a screen recording, a mild expression instead of shock, a moving hook, a low-follower account. Rank formats: hook plus demo, then talking videos, then long text videos.",
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "author": "Carl (@carlmonkft)",
+     "text": "Make your videos look unprofessionally professional. Do not use the hand-in-front-of-mouth shock format. Hook + demo is best; talking videos fit niches with no visual result; long text videos get views but curiosity downloads.",
+     "source": 18
+    }
+   ],
+   "data": [],
+   "conflicts": []
+  },
+  {
+   "slug": "ugc-pay-retainer-cpm-cap",
+   "title": "UGC pay: $10 per video past 1,000 views, CPM ladder, $3,000 cap",
+   "position": "Pay a small base per video only past a 1,000-view floor (a normal TikTok video gets about 300), add a laddering CPM bonus, cap payouts at $3,000, keep contracts at-will and pay monthly. Start a proven app with 3 creators and $1,000.",
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "author": "Carl (@carlmonkft)",
+     "text": "$10 per video + a laddering CPM bonus and a payout cap of $3,000. Minimum view requirement of 1,000 views; the TikTok baseline is about 300 views. Contract terminated at-will, payments monthly, never up front. No payout cap at a $0.30 CPM cost me profit when I went mega-viral.",
+     "source": 18
+    }
+   ],
+   "data": [
+    {
+     "label": "Base per video",
+     "value": "$10, past 1,000 views",
+     "date": "2026-12-01",
+     "source": 18
+    },
+    {
+     "label": "Payout cap",
+     "value": "$3,000",
+     "date": "2026-12-01",
+     "source": 18
+    }
+   ],
+   "conflicts": []
+  },
+  {
+   "slug": "ugc-outreach-and-discord",
+   "title": "UGC creator outreach and management",
+   "position": "DM creators already doing canvas UGC for other apps from a trusted account with a few thousand followers, about 30 DMs a day, 1 reply per 100. Close the deal in a Discord with 1-on-1 channels, announcements, a posting guide and a breakout-based progression system. Review videos before posting until the creator nails the format.",
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "author": "Carl (@carlmonkft)",
+     "text": "TikTok DM limit is about 30 a day. You get a response in 1 of 100 DMs. A virtual assistant cost $100 a month for 4 hours a week. Good creator timeline: week 1 first 1,000-view video, week 2 first 10,000-view breakout, week 3 first 100,000+ video. Hire slow, fire fast: max 5 creators to start.",
+     "source": 18
+    }
+   ],
+   "data": [],
+   "conflicts": []
+  },
+  {
+   "slug": "ugc-traffic-lower-intent",
+   "title": "UGC traffic converts less than ads",
+   "position": "Download-to-paid was 0.5% from UGC against 7% from ads. UGC users have lower intent, so test a free trial or freemium. Formats fatigue as millions see the app: keep iterating, and expect a campaign to end, faster with a hard paywall and high churn.",
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "author": "Carl (@carlmonkft)",
+     "text": "My download-to-paid rate was only 0.5% for UGC, and 7% for ads. I had 80% churn and a hard paywall. UGC works best for apps that already have a high k-factor.",
+     "source": 18
+    }
+   ],
+   "data": [
+    {
+     "label": "Download to paid, UGC",
+     "value": "0.5%",
+     "date": "2026-12-01",
+     "source": 18
+    },
+    {
+     "label": "Download to paid, ads",
+     "value": "7%",
+     "date": "2026-12-01",
+     "source": 18
+    }
+   ],
    "conflicts": []
   }
  ]
