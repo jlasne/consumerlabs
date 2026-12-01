@@ -109,19 +109,28 @@ Rule: The subtitle names the result with a second keyword.
 
 ## Part 4. Keywords
 
+### What Apple says ranks
+
+Apple ranks search results on text relevance and user behavior ([Apple](https://developer.apple.com/app-store/search/)):
+- **Text:** the title, subtitle, keyword field and primary category. The description is not in Apple's list, so write it for people, not for search.
+- **Behavior:** downloads, ratings and reviews. A page that converts and keeps users climbs. A page stuffed with keywords that converts poorly sinks.
+- An ASO guide Jeremy Lasne shared adds 3 claims Apple does not confirm: Apple reads screenshot captions with OCR, Google weighs 30-day retention, and crash rates hurt ranking on Google Play. Treat them as likely, not proven: key terms in captions cost nothing.
+
 Do keyword research before you name the app ([Starter Story Build, 2026](https://www.youtube.com/watch?v=I2GG0lyb_RI)).
 
 1. Brainstorm terms with an AI model.
 2. Check each term in a tool that scores popularity and difficulty, such as Astro. Aim for high popularity with difficulty you can win.
 3. Check the cost. Search the main terms in Apple Search Ads and note the suggested bids. Adam Lyttle skipped this check for a Spanish learning game. It made $0 because ads were expensive in that category ([source](https://x.com/adamlyttleapps/status/2080067253845082312)).
-4. Put the best term in the title and the next ones in the subtitle.
-5. Fill the keyword field.
+4. Research 30 to 50 terms, then pick 3 to 5 primary ones on 1 theme. Splitting the page across unrelated themes dilutes it.
+5. Put the strongest term first in the title, before the brand, and the next ones in the subtitle.
+6. Fill the keyword field.
+7. Track rankings weekly. Change the title or subtitle every 2 to 4 weeks based on the data, never on a hunch.
 
 ### The 100-character keyword field
 
 App Store Connect has a keyword field users never see and Apple indexes ([Starter Story Build, 2026](https://www.youtube.com/watch?v=I2GG0lyb_RI)).
 
-- Separate terms with commas and no spaces.
+- Separate terms with commas and no spaces. Spaces inside a phrase are fine: Property,House,Real Estate ([Apple](https://developer.apple.com/app-store/search/)).
 - Skip words already in the title or subtitle.
 - Skip plurals of words you already used.
 - Leave out competitor names. Apple may reject the listing.
@@ -179,13 +188,17 @@ The test queue App Masters runs:
 
 Other themes: branded design, seasonality, orientation, text callouts and video. Video lifts conversion for most games and can hurt other apps ([App Masters, 2026](https://www.youtube.com/watch?v=4RpS1BMJEaw)).
 
+ASO is a loop, not a launch task. Rankings decay: track them weekly and keep testing. Fix the page before you scale paid ads, because a weak page raises the cost of every install.
+
 Small wins add up. A 10 to 15% lift on 10,000 downloads adds 1,000 to 1,500 downloads with no other change ([App Masters, 2026](https://www.youtube.com/watch?v=4RpS1BMJEaw)).
 
 ## Part 8. Custom product pages and in-app events
 
 ### Custom product pages
 
-A custom product page is a second version of your page with its own screenshots and its own link.
+A custom product page is a second version of your page with its own screenshots and its own link. You can publish up to 70 ([Apple](https://developer.apple.com/app-store/custom-product-pages/)).
+
+- **They rank in search.** Assign keywords to a custom product page and it shows in search results for those keywords instead of your default page ([Apple](https://developer.apple.com/app-store/custom-product-pages/)). Build 1 page per search intent, for example 1 for creators and 1 for teams, each with its own keywords and screenshot 1.
 
 - Adrian Partain puts "a custom product page per ad" on level 5 of his app growth iceberg, a move few builders use (Adrian Partain, 2026).
 - Adrià Martinez gives each paying Apple Ads keyword its own exact-match ad group and its own custom product page (Adrià Martinez, 2026). Each page keeps the same screenshots with a new cover and a new order that match the search.

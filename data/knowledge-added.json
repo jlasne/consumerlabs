@@ -113,6 +113,20 @@
    "title": "An AI link building system",
    "url": "https://x.com/illyism/status/2107998169653289234",
    "kind": "post"
+  },
+  {
+   "date": "2026-12-01",
+   "author": "ASO guide shared by Jeremy Lasne",
+   "title": "How to actually do Apple Search Optimization (ASO)",
+   "url": "",
+   "kind": "note"
+  },
+  {
+   "date": "2026-12-01",
+   "author": "Apple",
+   "title": "App Store search",
+   "url": "https://developer.apple.com/app-store/search/",
+   "kind": "report"
   }
  ],
  "concepts": [
@@ -889,6 +903,50 @@
      "source": 15
     }
    ],
+   "conflicts": []
+  },
+  {
+   "slug": "aso-what-ranks-in-2026",
+   "title": "ASO in 2026: metadata plus retention, conversion and review velocity",
+   "position": "Apple ranks on text relevance (title 30 characters, subtitle 30, keyword field 100, primary category) and user behavior (downloads, ratings, reviews). Retention, conversion and review velocity now outweigh keyword stuffing. Custom product pages, up to 70, can rank for their own keywords.",
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "author": "ASO guide shared by Jeremy Lasne",
+     "text": "Metadata still matters, but retention, conversion and review velocity now outweigh pure keyword stuffing. Apple indexes only title (30), subtitle (30) and keyword field (100); the description is not indexed on iOS. Google weights 30-day retention heavily. Screenshot text is read by Apple OCR. Custom Product Pages (up to 70) can rank for their own keywords.",
+     "source": 16
+    },
+    {
+     "date": "2026-12-01",
+     "author": "Apple",
+     "text": "Search results are based on text relevance (title, subtitle, keywords, primary category) and user behavior (downloads, ratings and reviews). Custom product pages can be assigned keywords to appear in search.",
+     "source": 17
+    }
+   ],
+   "data": [],
+   "conflicts": [
+    "Apple confirms the indexed fields and custom product page keywords. The OCR and Google 30-day retention claims come only from the guide."
+   ]
+  },
+  {
+   "slug": "aso-practical-process",
+   "title": "A practical ASO loop: 30 to 50 keywords, 3 to 5 primary, weekly tracking",
+   "position": "Research 30 to 50 keywords scored by popularity and difficulty, pick 3 to 5 primary ones mapped to title, subtitle and keyword field with no repeats, design screenshots that lead with the outcome with key terms in captions, localize for the top 3 to 5 markets, and track rankings weekly, changing title or subtitle every 2 to 4 weeks.",
+   "evidence": [
+    {
+     "date": "2026-12-01",
+     "author": "ASO guide shared by Jeremy Lasne",
+     "text": "1. Research 30-50 keywords, score by popularity and difficulty. 2. Pick 3-5 primary keywords, map them to title, subtitle and keyword field with zero repeats. 3. Screenshots lead with the outcome, key terms in the text overlays. 4. Localize metadata and screenshots for your top 3-5 markets. 5. Track rankings weekly, iterate title/subtitle every 2-4 weeks.",
+     "source": 16
+    },
+    {
+     "date": "2026-12-01",
+     "author": "ASO guide shared by Jeremy Lasne",
+     "text": "Common mistakes: stuffing the title with random terms, ignoring screenshot conversion, only optimizing English, treating ASO as a one-time launch task, scaling paid before the organic listing converts.",
+     "source": 16
+    }
+   ],
+   "data": [],
    "conflicts": []
   }
  ]
